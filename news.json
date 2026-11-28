@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:01:55Z",
+  "updated": "2026-11-28T21:39:11Z",
   "paises": [
     {
       "id": "uy",
@@ -10,36 +10,36 @@
           "tr": false,
           "items": [
             {
-              "t": "Uruguayo: Liverpool a Libertadores, Deportivo Maldonado a Sudamericana y los que esperan",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983773"
+              "t": "“Le pegaron a los nenes”: hinchas de Estudiantes denunciaron agresiones en el Centenario",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983800"
             },
             {
-              "t": "Murió a los 92 años Jorge Born, el empresario que estuvo secuestrado más de cinco meses",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983770"
+              "t": "Libertadores: La incontenible emoción de Fernando Muslera al cantar el himno uruguayo",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983801"
             },
             {
-              "t": "Gastón Irazú: “Queremos correr en Fórmula 3; pude ganar una beca, pero necesito apoyo”",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983633"
-            },
-            {
-              "t": "Era una casa llena de ratas y hoy montó Museo de la Bicicleta: la historia de Carlos Yapor",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983685"
+              "t": "Libertadores: Palmeiras está derrotando 1-0 a Estudiantes de La Plata en el Centenario",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983795"
             },
             {
               "t": "Tres arterias seccionadas y 30 minutos de agonía, el calvario que vivió Lucía hasta morir",
               "l": "https://www.montevideo.com.uy/auc.aspx?983635"
             },
             {
+              "t": "Roberto Balaguer: “La escuela debería ser un laboratorio de curiosidad”",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983458"
+            },
+            {
+              "t": "Libertadores: la foto de Gianni Infantino, Nacho Alonso y Domínguez en el Centenario",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983796"
+            },
+            {
+              "t": "Murió a los 92 años Jorge Born, el empresario que estuvo secuestrado más de cinco meses",
+              "l": "https://www.montevideo.com.uy/auc.aspx?983770"
+            },
+            {
               "t": "Cerro: un joven con prisión domiciliaria fue asesinado tras recibir un disparo en el pecho",
               "l": "https://www.montevideo.com.uy/auc.aspx?983775"
-            },
-            {
-              "t": "“Cansada de todo”: Romina Celeste se despidió de las redes y dijo que sufrió “mucho daño”",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983772"
-            },
-            {
-              "t": "Libertadores: Palmeiras y Estudiantes juegan hoy la final en Montevideo. ¿Cómo verla?",
-              "l": "https://www.montevideo.com.uy/auc.aspx?983767"
             }
           ]
         },
@@ -48,19 +48,32 @@
           "tr": false,
           "items": [
             {
+              "t": "Palmeiras vs Estudiantes por la Copa Libertadores EN VIVO: Ramón Sosa le da la ventaja al verdao en el Estadio Centenario",
+              "l": "https://www.elobservador.com.uy/copa-libertadores/palmeiras-vs-estudiantes-vivo-segui-la-definicion-la-finalisima-la-copa-libertadores-el-estadio-centenario-n6065475",
+              "img": "https://media.elobservador.com.uy/p/190474f6c4896abc3ad91f5298458e8b/adjuntos/362/imagenes/100/790/0100790547/1200x675/524x249:544x269/28112026-jesus-valenzuela-amonesta-marcos-rojo-la-final-la-copa-libertadores-palmeiras-y-estudiantes.jpg"
+            },
+            {
+              "t": "Mauricio Janauskas, de McKinsey: \"Si Uruguay destraba la inversión, en 20 años podría tener el PIB per cápita de España\"",
+              "l": "https://www.elobservador.com.uy/estados-unidos/america-latina/mauricio-janauskas-mckinsey-si-uruguay-destraba-la-inversion-20-anos-podria-tener-el-pib-per-capita-espana-n6065269",
+              "img": "https://media.elobservador.com.uy/p/4c70ed84893adae5e70ff9452fa8771c/adjuntos/367/imagenes/100/790/0100790471/mauricio-janauskas-1.jpg"
+            },
+            {
+              "t": "Tecnología en la final de la Copa Libertadores: Praxis, el \"perro robot\" de la Policía, reforzó la seguridad en el Estadio Centenario; mirá el video",
+              "l": "https://www.elobservador.com.uy/copa-libertadores/tecnologia-la-final-la-copa-libertadores-praxis-el-perro-robot-la-policia-reforzo-la-seguridad-el-estadio-centenario-mira-el-video-n6065488",
+              "img": "https://media.elobservador.com.uy/p/a79fd7bc4329c80cc023511560014f5c/adjuntos/362/imagenes/100/790/0100790503/1200x675/smart/praxis.jpg"
+            },
+            {
+              "t": "Conflicto en los frigoríficos: FOICA anunció un paquete de medidas con recorte de faena y paro general",
+              "l": "https://www.elobservador.com.uy/agro/conflicto-los-frigorificos-foica-anuncio-un-paquete-medidas-recorte-faena-y-paro-general-n6065495"
+            },
+            {
+              "t": "Uber anunció que reevaluará su operación en Uruguay tras la prohibición de los taxis en las aplicaciones y pidió reunirse con Orsi y Bergara",
+              "l": "https://www.elobservador.com.uy/nacional/uber-anuncio-que-reevaluara-su-operacion-uruguay-la-prohibicion-los-taxis-las-aplicaciones-y-pidio-reunirse-orsi-y-bergara-n6065402"
+            },
+            {
               "t": "El memorando de Solaria con el gobierno establece que sus centros de datos deberán ser completados \"nunca más tarde\" del 2032",
               "l": "https://www.elobservador.com.uy/nacional/el-memorando-solaria-el-gobierno-establece-que-sus-centros-datos-deberan-ser-completados-nunca-mas-tarde-del-2032-n6065437",
               "img": "https://media.elobservador.com.uy/p/bb2a1850c573e1c12b9d1e37b357a0e1/adjuntos/362/imagenes/100/778/0100778892/1200x675/1089x232:1109x252/yamandu-orsi-y-arturo-diaz-tejero-ceo-solaria.jpeg"
-            },
-            {
-              "t": "Facturas en blanco, obras fantasma y una cuenta del BROU: la trama de los ediles de Maldonado por la que el fiscal Vaz pidió hasta seis años y medio de cárcel",
-              "l": "https://www.elobservador.com.uy/facturas-blanco-obras-fantasma-y-una-cuenta-del-brou-la-trama-los-ediles-maldonado-la-que-el-fiscal-vaz-pidio-seis-anos-y-medio-carcel-n6065436",
-              "img": "https://media.elobservador.com.uy/p/8486e0b856517786b29cc97b536f3438/adjuntos/362/imagenes/100/668/0100668735/1200x675/smart/ediles-maldonado-imputados-compras-falsas.png"
-            },
-            {
-              "t": "Pese a contradicciones y mentiras, blancos cierran filas detrás de Roqueta y aseguran que el tema se va agotar en poco tiempo",
-              "l": "https://www.elobservador.com.uy/nacional/pese-contradicciones-y-mentiras-blancos-cierran-filas-detras-roqueta-y-aseguran-que-el-tema-se-va-agotar-poco-tiempo-n6065435",
-              "img": "https://media.elobservador.com.uy/p/cd6e7b7a404bd52244e8fb67c771095c/adjuntos/362/imagenes/100/789/0100789023/1200x675/smart/roqueta2311.png"
             },
             {
               "t": "Tuvo dinero, armas y poder, pero quería morir: la historia de Damián, que encontró una razón para vivir cuando terminó en la calle",
@@ -68,24 +81,9 @@
               "img": "https://media.elobservador.com.uy/p/dbc05f59445dbc996cb088e34c50773f/adjuntos/362/imagenes/100/786/0100786498/1200x675/smart/historia-damian-velazquez.jpeg"
             },
             {
-              "t": "El fenómeno más raro del cine del 2026 llegó a Uruguay: Puedes verlo todo, el documental sobre una de las mayores estafas tecnológicas, que recaudó millones y apunta al Oscar",
-              "l": "https://www.elobservador.com.uy/cultura-y-espectaculos/el-fenomeno-mas-raro-del-cine-del-2026-llego-uruguay-puedes-verlo-todo-el-documental-una-las-mayores-estafas-del-mundo-tecnologico-que-recaudo-millones-y-puede-ganar-el-oscar-n6065278",
-              "img": "https://media.elobservador.com.uy/p/ebcee463ad537abd27fb32cd6b96e20a/adjuntos/362/imagenes/100/789/0100789925/1200x675/smart/a24_youcanseeeverything_photo_screengrab_1920x1080.jpg"
-            },
-            {
-              "t": "La importancia y el papel de Fernando Muslera en el camino de Estudiantes a la final de la Copa Libertadores",
-              "l": "https://www.elobservador.com.uy/futbol-internacional/la-importancia-y-el-papel-fernando-muslera-el-camino-estudiantes-la-final-la-copa-libertadores-n6065462",
-              "img": "https://media.elobservador.com.uy/p/e71b9f59fee9c092a947225dcced6420/adjuntos/362/imagenes/100/781/0100781114/1200x675/smart/estudiantes-uruguayan-goalkeeper-16-fernando-muslera-celebrates-after-saving-penalty-during-the-copa-libertadores-semifinal-second-leg-football-match-between-brazils-flamengo-and-argentinas-estudiantes-la-plata-at-the-maracana-stadium-in-rio-j.jpg"
-            },
-            {
-              "t": "Con el triunfo en la semifinal de la Liga AUF Uruguaya, Liverpool se aseguró la fase de grupos de la Copa Libertadores y US$ 3 millones",
-              "l": "https://www.elobservador.com.uy/futbol/con-el-triunfo-la-semifinal-la-liga-auf-uruguaya-liverpool-se-aseguro-la-fase-grupos-la-copa-libertadores-y-us-3-millones-n6065434",
-              "img": "https://media.elobservador.com.uy/p/5cd7ad6bdd6db6cc7b44a1bc6c84038b/adjuntos/362/imagenes/100/790/0100790344/1200x675/smart/20261127-los-jugadores-liverpool-celebran-la-victoria-racing-penales-la-semifinal-la-liga-auf-uruguaya.jpg"
-            },
-            {
-              "t": "Creó una app para descubrir fiestas y ahora desarrolla un dispositivo para no perderse en eventos masivos",
-              "l": "https://www.elobservador.com.uy/cafe-y-negocios/tiene-21-anos-creo-una-app-descubrir-fiestas-y-ahora-desarrolla-un-dispositivo-que-los-grupos-amigos-no-se-pierdan-eventos-masivos-n6065388",
-              "img": "https://media.elobservador.com.uy/p/04c10b94a3f1d7e0ec71447aed9e1ba1/adjuntos/362/imagenes/100/790/0100790176/1200x675/smart/play-telefono-1-feed-1080-1920-1.png"
+              "t": "Policía desplegó más de 1.900 efectivos en el operativo de seguridad de la final de la Copa Libertadores",
+              "l": "https://www.elobservador.com.uy/policia-desplego-mas-1900-efectivos-el-operativo-seguridad-la-final-la-copa-libertadores-n6065486",
+              "img": "https://media.elobservador.com.uy/p/97fe838884e3cd4da2296bf01697416b/adjuntos/362/imagenes/100/790/0100790498/1200x675/smart/operativo-seguridad-la-final-la-copa-libertadores.jpeg"
             }
           ]
         },
@@ -93,6 +91,18 @@
           "n": "la diaria",
           "tr": false,
           "items": [
+            {
+              "t": "Gremiales del sector cárnico cuestionan que el INAC tenga que financiar al Inale",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/11/gremiales-del-sector-carnico-cuestionan-que-el-inac-tenga-que-financiar-al-inale/"
+            },
+            {
+              "t": "¿Una derrota de las plataformas? Expertos analizan las oportunidades que deja la victoria de Lula para América Latina y Uruguay",
+              "l": "https://ladiaria.com.uy/futuro/articulo/2026/11/una-derrota-de-las-plataformas-expertos-analizan-las-oportunidades-que-deja-la-victoria-de-lula-para-america-latina-y-uruguay/"
+            },
+            {
+              "t": "Orgullosamente blanca",
+              "l": "https://ladiaria.com.uy/articulo/2026/11/orgullosamente-blanca/"
+            },
             {
               "t": "Kast sin relato: la maldición del 30%",
               "l": "https://ladiaria.com.uy/mundo/articulo/2026/11/kast-sin-relato-la-maldicion-del-30/"
@@ -112,18 +122,6 @@
             {
               "t": "Oscura historia argentina: la miniserie Gordon",
               "l": "https://ladiaria.com.uy/cultura/articulo/2026/11/oscura-historia-argentina-la-miniserie-gordon/"
-            },
-            {
-              "t": "Insaciable: una de terror con moraleja en el mundo del positivismo corporal enfrentado al Ozempic",
-              "l": "https://ladiaria.com.uy/cultura/articulo/2026/11/insaciable-una-de-terror-con-moraleja-en-el-mundo-del-positivismo-corporal-enfrentado-al-ozempic/"
-            },
-            {
-              "t": "Mario Carrero: “Yo tengo partido; mis canciones no, pero no me gusta ser neutral en un mundo que está cada vez peor”",
-              "l": "https://ladiaria.com.uy/cultura/articulo/2026/11/mario-carrero-yo-tengo-partido-mis-canciones-no-pero-no-me-gusta-ser-neutral-en-un-mundo-que-esta-cada-vez-peor/"
-            },
-            {
-              "t": "Amigos son los amigos en la Isla de Pascua: la recomendable Wild Horse Nine",
-              "l": "https://ladiaria.com.uy/cultura/articulo/2026/11/amigos-son-los-amigos-en-la-isla-de-pascua-la-recomendable-wild-horse-nine/"
             }
           ]
         },
@@ -132,36 +130,36 @@
           "tr": false,
           "items": [
             {
-              "t": "Mirá el programa completo de Verdaderos Culpables del viernes 27 de noviembre",
-              "l": "https://www.teledoce.com/programas/verdaderos-culpables/mira-el-programa-completo-de-verdaderos-culpables-del-viernes-27-de-noviembre/"
+              "t": "Incidentes alrededor del Centenario durante la final de la Libertadores; estuvieron involucrados hinchas de Nacional y Peñarol",
+              "l": "https://www.teledoce.com/telemundo/policiales/incidentes-alrededor-del-centenario-durante-la-final-de-la-libertadores-estuvieron-involucrados-hinchas-de-nacional-y-penarol/"
             },
             {
-              "t": "Encontraron un bolso con armas automáticas y cargadores de hasta 100 disparos en una zona rural de Montevideo",
-              "l": "https://www.teledoce.com/telemundo/policiales/encontraron-un-bolso-con-armas-automaticas-y-cargadores-de-hasta-100-disparos-en-una-zona-rural-de-montevideo/"
+              "t": "Federación Uruguaya de Magisterio se declaró en conflicto de cara al inicio de clases de 2027 en rechazo a reducción de grupos",
+              "l": "https://www.teledoce.com/telemundo/nacionales/federacion-uruguaya-de-magisterio-se-declaro-en-conflicto-de-cara-al-inicio-de-clases-de-2027-en-rechazo-a-reduccion-de-grupos/"
             },
             {
-              "t": "Putin presentó un nuevo submarino de propulsión nuclear",
-              "l": "https://www.teledoce.com/telemundo/internacionales/putin-presento-un-nuevo-submarino-de-propulsion-nuclear/"
+              "t": "Helicóptero que participaba en misión de rescate en Perú se estrelló; murieron ocho personas, incluido un piloto que trasladó al papa León XIV",
+              "l": "https://www.teledoce.com/telemundo/internacionales/helicoptero-que-participaba-en-mision-de-rescate-en-peru-se-estrello-murieron-ocho-personas-incluido-un-piloto-que-traslado-al-papa-leon-xiv/"
             },
             {
-              "t": "Cientos de miles de personas continúan sin electricidad en EE.UU. luego de tormenta en el Día de Acción de Gracias",
-              "l": "https://www.teledoce.com/telemundo/internacionales/cientos-de-miles-de-personas-continuan-sin-electricidad-en-ee-uu-luego-de-tormenta-en-el-dia-de-accion-de-gracias/"
+              "t": "Video: en el inicio de la temporada, aparecieron cianobacterias en la playa de Laguna del Sauce; colocaron bandera sanitaria",
+              "l": "https://www.teledoce.com/telemundo/nacionales/video-en-el-inicio-de-la-temporada-aparecieron-cianobacterias-en-la-playa-de-laguna-del-sauce-colocaron-bandera-sanitaria/"
             },
             {
-              "t": "Tenencia de armas: el Frente Amplio entiende que la normativa vigente es suficiente",
-              "l": "https://www.teledoce.com/programas/esta-boca-es-mia/tenencia-de-armas-el-frente-amplio-entiende-que-la-normativa-vigente-es-suficiente/"
+              "t": "España vota este domingo: Pedro Sánchez busca seguir en el gobierno mientras la derecha llega como favorita en los sondeos",
+              "l": "https://www.teledoce.com/telemundo/internacionales/espana-vota-este-domingo-pedro-sanchez-busca-seguir-en-el-gobierno-mientras-la-derecha-llega-como-favorita-en-los-sondeos/"
             },
             {
-              "t": "\"La decisión de la Junta Departamental de Montevideo nos deja sin otra opción que reevaluar nuestra operación en Uruguay\", alerta Uber",
-              "l": "https://www.teledoce.com/telemundo/nacionales/la-decision-de-la-junta-departamental-de-montevideo-nos-deja-sin-otra-opcion-que-reevaluar-nuestra-operacion-en-uruguay-alerta-uber/"
+              "t": "Condenaron a cinco jóvenes que mataron por encargo a un hombre en Bella Unión: tenía una deuda por drogas y ordenaron asesinarlo",
+              "l": "https://www.teledoce.com/telemundo/policiales/condenaron-a-cinco-jovenes-que-mataron-por-encargo-a-un-hombre-en-bella-union-tenia-una-deuda-por-drogas-y-ordenaron-asesinarlo/"
             },
             {
-              "t": "Avances en la investigación por el caso de los buzos ahogados durante ejercicio militar",
-              "l": "https://www.teledoce.com/programas/esta-boca-es-mia/avances-en-la-investigacion-por-el-caso-de-los-buzos-ahogados-durante-ejercicio-militar/"
+              "t": "Pese a fallo de Tribunal del Derecho del Mar, Argentina anunció que seguirá disputa contra proyecto británico petrolero cerca de Malvinas",
+              "l": "https://www.teledoce.com/telemundo/internacionales/pese-a-fallo-de-tribunal-del-derecho-del-mar-argentina-anuncio-que-seguira-disputa-contra-proyecto-britanico-petrolero-cerca-de-malvinas/"
             },
             {
-              "t": "Cámara TBWA nuevamente Agencia del Año en la Campana de Oro",
-              "l": "https://www.teledoce.com/telemundo/empresariales/camara-tbwa-nuevamente-agencia-del-ano-en-la-campana-de-oro/"
+              "t": "Está grave un joven de 26 años al que intentaron prenderlo fuego mientras dormía en Salto",
+              "l": "https://www.teledoce.com/telemundo/policiales/esta-grave-un-joven-de-26-anos-al-que-intentaron-prenderlo-fuego-mientras-dormia-en-salto/"
             }
           ]
         }
@@ -176,44 +174,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Se cayó un helicóptero militar en Perú y hay ocho muertos: una de las víctimas es un piloto que había trasladado al papa León XIV",
-              "l": "https://www.clarin.com/mundo/cayo-helicoptero-militar-peru-muertos-victimas-piloto-trasladado-papa-leon-xiv_0_e1U4NoapuR.html",
-              "img": "https://www.clarin.com/img/2026/11/28/0_KYv6c3U_1200x630__1.jpg"
+              "t": "F1 GP de Catar: horarios de la carrera, cómo y dónde ver la Fórmula 1",
+              "l": "https://www.clarin.com/deportes/f1-gp-catar-horarios-carrera-ver-formula-1_0_gI0iqSx6Nx.html",
+              "img": "https://www.clarin.com/img/2026/11/16/laB1--V_B_1200x630__1.jpg"
             },
             {
-              "t": "\"Esta decisión no es la última palabra\": el Gobierno rechazó el fallo del Tribunal del Mar y le pidió al Congreso que sancione la Ley Malvinas",
-              "l": "https://www.clarin.com/politica/decision-ultima-palabra-gobierno-rechazo-fallo-tribunal-mar-pidio-congreso-sancione-ley-malvinas_0_i7E2UeSX14.html",
-              "img": "https://www.clarin.com/img/2026/11/18/G_Zgz6_Jx_1200x630__1.jpg"
+              "t": "Síndrome de Tourette: cómo derribar mitos, visibilizar y construir espacios de difusión",
+              "l": "https://www.clarin.com/informacion-general/sindrome-tourette-derribar-mitos-visibilizar-construir-espacios-difusion_0_EXS8fbY8iU.html",
+              "img": "https://www.clarin.com/img/2026/11/28/IFlXuCOvn_1200x630__1.jpg"
             },
             {
-              "t": "Tras el fallo del Tribunal del Mar, Reino Unido dijo que Argentina \"fracasó\" en su reclamo y le pidió \"terminar con las presiones económicas\"",
-              "l": "https://www.clarin.com/mundo/fallo-tribunal-mar-reino-unido-dijo-argentina-fracaso-reclamo-pidio-terminar-presiones-economicas_0_iSM9tYczS6.html",
-              "img": "https://www.clarin.com/img/2026/11/20/OF2s6dH7I_1200x630__1.jpg"
+              "t": "Infancia, pasiones y su universo: cómo es la muestra que celebra el legado de Fontanarrosa",
+              "l": "https://www.clarin.com/cultura/infancia-pasiones-universo-muestra-celebra-legado-fontanarrosa_0_SJhcbdDxoB.html",
+              "img": "https://www.clarin.com/img/2026/11/28/_FoUK18q1_1200x630__1.jpg"
             },
             {
-              "t": "Alerta por el futuro del Seguro Social: los 15 estados donde los jubilados podrían perder más de 515 dólares al mes",
-              "l": "https://www.clarin.com/estados-unidos/alerta-futuro-seguro-social-15-estados-jubilados-podrian-perder-515-dolares-mes_0_9zyPAgAXvX.html",
-              "img": "https://www.clarin.com/img/2026/08/27/cdZzX0u1d_1200x630__1.jpg"
+              "t": "Un sismo de magnitud 5 sacude a Los Ángeles y el sur de California",
+              "l": "https://www.clarin.com/estados-unidos/un-sismo-de-magnitud-5-sacude-a-los-angeles-y-el-sur-de-california_0_tQoYNlaumR.html",
+              "img": "https://www.clarin.com/img/2026/09/03/opG8cy99-_1200x630__1.jpg"
             },
             {
-              "t": "El Gobierno convocó a extraordinarias a partir del 1ro. de diciembre con la eliminación de las PASO, Ley Malvinas y Presupuesto",
-              "l": "https://www.clarin.com/politica/gobierno-convoco-extraordinarias-partir-1ro-diciembre-eliminacion-paso-ley-malvinas-presupuesto_0_owz5cbDix3.html",
-              "img": "https://www.clarin.com/img/2026/11/26/dw-n2XFqf_1200x630__1.jpg"
+              "t": "El Gobierno de Milei anunció más sanciones por la explotación petrolera en Malvinas luego del fallo adverso en Hamburgo",
+              "l": "https://www.clarin.com/politica/reves-tribunal-internacional-mar-gobierno-milei-anuncio-sanciones-explotacion-petrolera-malvinas_0_Ohrdwuk53i.html",
+              "img": "https://www.clarin.com/img/2026/09/28/duTx4WnvZ_1200x630__1.jpg"
             },
             {
-              "t": "PASO: la racionalidad de un falso debate",
-              "l": "https://www.clarin.com/economia/paso-racionalidad-falso-debate_0_mPgOcVr8y8.html",
-              "img": "https://www.clarin.com/img/2026/11/28/U87luEZnF_1200x630__1.jpg"
+              "t": "Programas laborales y artísticos para la inclusión de personas con discapacidad",
+              "l": "https://www.clarin.com/informacion-general/programas-laborales-artisticos-inclusion-personas-discapacidad_0_OfMGg4G9yj.html",
+              "img": "https://www.clarin.com/img/2026/11/26/YZEZa30sl_1200x630__1.jpg"
             },
             {
-              "t": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, sábado 28 de noviembre",
-              "l": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-primera-hoy-sabado-28-noviembre_0_m75heKgp10.html",
-              "img": "https://www.clarin.com/img/2020/09/07/OI-wP1VmH_1200x630__1.jpg"
+              "t": "Tras el revés ante el Tribunal del Mar, el oficialismo busca acelerar la aprobación de la Ley Malvinas",
+              "l": "https://www.clarin.com/politica/reves-tribunal-mar-oficialismo-busca-acelerar-aprobacion-ley-malvinas_0_NqhdqLTUsI.html",
+              "img": "https://www.clarin.com/img/2026/11/28/PVC_NunYI_1200x630__1.jpg"
             },
             {
-              "t": "Instituto vs River, por los playoffs del Torneo Clausura 2026, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
-              "l": "https://www.clarin.com/deportes/instituto-vs-river-playoffs-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_V0SwM2vDcq.html",
-              "img": "https://www.clarin.com/img/2026/10/14/T7dFCbajB_1200x630__1.jpg"
+              "t": "La España que vota: Montblanc, el pueblo independentista catalán que no se da por vencido",
+              "l": "https://www.clarin.com/mundo/espana-vota-montblanc-pueblo-independentista-catalan-da-vencido_0_ZPVdFtsSzN.html",
+              "img": "https://www.clarin.com/img/2026/11/28/9bv2Dfg-J_1200x630__1.jpg"
             }
           ]
         },
@@ -222,44 +220,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Juan Martín del Potro, con LA NACION, a 10 años del título en la Copa Davis: “Nada fue por casualidad”",
-              "l": "https://www.lanacion.com.ar/deportes/tenis/juan-martin-del-potro-con-la-nacion-a-10-anos-del-titulo-en-la-copa-davis-nada-fue-por-casualidad-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/NRVVBS4YZJDINKN6GDNSCK3WP4.jpeg?auth=4ccdfb94a0ee0b73c1553c72bf81d181e3bdbdfe4b6ede48dabea8a81fb332c1&smart=true&width=5064&height=3376"
+              "t": "Estudiantes vs. Palmeiras, por la final de la Copa Libertadores, en vivo",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-la-plata/estudiantes-vs-palmeiras-por-la-final-de-la-copa-libertadores-en-vivo-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/O6EIGGRWNFES7OVNZU4RXG4OEY.jpg?auth=9a8dda2445f25bb76bfaf063776bc4924e950c50c80b2fe574313e8205560f34&smart=true&width=3625&height=2417"
             },
             {
-              "t": "Entre Milei y Lula, Sánchez internacionalizó una campaña que mira toda Europa",
-              "l": "https://www.lanacion.com.ar/el-mundo/entre-milei-y-lula-sanchez-internacionalizo-una-campana-que-mira-toda-europa-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/Z25DPKPJPJAVDNDLTHPSYVDSFM.JPG?auth=a8d5e090a4f479729c0d0e70c9c877203e78c0ba17dc91a3b9ff6ac318976436&smart=true&width=3635&height=2423"
+              "t": "Julián Alvarez sigue en alza y Simeone lo elogió: “Hizo un partido extraordinario”",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/julian-alvarez-sigue-en-alza-y-simeone-lo-elogio-hizo-un-partido-extraordinario-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/P226A2QECRHPNDANSTBGPWGS2A.JPG?auth=a1fe031d14d41aee553a08dd0c575bbb836de3f326a1f357a01bfef8457a8e8d&smart=true&width=2500&height=1666"
             },
             {
-              "t": "El Gobierno confirmó el temario de sesiones extraordinarias en el Congreso: incluyó la ley Malvinas",
-              "l": "https://www.lanacion.com.ar/politica/el-gobierno-confirmo-el-temario-de-sesiones-extraordinarias-en-el-congreso-incluyo-la-ley-malvinas-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/7WHS4Z6PYVGE7ALHZLWR3BOU6U.jpeg?auth=440031bba9a7655362213ccd628aa72ed3e2e8e45952744f9299dc0d86457ea0&smart=true&width=1280&height=853"
+              "t": "Cómo va Estudiantes vs. Palmeiras, por la final de la Copa Libertadores 2026",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-juega-hoy-estudiantes-vs-palmeiras-y-por-donde-se-puede-ver-en-vivo-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/LWCPNHSAA5DX5NWFKFIWNVNPYM.JPG?auth=72254e215deab646c6dd6a86f1942290ceb46e97ac05950023931bf657d25602&smart=true&width=2500&height=1667"
             },
             {
-              "t": "Chechu Bonelli habló en medio de la polémica por su nueva relación: “Hay personas que están sufriendo”",
-              "l": "https://www.lanacion.com.ar/espectaculos/chechu-bonelli-hablo-en-medio-de-la-polemica-por-su-nueva-relacion-hay-personas-que-estan-sufriendo-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/GRZARDIKNFBQVP4GLHUGPKLQ4M.png?auth=a8e6bae688a02442856a14757fbf09047a32b20fc618556623abf921d142c4b3&smart=true&width=2000&height=1333"
+              "t": "Actividad física con calor: cómo entrenar sin riesgos",
+              "l": "https://www.lanacion.com.ar/salud/fitness/actividad-fisica-con-calor-como-entrenar-sin-riesgos-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/OFCSLF7CCZA33IXR3CZKGI55GE.jpg?auth=220978fb3baa33809ff0faddb1f405fc5ffa1d77517b171e55f3806c35a5d717&smart=true&width=2000&height=1333"
             },
             {
-              "t": "Evangelina Anderson contestó preguntas picantes en las redes, reveló su estado civil y contó su cábala futbolera",
-              "l": "https://www.lanacion.com.ar/espectaculos/evangelina-anderson-contesto-preguntas-picantes-en-las-redes-revelo-su-estado-civil-y-conto-su-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/Q5DEYSUSOFFSPDSY7M2RYEC6LU.png?auth=1c174add96930828ed73693b9b1ef3d4eab4f2af622e9899581c316a9662f248&smart=true&width=2000&height=1333"
+              "t": "Estudiantes - Palmeiras: el blooper de una cámara aérea antes de la final de la Copa Libertadores",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-palmeiras-el-blooper-de-una-camara-aerea-antes-de-la-final-de-la-copa-libertadores-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/4K3YZUFF7BEXBMTHG5EP4EC4BA.JPG?auth=38294474ed2abc153fb9093537afb32b543c67d7688201063b1b88812e823c55&smart=true&width=8256&height=5504"
             },
             {
-              "t": "Los 4 argumentos de la Argentina sobre el reclamo por Malvinas y las razones del Tribunal del Mar para rechazarlos",
-              "l": "https://www.lanacion.com.ar/politica/los-4-argumentos-de-la-argentina-sobre-el-reclamo-por-malvinas-y-las-razones-del-tribunal-del-mar-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/VUKPRKXFLNEJLNWLK34SOMUODI.jpg?auth=a082ae3652098f1895bb6d4322edf04a16fca7d02f02387acee4c6493a66f0b2&smart=true&width=2000&height=1125"
+              "t": "La oposición retuvo la capital de Taiwán en una elección marcada por la presión de Pekín",
+              "l": "https://www.lanacion.com.ar/el-mundo/la-oposicion-retuvo-la-capital-de-taiwan-en-una-eleccion-marcada-por-la-presion-de-pekin-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/BXBRLKUOQNBPXF3QUHPRADTBNQ.JPG?auth=9c8ad61615e54c232e6a3df449a431aff82ee80a67311d2056a892e6f986d7f0&smart=true&width=7527&height=5020"
             },
             {
-              "t": "Tribunal del Mar: el Gobierno rechaza que el Reino Unido pueda continuar la explotación petrolera, pero dice que continuará con su reclamo",
-              "l": "https://www.lanacion.com.ar/politica/tribunal-del-mar-el-gobierno-rechaza-que-el-reino-unido-pueda-continuar-la-explotacion-petrolera-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/SPPLDC7QKRACLEOBI6R2BKA4VY.jpeg?auth=a9dfb627128c6be8c193e8964e61697eef952225f2960da07123785d62dd70c6&smart=true&width=2477&height=1651"
+              "t": "Los All Blacks se vengaron de Inglaterra en Twickenham y quedaron terceros en el Nations Championship",
+              "l": "https://www.lanacion.com.ar/deportes/rugby/los-all-blacks-se-vengaron-de-inglaterra-en-twickenham-y-quedaron-terceros-en-el-nations-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/LHZDZ7ITQJH5HMOFTGOKF3MM6A.jpg?auth=dfbe9ce11bda7e6d0f6899a5cd58d7e3154e2b7a72e0b5eca4654659e4a2c2f3&smart=true&width=2000&height=1333"
             },
             {
-              "t": "El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la explotación petrolera en Malvinas",
-              "l": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/3BUWZCMUTFG7NFYRQJB7KLORZM.png?auth=5dda2a9a59be53a9a5b6179958856a5252c17c70664ee13917626fc4e7333462&smart=true&width=938&height=632"
+              "t": "Intendentes se reunieron para intercambiar experiencias sobre el programa Ojos en Alerta",
+              "l": "https://www.lanacion.com.ar/seguridad/intendentes-se-reunieron-para-intercambiar-experiencias-sobre-el-programa-ojos-en-alerta-nid28112026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/HWKHHTJA2JEFRJL5YXXYOZKBCM.jpg?auth=00e1d074ed42a69f8187de28482772db7bd4e0502e468ebc15366a8fddefaf7f&smart=true&width=648&height=391"
             }
           ]
         },
@@ -267,6 +265,16 @@
           "n": "Página/12",
           "tr": false,
           "items": [
+            {
+              "t": "Exitos y más éxitos",
+              "l": "https://www.pagina12.com.ar/2026/11/28/exitos-y-mas-exitos/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/AYEGTORVFNCA5N4XPBOGZGW3SA.jpg?auth=74f32d2f46e9b4eaa10a265f5357df78c4d83876a8073b122c31b2a793c78b08&smart=true&width=7864&height=5245"
+            },
+            {
+              "t": "Estudiantes vs Palmeiras hoy en vivo por la final de la Copa Libertadores: el partido, minuto a minuto",
+              "l": "https://www.pagina12.com.ar/2026/11/28/estudiantes-vs-palmeiras-hoy-en-vivo-por-la-final-de-la-copa-libertadores-hora-tv-y-formaciones/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/BGVKNA4VHZFDPPF4URY6MKNIME.jpg?auth=6993ac2ae9b3d4eef410a5b97e2548903828d78e86c47a7b395792f4ab3391ba&smart=true&width=5412&height=3538"
+            },
             {
               "t": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
               "l": "https://www.pagina12.com.ar/2026/11/28/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/",
@@ -283,18 +291,9 @@
               "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/2DOWJ36AABGUDPQPPCHV7HSP7I.jpg?auth=11fccb11f189314c7f9f6b9d1a00b73ec3b899836443c29d3ceebf95a585ba93&smart=true&width=1142&height=765"
             },
             {
-              "t": "Exitos y más éxitos",
-              "l": "https://www.pagina12.com.ar/2026/11/28/exitos-y-mas-exitos/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/AYEGTORVFNCA5N4XPBOGZGW3SA.jpg?auth=74f32d2f46e9b4eaa10a265f5357df78c4d83876a8073b122c31b2a793c78b08&smart=true&width=7864&height=5245"
-            },
-            {
               "t": "Una piedra en el zapato llamada universidades públicas",
-              "l": "https://www.pagina12.com.ar/2026/11/27/una-piedra-en-el-zapato-llamada-universidades-publicas/"
-            },
-            {
-              "t": "Milei dispuesto a no avalar recursos para las universidades y discapacidad",
-              "l": "https://www.pagina12.com.ar/2026/11/28/milei-dispuesto-a-no-avalar-recursos-para-las-universidades-y-discapacidad/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/A3ZKHPTPCRAYHL2Z3TKCI66UUE.jpg?auth=5524d6f04e0427f88c6363b9781b28f9f3c4b154eaaf6b664d8f0224d986b611&smart=true&width=2500&height=1667"
+              "l": "https://www.pagina12.com.ar/2026/11/27/una-piedra-en-el-zapato-llamada-universidades-publicas/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/OXKIHRLAVVBJFHM5F3DBIT6NFI.jpg?auth=c3c0c5d0c404dee483c6c8932258467686219d7d088ea9c2b0bd9916102d06a4&smart=true&width=950&height=633"
             }
           ]
         }
@@ -309,44 +308,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Ministerio Público crea grupo para investigar denuncias por falta de médicos, equipos y uniformes escolares en Amazonas",
-              "l": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/ministerio-publico-cria-grupo-para-investigar-denuncias-de-falta-de-medicos-equipamentos-e-uniformes-escolares-no-amazonas.ghtml",
-              "o": "Ministério Público cria grupo para investigar denúncias de falta de médicos, equipamentos e uniformes escolares no Amazonas"
+              "t": "Motorista perde o controle e bate de frente contra defensa metálica em rodovia no interior de SP; duas pessoas ficaram feridas",
+              "l": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/28/motorista-perde-o-controle-e-bate-de-frente-contra-defensa-metalica-em-rodovia-no-interior-de-sp-duas-pessoas-ficaram-feridas.ghtml"
             },
             {
-              "t": "El Gobierno evalúa la estructura del puente en el distrito de Calçoene que dejó a la comunidad aislada tras el incendio",
-              "l": "https://g1.globo.com/ap/amapa/noticia/2026/11/28/governo-avalia-estrutura-de-ponte-em-distrito-de-calcoene-que-deixou-comunidade-isolada-apos-incendio.ghtml",
-              "o": "Governo avalia estrutura de ponte em distrito de Calçoene que deixou comunidade isolada após incêndio"
+              "t": "Operador morre após retroescavadeira cair sobre ele no interior do Ceará",
+              "l": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/operador-morre-apos-retroescavadeira-cair-sobre-ele-no-interior-do-ceara.ghtml"
             },
             {
-              "t": "Un ataque aéreo contra una escuela en Myanmar mata al menos a 30 personas, dice la oposición",
-              "l": "https://g1.globo.com/mundo/noticia/2026/11/28/ataque-aereo-a-escola-em-mianmar.ghtml",
-              "o": "Ataque aéreo a escola em Mianmar mata ao menos 30 pessoas, diz oposição"
+              "t": "Mulher é encontrada morta dentro de casa em Barra do Piraí",
+              "l": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/28/mulher-e-encontrada-morta-dentro-de-casa-em-barra-do-pirai.ghtml"
             },
             {
-              "t": "Mujer de 20 años es asesinada por su marido dentro de su casa en MG; sospechoso es arrestado con las manos en la masa",
-              "l": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/mulher-de-20-anos-e-morta-pelo-marido-dentro-de-casa-em-mg-suspeito-e-preso-em-flagrante.ghtml",
-              "o": "Mulher de 20 anos é morta pelo marido dentro de casa em MG; suspeito é preso em flagrante"
+              "t": "Polícia desarticula grupo suspeito de aplicar o golpe da 'falsa ajuda' contra aposentados em Santarém",
+              "l": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/28/policia-desarticula-grupo-suspeito-de-aplicar-o-golpe-da-falsa-ajuda-contra-aposentados-em-santarem.ghtml"
             },
             {
-              "t": "Choque frontal entre auto y camión deja dos heridos en la BR-267, en Juiz de Fora",
-              "l": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/28/batida-frontal-entre-carro-de-aplicativo-e-caminhao-deixa-dois-feridos-na-br-267-em-juiz-de-fora.ghtml",
-              "o": "Batida frontal entre carro de aplicativo e caminhão deixa dois feridos na BR-267, em Juiz de Fora"
+              "t": "Bebe cai em buraco de obra e é resgatado com ajuda de retroescavadeira e auxílio de oxigênio em MS",
+              "l": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/bebe-cai-em-buraco-de-obra-e-e-resgatado-com-ajuda-de-retroescavadeira-e-auxilio-de-oxigenio-em-ms.ghtml"
             },
             {
-              "t": "Incendio destruye cuatro vehículos en el garaje del Ayuntamiento de Santa Luzia do Itanhy",
-              "l": "https://g1.globo.com/se/sergipe/noticia/2026/11/28/incendio-destroi-quatro-veiculos-na-garagem-da-prefeitura-de-santa-luzia-do-itanhy.ghtml",
-              "o": "Incêndio destrói quatro veículos na garagem da Prefeitura de Santa Luzia do Itanhy"
+              "t": "Direção de colégio cívico-militar do Paraná onde câmera foi achada em banheiro é afastada definitivamente; militares são remanejados",
+              "l": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/28/cameras-banheiro-escola-cambe-direcao-afastada-militares-remanejados.ghtml"
             },
             {
-              "t": "Realizan esfuerzo conjunto para servicios y mejoras a la red eléctrica en el sur de Río",
-              "l": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/28/mutirao-de-servicos-e-melhorias-na-rede-eletrica-e-realizado-no-sul-do-rio.ghtml",
-              "o": "Mutirão de serviços e melhorias na rede elétrica é realizado no Sul do Rio"
+              "t": "Menina de 3 anos com síndrome genética ultrarrara no PI apresentou série de mudanças no desenvolvimento antes do diagnóstico, segundo família",
+              "l": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/menina-sindrome-genetica-pi.ghtml"
             },
             {
-              "t": "Pareja líder de facción de Río muere en enfrentamiento tras huir de Bahía con armas y drogas",
-              "l": "https://g1.globo.com/ba/bahia/noticia/2026/11/28/casal-chefe-de-faccao-carioca-morre-em-confronto-apos-fugir-da-bahia-com-armas-e-drogas.ghtml",
-              "o": "Casal chefe de facção carioca morre em confronto após fugir da Bahia com armas e drogas"
+              "t": "Incêndio atinge empresa de produtos de limpeza em Contagem",
+              "l": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/28/incendio-atinge-empresa-contagem.ghtml"
             }
           ]
         },
@@ -355,44 +346,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Incendio en un edificio en Bom Retiro deja ocho heridos en la región central de São Paulo",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/incendio-em-predio-no-bom-retiro-deixa-oito-feridos-na-regiao-central-de-sao-paulo.shtml",
-              "o": "Incêndio em prédio no Bom Retiro deixa oito feridos na região central de São Paulo"
+              "t": "Novelas no STF",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/11/novelas-no-stf.shtml"
             },
             {
-              "t": "Lula no señalará quién dejará su lugar próximamente",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/11/lula-nao-sinalizara-tao-cedo-a-quem-deixara-seu-lugar.shtml",
-              "o": "Lula não sinalizará tão cedo a quem deixará seu lugar"
+              "t": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml"
             },
             {
-              "t": "Documental retrata las cuatro décadas del programa Roda Viva",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/documentario-retrata-as-quatro-decadas-de-vida-do-programa-roda-viva.shtml",
-              "o": "Documentário retrata as quatro décadas de vida do programa Roda Viva"
+              "t": "Milei diz não ter interesse em ser convidado para a posse de Lula",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/milei-diz-nao-ter-interesse-em-ser-convidado-para-a-posse-de-lula.shtml"
             },
             {
-              "t": "Escribir es perder la existencia, decía Foucault",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/bernardo-carvalho/2026/11/escrever-e-perder-a-propria-existencia-disse-foucault.shtml",
-              "o": "Escrever é perder a própria existência, disse Foucault"
+              "t": "Como parar de remoer problemas",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/11/como-parar-de-remoer-problemas.shtml"
             },
             {
-              "t": "Año personal 2026 al final: lo que aún pide tu número hasta diciembre",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/astrologia/2026/11/ano-pessoal-2026-no-fim-o-que-o-seu-numero-ainda-pede-ate-dezembro.shtml",
-              "o": "Ano pessoal 2026 no fim: o que o seu número ainda pede até dezembro"
+              "t": "Por que comprar ações da empresa em que você trabalha pode ser um erro?",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/11/por-que-comprar-acoes-da-empresa-em-que-voce-trabalha-pode-ser-um-erro.shtml"
             },
             {
-              "t": "'True West' reabre duelo ácido sobre masculinidad en São Paulo",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/11/true-west-reabre-em-sao-paulo-duelo-acido-sobre-masculinidade.shtml",
-              "o": "'True West' reabre em São Paulo duelo ácido sobre masculinidade"
+              "t": "Podemos conversa com emissários de Lula e quer indicar deputado para o governo",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml"
             },
             {
-              "t": "La falta de energía paraliza la Línea 17-Ouro del metro en SP",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/falta-de-energia-paralisa-linha-17-ouro-do-metro-em-sp.shtml",
-              "o": "Falta de energia paralisa Linha 17-Ouro do metrô em SP"
+              "t": "Como os franceses do Justice conquistaram o mundo com a trilha sonora de 'GTA 6'",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/como-os-franceses-do-justice-conquistaram-o-mundo-com-a-trilha-sonora-de-gta-6.shtml"
             },
             {
-              "t": "Lula se reunirá con ministros del STF y de Alcolumbre, que nomina a Salomão para el tribunal",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lula-vai-se-reunir-com-ministros-do-stf-e-alcolumbre-que-indica-salomao-para-a-corte.shtml",
-              "o": "Lula vai se reunir com ministros do STF e Alcolumbre, que indica Salomão para a corte"
+              "t": "Leopardo acima do peso na China é liberado da dieta por causa da idade",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/leopardo-acima-do-peso-na-china-e-liberado-da-dieta-por-causa-da-idade.shtml"
             }
           ]
         },
@@ -401,52 +384,44 @@
           "tr": true,
           "items": [
             {
-              "t": "Paulo Camargo",
-              "l": "https://economia.uol.com.br/colunas/paulo-camargo/2026/11/28/existem-dois-codigos-de-etica-na-nvidia.htm",
-              "img": "https://conteudo.imguol.com.br/c/home/74/2025/10/10/paulo-camargo-1760123221734_v2_100x100.png",
-              "o": "Paulo Camargo"
+              "t": "Daniela Lima",
+              "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/dani-lima-lula-enfrenta-critica-de-ala-pequena-mas-ruidosa-contra-trabuco.ghtm",
+              "img": "https://conteudo.imguol.com.br/c/home/4a/2025/09/10/daniela-lima-1757545302507_100x100.jpg?1757545310353"
             },
             {
-              "t": "Stefanie Rigamonti",
-              "l": "https://www1.folha.uol.com.br/colunas/painelsa/2026/11/bradesco-sob-trabuco-levou-banco-privado-a-favela-lembra-fundador-do-g10-favelas.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/d0/2025/10/29/stefanie-rigamonti-1761763992648_v2_100x100.jpg",
-              "o": "Stéfanie Rigamonti"
+              "t": "Julianne Cerasoli",
+              "l": "https://www.uol.com.br/esporte/colunas/pole-position/2026/11/28/bortoleto-isenta-camara-depois-de-ser-atrapalhado-nao-mudaria-minha-vida.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/f2/2022/06/21/julianne-cerasoli-autor-colorida-1655820371335_v2_100x100.png"
             },
             {
-              "t": "Reinaldo José Lopes",
-              "l": "https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/11/jurassic-park-faz-decolar-popularidade-de-dinos-diz-pesquisa.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/f9/2019/01/13/reinaldo-jose-lopes-1547406346161_100x100.jpg",
-              "o": "Reinaldo José Lopes"
+              "t": "Casagrande",
+              "l": "https://www.uol.com.br/esporte/futebol/colunas/casagrande/2026/11/27/sera-que-o-paulinho-nao-conseguira-mais-jogar-futebol.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/e3/2022/07/18/walter-casagrande-junior-1658138987222_v2_100x100.jpg"
             },
             {
-              "t": "Igor Patricio",
-              "l": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/11/china-pressiona-colombia-apos-visita-de-delegacao-de-deputados-a-taiwan.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/92/2023/01/20/igor-patrick-1674250820717_v2_100x100.jpg",
-              "o": "Igor Patrick"
+              "t": "Josias de Souza",
+              "l": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/11/28/com-trabuco-a-tiracolo-lula-ajusta-catecismo-economico.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/c0/2019/04/01/josias-de-souza-1554165233531_100x100.jpg"
             },
             {
-              "t": "Fabio Zanini",
-              "l": "https://www1.folha.uol.com.br/colunas/painel/2026/11/elogio-de-haddad-a-trabuco-ecoa-mensagem-de-banqueiro-para-petista-em-2022.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/1a/2020/08/17/fabio-zanini-blogs-1597669338323_100x100.jpg",
-              "o": "Fábio Zanini"
+              "t": "Sylvia Colombo",
+              "l": "https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/11/espriella-transforma-resgate-de-refens-em-espetaculo-pessoal.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/59/2025/08/31/retrato-da-colunista-sylvia-colombo-1756637840081_100x100.jpg"
             },
             {
-              "t": "Murilo Garavello",
-              "l": "https://www.uol.com.br/vida/colunas/missao-saber/2026/11/27/lacerda-chato-e-os-livros-sobre-falar-escrever-e-ir-direto-ao-ponto.htm",
-              "img": "https://conteudo.imguol.com.br/c/home/5a/2026/09/11/murilo-garavello-autor-1789124933067_v2_100x100.png",
-              "o": "Murilo Garavello"
+              "t": "Julián Fuks",
+              "l": "https://www.uol.com.br/ecoa/colunas/julian-fuks/2026/11/28/um-menino-sobe-ao-palco-o-cronista-e-seu-encontro-improvavel-com-a-musica.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/0f/2024/04/29/julian-fuks-1714423546680_100x100.jpg"
             },
             {
-              "t": "Noticias forestales",
-              "l": "https://www.uol.com.br/ecoa/colunas/noticias-da-floresta/2026/11/28/biologo-descobre-uma-amazonia-rosa-no-mar-de-ipanema.htm",
-              "img": "https://conteudo.imguol.com.br/c/home/9e/2025/05/17/noticias-da-floresta-1747503677509_v2_100x100.jpg",
-              "o": "Notícias da Floresta"
+              "t": "Celso de Barros",
+              "l": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/por-que-lula-escolheu-trabuco.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/17/2020/08/17/celso-rocha-de-barros-colorida-para-blogs-1597668527235_100x100.jpg"
             },
             {
-              "t": "Claudio Hebdo",
-              "l": "https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/11/gonet-vai-passar-a-boiada.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/6c/2022/12/15/claudio-hebdo-1671112940124_100x100.jpg",
-              "o": "Cláudio Hebdô"
+              "t": "Sakamoto",
+              "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/sakamoto-alckmin-e-o-curinga-de-lula-e-isso-gera-ciumes.ghtm",
+              "img": "https://conteudo.imguol.com.br/c/home/1e/2026/01/07/leonardo-sakamoto---colunista-1767818290321_v2_100x100.png"
             }
           ]
         }
@@ -474,28 +449,28 @@
               "img": "https://imagenes.elpais.com/resizer/v2/DBQ6GYAKPREXDLZ72MYFEOZ5GY.jpg?auth=13dacbfb2dc42f7f86124408684bf285a36b18a70a9f6ccd4800dc27e0037711"
             },
             {
-              "t": "La victoria del PSOE y otras sorpresas posibles, según las encuestas",
-              "l": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-11-28/la-victoria-del-psoe-y-otras-sorpresas-posibles-segun-las-encuestas.html"
-            },
-            {
               "t": "Feijóo viaja a Ceuta en la jornada de reflexión para pelear los últimos votos",
               "l": "https://elpais.com/espana/elecciones-generales/2026-11-28/feijoo-viaja-a-ceuta-en-la-jornada-de-reflexion-para-pelear-los-ultimos-votos.html",
               "img": "https://imagenes.elpais.com/resizer/v2/3DSFM3ZLYVHEBAQDE7WIZ2YBV4.jpg?auth=e7c3db10a68737ccba1502b6914c88b34b676757bb3916bba70385c0173b12a6"
             },
             {
-              "t": "Elecciones generales del 29-N, la jornada de reflexión en directo | Sánchez pasa el día haciendo deporte, Montero pasea con su perra y Rufián come con la familia, mientras Feijóo viaja a Ceuta",
-              "l": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/PQKYNKFGDJNRTCMFTRXCQLLMLY.jpg?auth=127f1633ccfc7d8ad256d951b0df2efd97000418bcd4d943aa3485e43db1e78f"
+              "t": "Del paseo en bici de Sánchez al viaje a Ceuta de Feijóo: así pasan el día de reflexión los candidatos al 29N",
+              "l": "https://elpais.com/videos/2026-11-28/del-paseo-en-bici-de-sanchez-al-viaje-a-ceuta-de-feijoo-asi-pasan-el-dia-de-reflexion-los-candidatos-al-29n.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/XKNI4ZDZRBAHTIGNZHTY2T5C6M.jpg?auth=7de8524d6a93a9db34773bd16f8dc7ed814285628a36f1da01144cd90ff759b2"
+            },
+            {
+              "t": "La victoria del PSOE y otras sorpresas posibles, según las encuestas",
+              "l": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-11-28/la-victoria-del-psoe-y-otras-sorpresas-posibles-segun-las-encuestas.html"
+            },
+            {
+              "t": "Centenarios con ganas de votar: cómo afronta el 29-N una generación que esperó décadas para poder ir a las urnas",
+              "l": "https://elpais.com/espana/elecciones-generales/2026-11-28/centenarios-con-ganas-de-votar-como-afronta-el-29-n-una-generacion-que-espero-decadas-para-poder-ir-a-las-urnas.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/UBRGRJXYLNCM7IGKBKYFDO7N5I.JPG?auth=bb80c856616fa24a438e71e13c65cd8a822fa3f909c1b8aa7bd5c7f55a6dabaa"
             },
             {
               "t": "De Broncano con Abascal a los zapatos de María Casado en el atril: los 13 momentos televisivos que han marcado esta campaña electoral",
               "l": "https://elpais.com/television/2026-11-28/de-broncano-con-abascal-a-los-zapatos-de-maria-casado-en-el-atril-los-13-momentos-televisivos-que-han-marcado-esta-campana-electoral.html",
               "img": "https://imagenes.elpais.com/resizer/v2/GQM6ZMXWTBCFVG5OQ5R4525F74.jpg?auth=f4ad59254ab93c33fa6360d4d91c8af56eb23a10bc7dc0af45c6505790532f50"
-            },
-            {
-              "t": "Las cosas por su nombre",
-              "l": "https://elpais.com/opinion/2026-11-28/las-cosas-por-su-nombre.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/I5FP2THCNFH25P4JGB6DJI4U3U.jpg?auth=f643c929ac8921c8138ab2411d7e01784c642c7a2ffbf5d8c6132b594cc69bf4"
             }
           ]
         },
@@ -503,6 +478,11 @@
           "n": "BBC Mundo",
           "tr": false,
           "items": [
+            {
+              "t": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
+              "l": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0c9/live/846ff750-e928-11f1-9890-c1c8780b8b9b.jpg"
+            },
             {
               "t": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
               "l": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
@@ -514,9 +494,9 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/84be/live/00fc7a60-eb30-11f1-8c00-ff7035d56586.jpg"
             },
             {
-              "t": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
-              "l": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f0c9/live/846ff750-e928-11f1-9890-c1c8780b8b9b.jpg"
+              "t": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
+              "l": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac89/live/d1e49360-eb5d-11f1-9cf7-135cfa88f02c.jpg"
             },
             {
               "t": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
@@ -529,14 +509,9 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cd9/live/56146c30-dd05-11f1-93e1-3b657b665bcf.jpg"
             },
             {
-              "t": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
+              "t": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
               "l": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7cf3/live/854361b0-ea8d-11f1-a739-457c2295eaba.jpg"
-            },
-            {
-              "t": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
-              "l": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30cc/live/e28d0810-ea76-11f1-a828-d384c0290f6b.jpg"
             },
             {
               "t": "Cómo \"Los viajes de Gulliver\" han logrado encantar tanto a niños como adultos por 300 años, a pesar de retratar lo peor de la humanidad",
@@ -556,44 +531,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Millones de niños están perdiendo cupones de alimentos",
-              "l": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html",
-              "o": "Millions of Children Are Losing Food Stamps"
+              "t": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
+              "l": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html"
             },
             {
-              "t": "Los ataques profundos de Ucrania aumentan en escala y alcance en toda Rusia y más allá",
-              "l": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-              "o": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
+              "t": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+              "l": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
             },
             {
-              "t": "Liberado de una famosa prisión siria, pero aún atrapado por su terror",
-              "l": "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
-              "o": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror"
+              "t": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+              "l": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
             },
             {
-              "t": "Mi entrenamiento con globos para el desfile del Día de Acción de Gracias de Macy's",
-              "l": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
-              "o": "My Balloon Training for the Macy’s Thanksgiving Day Parade"
+              "t": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+              "l": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
             },
             {
-              "t": "Algunos estadounidenses cancelaron o pospusieron las cenas de Acción de Gracias en medio de cortes de energía y tormentas.",
-              "l": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
-              "o": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms."
+              "t": "Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)",
+              "l": "https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html"
             },
             {
-              "t": "La vida de Pedro Pascal comenzó con una ruptura. Todavía está aceptándolo.",
-              "l": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-              "o": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It."
+              "t": "A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.",
+              "l": "https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html"
             },
             {
-              "t": "Lo que el hombre más rico del mundo les hizo a los niños más pobres del mundo",
-              "l": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
-              "o": "What the World’s Richest Man Did to the World’s Poorest Children"
+              "t": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
+              "l": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html"
             },
             {
-              "t": "Mis seis meses con Saddam Hussein",
-              "l": "https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html",
-              "o": "My Six Months With Saddam Hussein"
+              "t": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+              "l": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html"
             }
           ]
         },
@@ -602,44 +569,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Perspectiva: el nombre de un héroe sigue vivo",
-              "l": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-              "o": "Perspective: A hero's name lives on"
+              "t": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+              "l": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
             },
             {
-              "t": "Explosión en una escuela en el este de Afganistán deja 7 muertos y más de 90 heridos",
-              "l": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-              "o": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90"
+              "t": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+              "l": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
             },
             {
-              "t": "Una nueva ola de fiscales generales demócratas puede remodelar el sistema de justicia",
-              "l": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-              "o": "New wave of Democratic attorneys general may reshape the justice system"
+              "t": "Perspective: A hero's name lives on",
+              "l": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on"
             },
             {
-              "t": "La generación perdida de Sudán: la guerra está robando la infancia de millones",
-              "l": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-              "o": "Sudan's lost generation: War is stealing the childhood of millions"
+              "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "l": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
             },
             {
-              "t": "La tormenta de Acción de Gracias azota la costa este. Y las ventas del Black Friday alcanzarán niveles récord",
-              "l": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-              "o": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels"
+              "t": "New wave of Democratic attorneys general may reshape the justice system",
+              "l": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
             },
             {
-              "t": "La estrella del cine francés Gérard Depardieu será juzgada por violación y agresión sexual",
-              "l": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-              "o": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault"
+              "t": "Sudan's lost generation: War is stealing the childhood of millions",
+              "l": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
             },
             {
-              "t": "Desde los apagones del Día de Acción de Gracias hasta el Viernes Negro, un día festivo afectado por el mal tiempo y los problemas económicos",
-              "l": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-              "o": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes"
+              "t": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+              "l": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
             },
             {
-              "t": "¿Puede el lujo salvar a Macy's?",
-              "l": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-              "o": "Can luxury save Macy's?"
+              "t": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+              "l": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
             }
           ]
         }
