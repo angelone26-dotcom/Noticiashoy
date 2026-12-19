@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:31:47Z",
+  "updated": "2026-12-19T02:31:52Z",
   "paises": [
     {
       "id": "uy",
@@ -71,6 +71,10 @@
               "l": "https://www.elobservador.com.uy/opinion/el-tiempo-es-un-costo-n6067646"
             },
             {
+              "t": "Inumet amplió la alerta amarilla por tormentas fuertes: Montevideo y otros ocho departamentos afectados",
+              "l": "https://www.elobservador.com.uy/nacional/inumet-emitio-una-alerta-amarilla-tormentas-fuertes-las-localidades-afectadas-n6067664"
+            },
+            {
               "t": "Metsul advierte por un fin de año de \"alto riesgo\" con lluvias torrenciales y tormentas: qué pronostican Inumet y meteorólogos para Uruguay",
               "l": "https://www.elobservador.com.uy/nacional/metsul-advierte-un-fin-ano-alto-riesgo-lluvias-torrenciales-y-tormentas-que-pronostican-inumet-y-meteorologos-uruguay-n6067711",
               "img": "https://media.elobservador.com.uy/p/a343d51f81cde41298a2ee1db479a68c/adjuntos/362/imagenes/100/795/0100795714/1200x675/smart/image.png"
@@ -79,10 +83,6 @@
               "t": "\"¿Iba a esperar a que disparara?\": los argumentos de Fiscalía para archivar el caso del adolescente abatido por un policía en el Borro",
               "l": "https://www.elobservador.com.uy/nacional/iba-esperar-que-disparara-los-argumentos-fiscalia-archivar-el-caso-del-adolescente-abatido-un-policia-el-borro-n6067370",
               "img": "https://media.elobservador.com.uy/p/b65137db71be85cdff293dddbbdbbb65/adjuntos/362/imagenes/100/587/0100587662/1200x675/smart/20240410-policia-arma-patrullero-seguridad.jpg"
-            },
-            {
-              "t": "Inumet amplió la alerta amarilla por tormentas fuertes: Montevideo y otros ocho departamentos afectados",
-              "l": "https://www.elobservador.com.uy/nacional/inumet-emitio-una-alerta-amarilla-tormentas-fuertes-las-localidades-afectadas-n6067664"
             }
           ]
         },
@@ -90,6 +90,26 @@
           "n": "la diaria",
           "tr": false,
           "items": [
+            {
+              "t": "Cerro anunció a Pablo de Ambrosio como nuevo técnico",
+              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/cerro-anuncio-a-pablo-de-ambrosio-como-nuevo-tecnico/"
+            },
+            {
+              "t": "Renunció el director de la Comisión del Patrimonio Cultural de la Nación, Marcel Suárez",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/renuncio-el-director-de-la-comision-del-patrimonio-cultural-de-la-nacion-marcel-suarez/"
+            },
+            {
+              "t": "Asumieron los nuevos directores sociales del BPS",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/asumieron-los-nuevos-directores-sociales-del-bps/"
+            },
+            {
+              "t": "Trump dijo que “algo muy dramático y positivo sucederá con Cuba antes de dos años”",
+              "l": "https://ladiaria.com.uy/mundo/articulo/2026/12/trump-dijo-que-algo-muy-dramatico-y-positivo-sucedera-con-cuba-antes-de-dos-anos/"
+            },
+            {
+              "t": "Liga Uruguaya: Goes le ganó a Malvín de visitante y sigue líder solitario",
+              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/liga-uruguaya-goes-le-gano-a-malvin-de-visitante-y-sigue-lider-solitario/"
+            },
             {
               "t": "La fiesta de la diaria Radio se pasó para este sábado",
               "l": "https://ladiaria.com.uy/sobre-la-diaria/articulo/2026/12/la-fiesta-de-la-diaria-radio-se-paso-para-este-sabado/"
@@ -101,26 +121,6 @@
             {
               "t": "Tribunal de Apelaciones ratificó prisión domiciliaria para Mauricio Yurramendi",
               "l": "https://ladiaria.com.uy/justicia/articulo/2026/12/tribunal-de-apelaciones-ratifico-prision-domiciliaria-para-mauricio-yurramendi/"
-            },
-            {
-              "t": "“Un puerto de clase mundial”: inauguraron obras de remodelación y ampliación de la terminal de pasajeros de Colonia",
-              "l": "https://ladiaria.com.uy/colonia/articulo/2026/12/un-puerto-de-clase-mundial-inauguraron-obras-de-remodelacion-y-ampliacion-de-la-terminal-de-pasajeros-de-colonia/"
-            },
-            {
-              "t": "La Central Hortícola del Norte cumplió seis meses y busca ampliar su actividad comercial en 2027",
-              "l": "https://ladiaria.com.uy/salto/articulo/2026/12/la-central-horticola-del-norte-cumplio-seis-meses-y-busca-ampliar-su-actividad-comercial-en-2027/"
-            },
-            {
-              "t": "Adeoms llevó sus reclamos a la Junta, cuestionó la gestión de la intendencia y exigió responsabilidades por las denuncias",
-              "l": "https://ladiaria.com.uy/salto/articulo/2026/12/adeoms-llevo-sus-reclamos-a-la-junta-cuestiono-la-gestion-de-la-intendencia-y-exigio-responsabilidades-por-las-denuncias/"
-            },
-            {
-              "t": "Gobierno busca que el ajuste de tarifas de los servicios públicos “reflejen adecuadamente” los costos de producción, según Oddone",
-              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/gobierno-busca-que-el-ajuste-de-tarifas-de-los-servicios-publicos-reflejen-adecuadamente-los-costos-de-produccion-segun-oddone/"
-            },
-            {
-              "t": "Fechas y horarios confirmados para el debut de Nacional en la Copa Libertadores 2027",
-              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/fechas-y-horarios-confirmados-para-el-debut-de-nacional-en-la-copa-libertadores-2027/"
             }
           ]
         },
@@ -173,44 +173,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Un grupo de intelectuales criticó al Gobierno por los ataques a la prensa y a Agustín Salvia",
-              "l": "https://www.clarin.com/politica/grupo-intelectuales-critico-gobierno-ataques-prensa-agustin-salvia_0_d6CTffNom8.html",
-              "img": "https://www.clarin.com/img/2026/12/18/4e2JR_IFB_1200x630__1.jpg"
+              "t": "El IRS confirmó que los pagos de alivio de 300 dólares de Maine no están sujetos al impuesto federal sobre los ingresos",
+              "l": "https://www.clarin.com/estados-unidos/irs-confirmo-pagos-alivio-300-dolares-maine-sujetos-impuesto-federal-ingresos_0_OH3DITJyOg.html",
+              "img": "https://www.clarin.com/img/2025/02/14/C5Kz4cH7r_1200x630__1.jpg"
             },
             {
-              "t": "Trump prevé que pasará \"algo muy dramático y positivo\" en Cuba en los próximos dos años",
-              "l": "https://www.clarin.com/estados-unidos/trump-preve-que-pasara-algo-muy-dramatico-y-positivo-en-cuba-en-los-proximos-dos-anos_0_I3DiKTYnsm.html",
-              "img": "https://www.clarin.com/img/2026/09/03/opG8cy99-_1200x630__1.jpg"
+              "t": "Párense de Manos IV: Emiliano Vecchio le ganó a Brian Sarmiento en una pelea picante, con una patada polémica y una dura acusación final",
+              "l": "https://www.clarin.com/deportes/parense-manos-iv-emiliano-vecchio-gano-brian-sarmiento-pelea-picante-patada-polemica-dura-acusacion-final_0_jDuxTLznBh.html",
+              "img": "https://www.clarin.com/img/2026/12/19/2JJJUGsGu_1200x630__1.jpg"
             },
             {
-              "t": "\"Es como estar atrapado\": el crudo relato de Chano Charpentier sobre el disparo que casi le cuesta la vida y el coma que atravesó",
-              "l": "https://www.clarin.com/fama/atrapado-crudo-relato-chano-charpentier-disparo-cuesta-vida-coma-atraveso_0_3PxxwG7OZO.html",
-              "img": "https://www.clarin.com/img/2026/12/18/u2kVUbiDq_1200x630__1.jpg"
+              "t": "El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por corrupción",
+              "l": "https://www.clarin.com/politica/juez-lijo-envio-causa-manuel-adorni-penal-economico-investigan-corrupcion_0_dNJimH4ztJ.html",
+              "img": "https://www.clarin.com/img/2026/06/27/yMGeHXlDK_1200x630__1.jpg"
             },
             {
-              "t": "Trump descarta haber considerado a Bill Pulte como embajador en ONU, pero elogia su labor",
-              "l": "https://www.clarin.com/estados-unidos/trump-descarta-haber-considerado-a-bill-pulte-como-embajador-en-onu-pero-elogia-su-labor_0_ZCLXbPOqmG.html",
-              "img": "https://www.clarin.com/img/2026/08/27/-I2w8bjWX_1200x630__1.jpg"
+              "t": "Horóscopo de hoy, sábado 19 de diciembre: las predicciones para la salud, el amor y el dinero",
+              "l": "https://www.clarin.com/astrologia/horoscopo-hoy-sabado-19-diciembre-predicciones-salud-amor-dinero_0_xx0asEKwt1.html",
+              "img": "https://www.clarin.com/img/2020/07/07/Fpk73rLHR_1200x630__1.jpg"
             },
             {
-              "t": "\"Hice lo que pude, se me vino encima, perdón\": las últimas palabras del chofer que murió en un choque en Brasil",
-              "l": "https://www.clarin.com/sociedad/hice-pude-vino-encima-perdon-ultimas-palabras-chofer-murio-choque-brasil_0_N87nCuJDB9.html",
-              "img": "https://www.clarin.com/img/2026/12/18/6s0wTuxE-_1200x630__1.jpg"
+              "t": "Horóscopo Piscis de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+              "l": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-19-diciembre-2026-predicciones-salud-amor-dinero_0_AYhsLMTilb.html",
+              "img": "https://www.clarin.com/img/2020/07/07/CARw9hXRq_1200x630__1.jpg"
             },
             {
-              "t": "Retroceso económico en Cuba en 2026 será peor que durante la pandemia, por presión de EEUU",
-              "l": "https://www.clarin.com/estados-unidos/retroceso-economico-en-cuba-en-2026-sera-peor-que-durante-la-pandemia-por-presion-de-eeuu_0_h6qs1xeakX.html",
-              "img": "https://www.clarin.com/img/2026/09/03/opG8cy99-_1200x630__1.jpg"
+              "t": "Rubio determina que los refugiados somalíes sin residencia permanente pueden ser deportados de EEUU",
+              "l": "https://www.clarin.com/estados-unidos/rubio-determina-que-los-refugiados-somalies-sin-residencia-permanente-pueden-ser-deportados-de-eeuu_0_2RH6zwNvzP.html",
+              "img": "https://www.clarin.com/img/2026/07/30/knP6xNUVh_1200x630__1.jpg"
             },
             {
-              "t": "Wall Street cierra al alza y mantiene tendencia positiva pese a la caída de Micron",
-              "l": "https://www.clarin.com/estados-unidos/wall-street-cierra-al-alza-y-mantiene-tendencia-positiva-pese-a-la-caida-de-micron_0_jBhYGn3xun.html",
-              "img": "https://www.clarin.com/img/2026/09/03/SdD3Jbupq_1200x630__1.jpg"
+              "t": "Horóscopo Acuario de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+              "l": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-19-diciembre-2026-predicciones-salud-amor-dinero_0_JHXGobEhBd.html",
+              "img": "https://www.clarin.com/img/2020/07/07/3aUZrbf7g_1200x630__1.jpg"
             },
             {
-              "t": "Juez de EEUU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
-              "l": "https://www.clarin.com/estados-unidos/juez-de-eeuu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas_0_6MQCNnnP1s.html",
-              "img": "https://www.clarin.com/img/2026/08/27/-I2w8bjWX_1200x630__1.jpg"
+              "t": "Horóscopo Capricornio de hoy, 19 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+              "l": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-19-diciembre-2026-predicciones-salud-amor-dinero_0_Q6TtRMfJZW.html",
+              "img": "https://www.clarin.com/img/2020/07/07/oBXiT9egH_1200x630__1.jpg"
             }
           ]
         },
@@ -219,44 +219,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
+              "t": "Agenda de TV y streaming del sábado: Belgrano - River, Madryn - Colón, ligas europeas y tenis",
+              "l": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-sabado-belgrano-river-madryn-colon-ligas-europeas-y-tenis-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/4GQ6PNCNXVHLVLIOSYL76EMTBU.jpg?auth=85f128710d816b416f01cf14eaf85da9aecf1425bfc74047b829e6092160276e&smart=true&width=2000&height=1333"
+            },
+            {
+              "t": "Javier Milei hablará en cadena nacional el próximo martes 22 de diciembre a las 20.30",
               "l": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
               "img": "https://resizer.glanacion.com/resizer/v2/X6ROOE2KCJGSTOKWHXHQ4VL2S4.JPG?auth=4489efe528252a23f0dd5fac8c8d2058bacf811a5dcef71192aa436681329e92&smart=true&width=2000&height=1333"
             },
             {
-              "t": "Cami Mayan se impuso ante Luli González en Párense de Manos IV tras un fallo dividido",
-              "l": "https://www.lanacion.com.ar/espectaculos/cami-mayan-se-impuso-ante-luli-gonzalez-en-parense-de-manos-iv-tras-un-fallo-dividido-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/7DBUHIQ3OBHCJJCJECBTOUN424.jpg?auth=9495b43efb16657159d53148444292b4bae9b72494fb26ca13a0d2501a439103&smart=true&width=814&height=571"
+              "t": "Jorge Sampaoli anunció que “iniciará acciones legales” contra L’equipe por acusarlo de fumar marihuana con Pablo Longoria",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/jorge-sampaoli-anuncio-que-iniciara-acciones-legales-contra-lequipe-por-acusarlo-de-fumar-marihuana-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/TY2CGNEDA5DJJH5HS4ZRLT3BAI.JPG?auth=33b1c60b8a3e708dd3bb6e62e31932478bec523ee76509156e573af59fbc8c37&smart=true&width=1836&height=1333"
             },
             {
-              "t": "Horacio Marín habló sobre el paquete bomba que recibió en la sede de YPF y fue desactivado por la Policía : “No tengo miedo”",
-              "l": "https://www.lanacion.com.ar/politica/horacio-marin-sobre-el-episodio-del-paquete-bomba-en-la-sede-de-ypf-no-voy-a-bajar-los-brazos-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/7DLXRGCOPNA3VCYFVYE5KDO26Q.jpg?auth=9fb6f57d612f132ab8b6d5ed964ecf488e6869183200dabc7adde51dd341223d&smart=true&width=2000&height=1333"
+              "t": "Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ensueño para aplaudir de pie",
+              "l": "https://www.lanacion.com.ar/deportes/tenis/un-lujo-de-camilo-ugo-carabelli-para-cerrar-el-ano-el-arte-del-contraataque-con-un-tiro-de-ensueno-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/H6TXHYAQB5GMFMB5KQ4RMCHVIE.jpeg?auth=08a3e2c0b5ddc2517d7210ede47260a5bb84e615a4491376e6abb6cae481279b&smart=true&width=2000&height=1333"
             },
             {
-              "t": "Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío a un funcionario",
-              "l": "https://www.lanacion.com.ar/politica/milei-definio-el-episodio-en-ypf-como-un-intento-de-atentado-y-revelo-que-hubo-otro-envio-a-un-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/OPAOWLXAIZGUJPQK3MCHKK2T7A.jpg?auth=0e959025b585675338c52344dc4b1631c9b17029a1c64feb9e6733b381581cc2&smart=true&width=1040&height=693"
+              "t": "El precio que paga Milei por su fin de año feliz",
+              "l": "https://www.lanacion.com.ar/ideas/el-precio-que-paga-milei-por-su-fin-de-ano-feliz-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/56N42YONPFGE5HOY3UI65WCWPI.jpg?auth=0115ef128bc66d41145ca9a07da01db785c4f83971a1740cf7e974499f01ea94&smart=true&width=2000&height=1333"
             },
             {
-              "t": "Investigadores, intelectuales y periodistas respaldaron a Salvia y alertaron sobre las agresiones de Milei y los riesgos para la democracia",
-              "l": "https://www.lanacion.com.ar/politica/investigadores-intelectuales-y-periodistas-respaldaron-a-salvia-y-alertaron-sobre-las-agresiones-de-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/DCYWDKONT5HLRMYSTRP32NZX3E.jpg?auth=aa90aa1d679cf37144883e705ca33167363b0786a2894b5eb03067f94540d7dd&smart=true&width=2000&height=1333"
+              "t": "Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kirchner”",
+              "l": "https://www.lanacion.com.ar/politica/elisa-carrio-exdiputada-nacional-me-parece-bien-que-le-saquen-la-tobillera-a-cristina-kirchner-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/GC56IGJA6BCCHKCPDHBEFARLRQ.png?auth=8e1ffb9e1c98a830a050e342c8d481ce0676dc6e42d056181647b9b5fd281d5f&smart=true&width=640&height=393"
             },
             {
-              "t": "Otra mujer fue detenida como parte de la red que facilitó la fuga del exterrorista italiano Leonardo Bertulazzi",
-              "l": "https://www.lanacion.com.ar/seguridad/otra-mujer-fue-detenida-como-parte-de-la-red-que-facilito-la-fuga-del-exterrorista-italiano-leonardo-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/RKUCSEY6UZFLRKJS74R5BK26UA.jpg?auth=67cc607e400a7f7e271fda89865f33cad38427155ba01afc3bef5d6f55cfc82a&smart=true&width=424&height=325"
+              "t": "Sanciones a Olympique por incidentes y exceso de gastos: multa, puertas cerradas y descuento de un punto",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/sanciones-a-olympique-por-incidentes-y-exceso-de-gastos-multa-puertas-cerradas-y-descuento-de-un-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/37HKT4IMIZAMLLT5EWKPCIN3UA.JPG?auth=aefb20da667c9ac95d037523361081bb17bbe475131d0a124cceac1edda9a44b&smart=true&width=2000&height=1332"
             },
             {
-              "t": "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mostrarle que existe una alternativa mejor”",
-              "l": "https://www.lanacion.com.ar/salud/gustavo-saposnik-neurologopara-que-una-persona-modifique-una-conducta-no-alcanza-con-mostrarle-que-nid16122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/FM5KMPSYQZDAXN4N2HUCATZAWE.jpg?auth=efeb098f5f75d440b09719a4fa3d7f898bace79570846869cbc88a35c11a4933&smart=true&width=5198&height=3465"
-            },
-            {
-              "t": "Inter cerró su año goleando 5-1 a Lecce y no le pierde pisada al líder Lazio: las ¿dos? asistencias de Lautaro Martínez",
-              "l": "https://www.lanacion.com.ar/deportes/futbol/inter-cerro-su-ano-goleando-5-1-a-lecce-y-no-le-pierde-pisada-al-lider-lazio-las-dos-asistencias-de-nid18122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/H4JQZ5I5ORBPFP6HBL66ROZ374.jpg?auth=27b2ae0c51a2bc76e52a7c28a413bb660f72c88b7e1c7426cdb77274f50b1fc1&smart=true&width=2000&height=1332"
+              "t": "Cómo son los inviernos en Arizona y sus principales ciudades",
+              "l": "https://www.lanacion.com.ar/estados-unidos/arizona/como-son-los-inviernos-en-arizona-y-sus-principales-ciudades-nid18122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/JSARQGM4LNGGPH2C4TSWSOHIIE.jpg?auth=91487e2219be81802f7f39b1bb02dfcae8fb555210067fa4c3081b5ec4e531ed&smart=true&width=2000&height=1333"
             }
           ]
         },
@@ -267,7 +267,17 @@
             {
               "t": "Los morosos incobrables, bajo la alfombra",
               "l": "https://www.pagina12.com.ar/2026/12/18/los-morosos-incobrables-bajo-la-alfombra/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/HFSDCZLCHFRWKYTEMEYTMNBTGA.jpg?auth=f8e059b1265fc7e76b1f4334a89f541068f6333ba83e8e95f21814178e144eae&smart=true&width=5616&height=3744"
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/B5743GOAKFE2TJQ32KNCWDPDP4.jpg?auth=6e2bd9974d8d2bad9375ec54857a3796a2b9661f24a15cc5670b35bbe0136547&smart=true&width=2560&height=1707"
+            },
+            {
+              "t": "Avanza la investigación por las amenazas contra los jueces que decidieron quitarle la tobillera a Cristina Kirchner",
+              "l": "https://www.pagina12.com.ar/2026/12/19/avanza-la-investigacion-por-las-amenazas-contra-los-jueces-que-decidieron-quitarle-la-tobillera-a-cristina-kirchner/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/YHPLMTLKGJAE5CS5BBHMHVZP34.jpg?auth=633a1b0bb94d55fa04f5728b70727b82c4ddd56d1142364620b3347edce88a40&smart=true&width=1800&height=1200"
+            },
+            {
+              "t": "Últimas sesiones del año a la medida de EE.UU.",
+              "l": "https://www.pagina12.com.ar/2026/12/18/ultimas-sesiones-del-ano-a-la-medida-de-eeuu/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/L5NNIUSSXRE6JLPTZJLSJJ3IGQ.JPG?auth=5ec175fd731ffba3af2cdac348d0c7b910193af98eb2a1d9594daffb976b0318&smart=true&width=3000&height=2000"
             },
             {
               "t": "El desempleo aumentó en el tercer trimestre y trepó al 8,3%: hay 1,9 millones de desocupados",
@@ -275,24 +285,14 @@
               "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GHUWCVQHS5EBDIRKFQOXUJWVWY.jpg?auth=83ab8af0fd06068cdeb5baf667b42e03538a4405e219653208df4d27c75a818a&smart=true&width=2222&height=1482"
             },
             {
+              "t": "Ahora Manuel Adorni será solo investigado por evasión",
+              "l": "https://www.pagina12.com.ar/2026/12/19/ahora-manuel-adorni-sera-solo-investigado-por-evasion/",
+              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/ZYTV6XGLDZA3FJLT3ZKXF2T3WU.jpg?auth=9021eea2aac4a5beb08edfae8ce3f95c5d45927b628ee5ba1d982b824d4e3159&smart=true&width=2071&height=1381"
+            },
+            {
               "t": "Milei hablará por cadena nacional y confirmó la fecha de la entrevista con Rosemblat",
               "l": "https://www.pagina12.com.ar/2026/12/18/milei-hablara-por-cadena-nacional-y-confirmo-la-fecha-de-la-entrevista-con-rosemblat/",
               "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/CNH6BQHTMZC3BNTGWFHMVUCQZA.JPG?auth=94e17d5e7088c86105aea756ad2c8700c0ade8aa91a7edfad7a4053de2cf18b9&smart=true&width=1984&height=1385"
-            },
-            {
-              "t": "Bullrich se despega de Milei y admite que la economía puede complicar al Gobierno en 2027",
-              "l": "https://www.pagina12.com.ar/2026/12/18/bullrich-se-despega-de-milei-y-admite-que-la-economia-puede-complicar-al-gobierno-en-2027/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/H6DZKMRJQFFF5O2DUKNIDZHMHA.jpg?auth=b5294848de65b93fcf80229fcbf254b58963f5424470caa127897e8b410fdec7&smart=true&width=3000&height=2000"
-            },
-            {
-              "t": "Amenazaron a los jueces que le sacaron la tobillera a Cristina Kirchner",
-              "l": "https://www.pagina12.com.ar/2026/12/18/amenazaron-a-los-jueces-que-le-sacaron-la-tobillera-a-cristina-kirchner/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/YHPLMTLKGJAE5CS5BBHMHVZP34.jpg?auth=633a1b0bb94d55fa04f5728b70727b82c4ddd56d1142364620b3347edce88a40&smart=true&width=1800&height=1200"
-            },
-            {
-              "t": "¿Por qué Milei puede ser reelecto a pesar de la crisis?",
-              "l": "https://www.pagina12.com.ar/2026/12/18/por-que-milei-puede-ser-reelecto-a-pesar-de-la-crisis/",
-              "img": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/D5QHXPLCK5FUJI64Y2WJP7JWPQ.jpg?auth=27f9ae596a61239335f38b4d259a6ac128cfa19e4ec427adacc76a081eac8e5f&smart=true&width=1920&height=1080"
             }
           ]
         }
@@ -307,44 +307,44 @@
           "tr": true,
           "items": [
             {
-              "t": "Víctima de 'estafa de consorcio' perdió R$ 5.600 al pagar la entrada del auto que usaría para recoger a su hijo en MG: 'Muy frustrante'",
-              "l": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/18/vitima-de-golpe-do-consorcio-perdeu-r-56-mil-ao-pagar-entrada-de-carro-que-usaria-para-buscar-filho-em-mg-muito-frustrante.ghtml",
-              "o": "Vítima de 'golpe do consórcio' perdeu R$ 5,6 mil ao pagar entrada de carro que usaria para buscar filho em MG: 'Muito frustrante'"
+              "t": "MP denuncia al jugador Antony por violencia psicológica y ataques contra ex en Brasil e Inglaterra",
+              "l": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/mp-denuncia-jogador-antony-por-violencia-psicologica-e-agressoes-contra-ex-no-brasil-e-na-inglaterra.ghtml",
+              "o": "MP denuncia jogador Antony por violência psicológica e agressões contra ex no Brasil e na Inglaterra"
             },
             {
-              "t": "Los comercios tendrán horario ampliado y cerrarán en Navidad y Año Nuevo en Cuiabá y Várzea Grande (MT)",
-              "l": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/18/comercio-tera-horario-estendido-e-fechara-no-natal-e-ano-novo-em-cuiaba-e-varzea-grande-mt.ghtml",
-              "o": "Comércio terá horário estendido e fechará no Natal e Ano Novo em Cuiabá e Várzea Grande (MT)"
+              "t": "Carrera de triatlón en Santos tiene final apasionante y sorprendente",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/prova-de-triatlo-em-santos-tem-final-emocionante-e-surpreendente.ghtml",
+              "o": "Prova de triatlo em Santos tem final emocionante e surpreendente"
             },
             {
-              "t": "12 kg de pescado acaban en las calles y son recogidos por vecinos tras tormenta en MG",
-              "l": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/18/peixes-de-12-kg-vao-parar-nas-ruas-e-sao-recolhidos-por-moradores-apos-temporal-em-mg.ghtml",
-              "o": "Peixes de 12 kg vão parar nas ruas e são recolhidos por moradores após temporal em MG"
+              "t": "Votos en el Congreso de EE.UU. exponen diferencias entre Trump y su partido republicano",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/votacoes-no-congresso-dos-eua-expoem-divergencias-entre-trump-e-o-partido-dele-o-republicano.ghtml",
+              "o": "Votações no Congresso dos EUA expõem divergências entre Trump e o partido dele, o Republicano"
             },
             {
-              "t": "Investigadores evalúan el uso de biogel para limpiar playas afectadas por manchas de petróleo",
-              "l": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/18/pesquisadores-avaliam-uso-de-biogel-para-limpar-praias-atingidas-por-manchas-de-oleo.ghtml",
-              "o": "Pesquisadores avaliam uso de biogel para limpar praias atingidas por manchas de óleo"
+              "t": "Caso Maestro: Mendonça ordena el bloqueo de bienes de Ibaneis Rocha, ex gobernador del Distrito Federal, y presidente de União Brasil",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/caso-master-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-ex-governador-do-df-e-do-presidente-do-uniao-brasil.ghtml",
+              "o": "Caso Master: Mendonça determina bloqueio de bens de Ibaneis Rocha, ex-governador do DF, e do presidente do União Brasil"
             },
             {
-              "t": "VIDEOS: Jornal Anhanguera 2da Edición-A este viernes 18 de diciembre de 2026",
-              "l": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-sexta-feira-18-de-dezembro-de-2026.ghtml",
-              "o": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta sexta-feira, 18 de dezembro de 2026"
+              "t": "Madre que agredió a sus hijos en la calle en Patrocínio Paulista es acusada de tortura, dice la policía; investigado por omisión fue detenido",
+              "l": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/18/mae-que-agrediu-filhos-na-rua-em-patrocinio-paulista-e-denunciada-por-tortura-diz-policia-investigado-por-omissao-foi-preso.ghtml",
+              "o": "Mãe que agrediu filhos na rua em Patrocínio Paulista é denunciada por tortura, diz polícia; investigado por omissão foi preso"
             },
             {
-              "t": "VIDEO: perro es rescatado del techo de una iglesia en MT",
-              "l": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/18/video-cachorro-e-resgatado-do-telhado-de-igreja-em-mt.ghtml",
-              "o": "VÍDEO: cachorro é resgatado do telhado de igreja em MT"
+              "t": "50 millones de ultraligeros decoran el Centro Histórico de Salvador en una fiesta navideña que rinde homenaje a la cultura bahiana",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/50-milhoes-de-microlampadas-enfeitam-centro-historico-de-salvador-em-festa-de-natal-que-e-uma-homenagem-a-cultura-baiana.ghtml",
+              "o": "50 milhões de microlâmpadas enfeitam Centro Histórico de Salvador em festa de Natal que é uma homenagem à cultura baiana"
             },
             {
-              "t": "Policía identifica a conductor sospechoso de atropellar y matar a 'Papá Noel de Botuverá' a 12 días de Navidad en SC",
-              "l": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/policia-identifica-motorista-suspeito-de-atropelar-e-matar-papai-noel-de-botuvera-a-12-dias-do-natal-em-sc.ghtml",
-              "o": "Polícia identifica motorista suspeito de atropelar e matar 'Papai Noel de Botuverá' a 12 dias do Natal em SC"
+              "t": "Estudio inédito muestra que Brasil tiene 500 centros de datos, la mayoría en la Región Sudeste",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/estudo-inedito-mostra-que-brasil-tem-500-data-centers-a-maior-parte-na-regiao-sudeste.ghtml",
+              "o": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste"
             },
             {
-              "t": "BYD alcanza más de 400.000 autos vendidos desde su llegada a Brasil y proyecta nuevos récords",
-              "l": "https://g1.globo.com/globonews/jornal-das-dez/especial-publicitario/byd-jornal-das-dez/noticia/2026/12/18/byd-alcanca-mais-de-400-mil-carros-vendidos-desde-sua-chegada-no-brasil-e-projeta-novos-recordes.ghtml",
-              "o": "BYD alcança mais de 400 mil carros vendidos desde sua chegada no Brasil e projeta novos recordes"
+              "t": "Bebé nace en una estación de bomberos después de que sus padres pidieran ayuda para el nacimiento en BA",
+              "l": "https://g1.globo.com/ba/bahia/noticia/2026/12/18/bebe-nasce-em-quartel-na-ba.ghtml",
+              "o": "Bebê nasce em quartel do Corpo de Bombeiros após pais pedirem ajuda com parto na BA"
             }
           ]
         },
@@ -353,44 +353,44 @@
           "tr": true,
           "items": [
             {
-              "t": "El árbol de Navidad 'seco' de Justin Bieber se convierte en meme: '¿Estás necesitado?'",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/arvore-de-natal-sequinha-de-justin-bieber-vira-meme-ta-passando-necessidade.shtml",
-              "o": "Árvore de Natal 'sequinha' de Justin Bieber vira meme: 'Tá passando necessidade?'"
+              "t": "Restaurante se burla de Nicky Hilton tras controversia sobre ensalada de langosta",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/restaurante-ironiza-nicky-hilton-apos-polemica-com-salada-de-lagosta.shtml",
+              "o": "Restaurante ironiza Nicky Hilton após polêmica com salada de lagosta"
             },
             {
-              "t": "'A Praça É Nossa' pasa a otro canal, dice hijo de Carlos Alberto de Nóbrega",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/a-praca-e-nossa-vai-para-outro-canal-diz-filho-de-carlos-alberto-de-nobrega.shtml",
-              "o": "'A Praça É Nossa' vai para outro canal, diz filho de Carlos Alberto de Nóbrega"
+              "t": "La portada del libro no es un trabajo de autor, sino una colaboración, dice la diseñadora Oga Mendonça",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/capa-de-livro-nao-e-trabalho-autoral-mas-colaboracao-diz-designer-oga-mendonca.shtml",
+              "o": "Capa de livro não é trabalho autoral, mas colaboração, diz designer Oga Mendonça"
             },
             {
-              "t": "La junta directiva de Nvidia le dice al Congreso que tenía que traer de vuelta a Jensen Huang",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/conselho-da-nvidia-diz-ao-congresso-que-teve-de-trazer-jensen-huang-de-volta.shtml",
-              "o": "Conselho da Nvidia diz ao Congresso que teve de trazer Jensen Huang de volta"
+              "t": "Aprende a hacer panettone paso a paso como en las panaderías artesanales.",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/comida/2026/12/aprenda-a-fazer-panetone-em-passo-a-passo-igual-ao-das-padarias-artesanais.shtml",
+              "o": "Aprenda a fazer panetone em passo a passo igual ao das padarias artesanais"
             },
             {
-              "t": "La autoestima de Janones",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/a-autoestima-de-janones.shtml",
-              "o": "A autoestima de Janones"
+              "t": "J&F y Amil firman como primeros patrocinadores de los espectáculos de inauguración y pagan R$ 15 millones",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/jf-e-amil-assinam-como-primeiras-patrocinadoras-de-shows-da-posse-e-pagam-r-15-mi.shtml",
+              "o": "J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi"
             },
             {
-              "t": "Un naufragio en Lampedusa mata a 15 inmigrantes, entre ellos un niño que llevaba una camiseta con la palabra \"esperanza\"",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/naufragio-em-lampedusa-mata-15-migrantes-incluindo-crianca-que-vestia-camiseta-com-palavra-esperanca.shtml",
-              "o": "Naufrágio em Lampedusa mata 15 migrantes, incluindo criança que vestia camiseta com palavra 'esperança'"
+              "t": "Ex director general de GE detenido en Lava Jato y liberado por el STF dice que pensó en suicidarse: 'No creo en la justicia'",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ex-ceo-da-ge-preso-na-lava-jato-e-solto-pelo-stf-diz-que-pensou-em-se-matar-nao-acredito-na-justica.shtml",
+              "o": "Ex-CEO da GE preso na Lava Jato e solto pelo STF diz que pensou em se matar: 'não acredito na Justiça'"
             },
             {
-              "t": "¿Fachin domará a las bestias?",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/fachin-vai-domar-as-feras.shtml",
-              "o": "Fachin vai domar as feras?"
+              "t": "Escuelas de samba inician ensayos técnicos para el Carnaval de Anhembi",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/escolas-de-samba-iniciam-ensaios-tecnicos-para-carnaval-no-anhembi.shtml",
+              "o": "Escolas de samba iniciam ensaios técnicos para Carnaval no Anhembi"
             },
             {
-              "t": "ONU aprueba resolución que detalla fin de misión de paz en Líbano",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onu-aprova-resolucao-detalhando-fim-da-missao-de-paz-no-libano.shtml",
-              "o": "ONU aprova resolução detalhando fim da missão de paz no Líbano"
+              "t": "Manchester United se hunde en crisis y corre riesgo de descender de la Premier League",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/manchester-united-se-afunda-em-crise-e-corre-risco-de-ser-rebaixado-na-premier-league.shtml",
+              "o": "Manchester United se afunda em crise e corre risco de ser rebaixado na Premier League"
             },
             {
-              "t": "Invitado al MEC, Fonteles construyó un grupo educativo privado en Piauí",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/convidado-para-o-mec-fonteles-construiu-grupo-educacional-privado-no-piaui.shtml",
-              "o": "Convidado para o MEC, Fonteles construiu grupo educacional privado no Piauí"
+              "t": "La Navidad exige que las marcas escuchen antes de hablar",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/renata-gomide/2026/12/o-natal-pede-marcas-que-escutem-antes-de-falar.shtml",
+              "o": "O Natal pede marcas que escutem antes de falar"
             }
           ]
         },
@@ -510,14 +510,19 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a3d/live/2b7ed8d0-fa5a-11f1-83aa-1be806eb3ef7.jpg"
             },
             {
+              "t": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+              "l": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9dc/live/691a3ea0-fb27-11f1-b476-73bd23d0bc34.jpg"
+            },
+            {
               "t": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
               "l": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/110f/live/43ba30d0-fae0-11f1-9a3b-5d1eca5dc5f4.jpg"
             },
             {
-              "t": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
-              "l": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9dc/live/691a3ea0-fb27-11f1-b476-73bd23d0bc34.jpg"
+              "t": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+              "l": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5aa/live/c070aa00-fb3a-11f1-b2e7-37090b85b16f.png"
             },
             {
               "t": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
@@ -538,11 +543,6 @@
               "t": "Queda en libertad en EE.UU. un hombre que pasó 30 años en el corredor de la muerte y estuvo al borde de la ejecución 9 veces",
               "l": "https://www.bbc.com/mundo/articles/cqly4yjvr8p6o?at_medium=RSS&at_campaign=rss",
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg"
-            },
-            {
-              "t": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
-              "l": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6c8d/live/8e3a9250-fad4-11f1-9a3b-5d1eca5dc5f4.jpg"
             }
           ]
         }
@@ -557,19 +557,19 @@
           "tr": true,
           "items": [
             {
-              "t": "Los dolientes se reúnen en el funeral de Jacky Liang y dicen que se ven a sí mismos en él",
-              "l": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
-              "o": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him"
+              "t": "Luigi Mangione condenado a 35 años por el asesinato del director ejecutivo de UnitedHealthcare",
+              "l": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+              "o": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO"
             },
             {
-              "t": "Fotos: En el funeral de Jacky Liang, los dolientes llegan a Brooklyn para presentar sus respetos",
-              "l": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
-              "o": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects"
+              "t": "Trump no es el único presidente al que Jensen Huang presionó a China",
+              "l": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+              "o": "Trump Isn’t the Only President That Jensen Huang Pushed on China"
             },
             {
-              "t": "“Simplemente explotó”: la gran participación en las protestas de Liang Jiecai aturde a los activistas",
-              "l": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-              "o": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists"
+              "t": "Estados Unidos agrega docenas de empresas a su lista negra comercial",
+              "l": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+              "o": "U.S. Adds Dozens of Companies to Trade Blacklist"
             },
             {
               "t": "La junta directiva de Nvidia le dice al Congreso que tenía que traer de vuelta a Jensen Huang",
@@ -582,19 +582,19 @@
               "o": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance"
             },
             {
-              "t": "Panel del Senado exige informes de inteligencia sobre el desvío de chips a China",
-              "l": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-              "o": "Senate Panel Demands Intelligence Reports on Chip Diversion to China"
+              "t": "Los dolientes se reúnen en el funeral de Jacky Liang y dicen que se ven a sí mismos en él",
+              "l": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+              "o": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him"
+            },
+            {
+              "t": "“Simplemente explotó”: la gran participación en las protestas de Liang Jiecai aturde a los activistas",
+              "l": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+              "o": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists"
             },
             {
               "t": "La Cámara de los Lores del Reino Unido sobrevivió siglos. ¿Es así como termina?",
               "l": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
               "o": "The UK’s House of Lords Survived Centuries. Is This How It Ends?"
-            },
-            {
-              "t": "La primera lista de tareas pendientes de 100 horas de los demócratas: Medicaid, Irán y los aranceles",
-              "l": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
-              "o": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs"
             }
           ]
         },
@@ -602,6 +602,11 @@
           "n": "NPR",
           "tr": true,
           "items": [
+            {
+              "t": "El representante Cory Mills remitió al Departamento de Justicia por pagos en efectivo y presunta mala conducta",
+              "l": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+              "o": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct"
+            },
             {
               "t": "El Congreso aprueba el tan esperado proyecto de ley agrícola, con un retraso de 2 años en los recortes federales de SNAP",
               "l": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
@@ -636,11 +641,6 @@
               "t": "La organización que fundó Charlie Kirk mira hacia un futuro post-Trump",
               "l": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
               "o": "The organization Charlie Kirk founded looks to a post-Trump future"
-            },
-            {
-              "t": "El Congreso anula el veto del proyecto de ley Epstein de Trump. Y Luigi Mangione enfrenta sentencia",
-              "l": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-              "o": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing"
             }
           ]
         }
