@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:46:00Z",
+  "updated": "2026-12-27T10:01:33Z",
   "paises": [
     {
       "id": "uy",
@@ -128,40 +128,8 @@
         {
           "n": "Teledoce",
           "tr": false,
-          "items": [
-            {
-              "t": "Camión de basura de Cerro Largo volcó y quedó de costado en la ruta 26 tras maniobra para no chocar de frente contra una camioneta",
-              "l": "https://www.teledoce.com/telemundo/policiales/camion-de-basura-de-cerro-largo-volco-y-quedo-de-costado-en-la-ruta-26-tras-maniobra-para-no-chocar-de-frente-contra-una-camioneta/"
-            },
-            {
-              "t": "Preocupación en Paysandú por rápida crecida del río: de continuar al ritmo que viene, se desatará la alerta de evacuación",
-              "l": "https://www.teledoce.com/telemundo/nacionales/preocupacion-en-paysandu-por-rapida-crecida-del-rio-de-continuar-al-ritmo-que-viene-se-desatara-la-alerta-de-evacuacion/"
-            },
-            {
-              "t": "Crece la tensión: Ejército de EE.UU. trasladó cerca de 20 aviones cisterna hacia bases situadas en Florida, cerca de Cuba",
-              "l": "https://www.teledoce.com/telemundo/internacionales/crece-la-tension-ejercito-de-ee-uu-traslado-cerca-de-20-aviones-cisterna-hacia-bases-situadas-en-florida-cerca-de-cuba/"
-            },
-            {
-              "t": "Un uruguayo de 64 años fue asesinado en La Plata por su hijo tras una discusión en Nochebuena: lo atacó con una cuchilla",
-              "l": "https://www.teledoce.com/telemundo/internacionales/un-uruguayo-de-64-anos-fue-asesinado-en-la-plata-por-su-hijo-tras-una-discusion-en-nochebuena-lo-ataco-con-una-cuchilla/"
-            },
-            {
-              "t": "Bomberos alerta por intento de estafa vinculado a recaudación fraudulenta de fondos para entregar canastas y apoyar a destacamentos del este",
-              "l": "https://www.teledoce.com/telemundo/policiales/bomberos-alerta-por-intento-de-estafa-vinculado-a-recaudacion-fraudulenta-de-fondos-para-entregar-canastas-y-apoyar-a-destacamentos-del-este/"
-            },
-            {
-              "t": "El desarrollador Juan Balsa y otros gerentes de sus empresas son indagados por lavado, apropiación indebida, estafa e insolvencia societaria fraudulenta",
-              "l": "https://www.teledoce.com/telemundo/nacionales/el-desarrollador-juan-balsa-y-otros-gerentes-de-sus-empresas-son-indagados-por-lavado-apropiacion-indebida-estafa-e-insolvencia-societaria-fraudulenta/"
-            },
-            {
-              "t": "Enviaron a prisión al hombre que tiró por la ventana a las gemelas de tres meses hijas de su expareja en Francia",
-              "l": "https://www.teledoce.com/telemundo/internacionales/enviaron-a-prision-al-hombre-que-tiro-por-la-ventana-a-las-gemelas-de-tres-meses-hijas-de-su-expareja-en-francia/"
-            },
-            {
-              "t": "Justicia concluyó que Martina Casás \"no fue acosada sexualmente\" por el diputado fallecido Gustavo Olmos y revocó indemnización",
-              "l": "https://www.teledoce.com/telemundo/nacionales/justicia-concluyo-que-martina-casas-no-fue-acosada-sexualmente-por-el-diputado-fallecido-gustavo-olmos-y-revoco-indemnizacion/"
-            }
-          ]
+          "items": [],
+          "error": "<urlopen error timed out>"
         }
       ]
     },
@@ -174,44 +142,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Una trompada voladora por la espalda y una huida insólita: el escandaloso final de un partido de fútbol americano en Boston",
-              "l": "https://www.clarin.com/deportes/trompada-voladora-espalda-huida-insolita-escandaloso-final-partido-futbol-americano-boston_0_PMeTKsEY4B.html",
-              "img": "https://www.clarin.com/img/2026/12/27/09mBpG0VN_1200x630__1.jpg"
+              "t": "Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir la actividad, dos objetivos que entrarán en tensión”",
+              "l": "https://www.clarin.com/economia/esteban-domecq-economista-gente-pedira-milei-bajar-inflacion-vez-subir-actividad-objetivos-entraran-tension_0_IFk77GQgTT.html",
+              "img": "https://www.clarin.com/img/2026/12/26/VipFmQntQ_1200x630__1.jpg"
             },
             {
-              "t": "El IRS podría preguntar por la ciudadanía y el permiso de trabajo al declarar impuestos: qué pasará con los reembolsos de los inmigrantes",
-              "l": "https://www.clarin.com/estados-unidos/irs-podria-preguntar-ciudadania-permiso-trabajo-declarar-impuestos-pasara-reembolsos-inmigrantes_0_zFkJCWilGG.html",
-              "img": "https://www.clarin.com/img/2025/02/14/C5Kz4cH7r_1200x630__1.jpg"
+              "t": "La furia, el silencio, la corrupción",
+              "l": "https://www.clarin.com/opinion/furia-silencio-corrupcion_0_TAJaqydl5Q.html",
+              "img": "https://www.clarin.com/img/2026/12/25/XrAubgNiE_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo de hoy, domingo 27 de diciembre: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-hoy-domingo-27-diciembre-predicciones-salud-amor-dinero_0_9UbR767Zak.html",
-              "img": "https://www.clarin.com/img/2020/07/07/Fpk73rLHR_1200x630__1.jpg"
+              "t": "Tres playas bonaerenses para este verano: precios, atractivos y algunos de los atardeceres más lindos de la Costa Atlántica",
+              "l": "https://www.clarin.com/viajes/playas-bonaerenses-verano-precios-atractivos-atardeceres-lindos-costa-atlantica_0_8dxX0ABZgb.html",
+              "img": "https://www.clarin.com/img/2026/12/23/B6wpkoNB-_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo Acuario de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_X0oY6fAu5L.html",
-              "img": "https://www.clarin.com/img/2020/07/07/3aUZrbf7g_1200x630__1.jpg"
+              "t": "El drama de Beth Dobbin: fue atleta olímpica y ahora pasa 22 horas al día en cama por una enfermedad sin cura",
+              "l": "https://www.clarin.com/deportes/drama-beth-dobbin-atleta-olimpica-ahora-pasa-22-horas-dia-cama-enfermedad-cura_0_SS6SVdOuaG.html",
+              "img": "https://www.clarin.com/img/2026/12/27/mcw9aKbIn_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo Piscis de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_K7gmS9MVR1.html",
-              "img": "https://www.clarin.com/img/2020/07/07/CARw9hXRq_1200x630__1.jpg"
+              "t": "El deporte argentino, entre el alivio y la preocupación: más presupuesto en 2027, pero con las heridas del ajuste todavía abiertas",
+              "l": "https://www.clarin.com/deportes/deporte-argentino-alivio-preocupacion-presupuesto-2027-heridas-ajuste-todavia-abiertas_0_zSBgAEBIGl.html",
+              "img": "https://www.clarin.com/img/2026/07/26/-wcUhSj0T_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo Capricornio de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_DqQzrUC4NE.html",
-              "img": "https://www.clarin.com/img/2020/07/07/oBXiT9egH_1200x630__1.jpg"
+              "t": "A un año de la Ley de Inocencia Fiscal: hay más dólares en los bancos pero el impacto es acotado",
+              "l": "https://www.clarin.com/economia/ano-ley-inocencia-fiscal-dolares-bancos-impacto-acotado_0_xTwt1T0lCT.html",
+              "img": "https://www.clarin.com/img/2022/09/19/jdkpFuN-C_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo Sagitario de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-sagitario-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_VMAO5PRYUS.html",
-              "img": "https://www.clarin.com/img/2020/07/07/YS7h77-K__1200x630__1.jpg"
+              "t": "Polémica decisión en la UBA: una carrera nueva pone un límite inédito en la inscripción",
+              "l": "https://www.clarin.com/sociedad/polemica-decision-uba-carrera-nueva-pone-limite-inedito-inscripcion_0_ZFI0QXhCT1.html",
+              "img": "https://www.clarin.com/img/2026/07/07/74qaukIzz_1200x630__1.jpg"
             },
             {
-              "t": "Horóscopo Libra de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-              "l": "https://www.clarin.com/astrologia/horoscopo-libra-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_CLDORTynYJ.html",
-              "img": "https://www.clarin.com/img/2020/07/07/Bp8SjAzWu_1200x630__1.jpg"
+              "t": "La teoría de Lucrecia",
+              "l": "https://www.clarin.com/opinion/teoria-lucrecia_0_MUJX6DRmYE.html",
+              "img": "https://www.clarin.com/img/2026/12/26/r8G1KygLT_1200x630__1.jpg"
             }
           ]
         },
@@ -220,44 +188,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Milei modelo 2027, anfibio y convertible",
-              "l": "https://www.lanacion.com.ar/politica/milei-modelo-2027-anfibio-y-convertible-nid26122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/AM4WNQFJS5BXJKN2UWX6KXZUDI.JPG?auth=9b22e4ea9233a491f83f9495cf0ab0280a8ee2443e7e3d0d623b0b8e5569d3ee&smart=true&width=1264&height=948"
+              "t": "Kathy McManus, nutricionista de Harvard: “El objetivo es consumir cuatro porciones de cereales integrales al día”",
+              "l": "https://www.lanacion.com.ar/estados-unidos/massachusetts/kathy-mcmanus-nutricionista-de-harvard-el-objetivo-es-consumir-cuatro-porciones-de-cereales-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/GCV7A4GR5ZHH5DNF5P34D7C44I.png?auth=4c5ccc7b1c368a3c846cae11734b19ab06923281208dff0aca4531222b287b26&smart=true&width=880&height=586"
             },
             {
-              "t": "Calor extremo en Bolivia: ya son 13 los muertos por las altas temperaturas vinculadas a El Niño",
-              "l": "https://www.lanacion.com.ar/el-mundo/calor-extremo-en-bolivia-ya-son-13-los-muertos-por-las-altas-temperaturas-vinculadas-a-el-nino-nid26122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/TM2UD2DEUZHOLJIHACHKE7ZPUE.jpg?auth=0a3efdfdeac6e23bc591dd99eb5dcdae6635f03aeedf7351abaa6e4d26f04088&smart=true&width=6000&height=4000"
+              "t": "El secreto detrás de esta casa de cuatro metros de ancho: se entra por una puerta de espejo, está bajo tierra pero es luminosa igual",
+              "l": "https://www.lanacion.com.ar/propiedades/el-secreto-detras-de-esta-casa-de-cuatro-metros-de-ancho-se-entra-por-una-puerta-de-espejo-esta-bajo-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/EYWYDRW6TVBYVLF2PUP6G7ZSDA.JPG?auth=e40a2e91287762e346499222bc63a65dab28356765d88ced833fe818f3743557&smart=true&width=2000&height=1333"
             },
             {
-              "t": "El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revelación de un informe en EE.UU.",
-              "l": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-ice-envio-una-lista-al-irs-y-obtuvo-las-direcciones-de-casi-47000-personas-segun-revelacion-de-un-nid22122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/N4A75AAFJFD2DPWFGABA4RSAAE.jpg?auth=c797fec5079278b216ed4324c7274ca65aad26567407d17650ffd816221c4981&smart=true&width=2000&height=1333"
+              "t": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre",
+              "l": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/GHSZNGFV4FBN7D6V3AYV4H6RTU.jpg?auth=d9c8fd22de8f9f8455c0d6610ecd246b61fdc09688eb4385a24c4611144e9133&smart=true&width=2000&height=1333"
             },
             {
-              "t": "El ritmo de vida en la era digital, en la mirada de Daniel López Rosetti: “Estamos a velocidad digital y somos analógicos”",
-              "l": "https://www.lanacion.com.ar/sociedad/el-ritmo-de-vida-en-la-era-digital-en-la-mirada-de-daniel-lopez-rosetti-estamos-a-velocidad-digital-nid26122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/ZWK2GHMSGBCJ5MHSFZSNHRGSZU.png?auth=f3f7ffe31c2122f63e28b8e1cff393e430ab9d75c267edeb94e9cc8187385475&smart=true&width=2000&height=1333"
+              "t": "Movilidad de cadera: qué es el groundwork y cómo ayuda a recuperar el movimiento",
+              "l": "https://www.lanacion.com.ar/salud/movilidad-de-cadera-que-es-el-groundwork-y-como-ayuda-a-recuperar-el-movimiento-nid25122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/CUIRAFTVRVAFFKANVLMIHY56ZE.jpg?auth=f54013d74419a0241251bc27565c26d009e84d41347cd0bedfa291d1eeb341dd&smart=true&width=8192&height=5464"
             },
             {
-              "t": "La mujer que fue agredida con una botella de vidrio en Villa Gesell hizo un descargo en sus redes sociales",
-              "l": "https://www.lanacion.com.ar/sociedad/la-mujer-que-fue-agredida-con-una-copa-de-vidrio-en-villa-gesell-utilizo-sus-redes-sociales-para-nid26122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/QFENH3SEHJEGBEMLZODVWNGBVI.jpg?auth=38a7aa5958e0444798df2f7dce84754152c318d463f10d17e31368ed4f411e98&smart=true&width=6000&height=4000"
+              "t": "Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron facturar US$1 millón y hasta ser socios de River",
+              "l": "https://www.lanacion.com.ar/salud/vida_sana/cuatro-companeros-de-facultad-crearon-un-negocio-desde-cero-en-un-ano-y-medio-lograron-facturar-us1-nid22122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/6NSEXWPMRBBKFLZNAPY7Z6E6PA.JPEG?auth=7b0cd71683d6ab0ee346a692e54ff656fcc907ed0263fd965a3a33e4a6171ccb&smart=true&width=4608&height=2592"
             },
             {
-              "t": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
-              "l": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/TUK562T4C5GNRPSFIEO3QVGL2Y.png?auth=8ccae5d068fc7893beee22c740d434916b0424396b4f4e025ea24ba4a124a404&smart=true&width=1174&height=772"
+              "t": "Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba",
+              "l": "https://www.lanacion.com.ar/estados-unidos/los-pasos-que-trump-dio-antes-de-capturar-a-maduro-y-que-ya-repitio-en-cuba-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/6XVNBYNLB5GM5HJWTVPZI4QZUE.JPG?auth=e1036c8c7949502a7e61ae1a86577d0dd4f56c988941d971f586b48ffd565a86&smart=true&width=3283&height=2376"
             },
             {
-              "t": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
-              "l": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-operaciones-del-nid24122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/CRRW277JRFFQZI4BSRQZ7IESYU.jpg?auth=6a7a417ef000f6eabb6cff29b6d386edcf5bee15951f02ea7123d719c615a5c9&smart=true&width=2000&height=1333"
+              "t": "Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?",
+              "l": "https://www.lanacion.com.ar/economia/campo/dilema-el-trigo-argentino-seguira-los-pasos-del-cereal-aleman-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/VEOVUKRRRVDGLGDFMKBB26LNBI.jpg?auth=15325d75bd63f381454ed5d7e8fde189ac461048bb53584dd333ea079af0c68f&smart=true&width=1024&height=768"
             },
             {
-              "t": "Locura de un nigeriano en Irak: protestó por un penal, fue amonestado y le sacó el brazalete a su capitán",
-              "l": "https://www.lanacion.com.ar/deportes/futbol/locura-de-un-nigeriano-en-irak-protesto-por-un-penal-fue-amonestado-y-le-saco-el-brazalete-a-su-nid26122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/AHOYMZMIUZDNNNSCZ66YUBBP54.JPG?auth=a17b8a849cf3c0545d066b965be0d2b1cf54a972b5260dc023b06cd8d18937a5&smart=true&width=2000&height=1333"
+              "t": "El Súper Niño y el riesgo sanitario en la Argentina, bajo la mirada de Jorge Tartaglione: “Es una tormenta perfecta con presencia de enfermedades”",
+              "l": "https://www.lanacion.com.ar/sociedad/el-super-nino-y-el-riesgo-sanitario-en-la-argentina-bajo-la-mirada-de-jorge-tartaglione-es-una-nid27122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/D5MJFEG23VAL5AUXTWQ4NSZRCA.jpg?auth=bb47e1d2903cd2579e70aaba893bb404637afa4f3a6ca62af629e24617eae069&smart=true&width=2000&height=1333"
             }
           ]
         },
@@ -298,44 +266,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Maiara acepta propuesta de matrimonio del cantante Felipe Cavalliere; video",
-              "l": "https://g1.globo.com/go/goias/noticia/2026/12/26/maiara-aceita-pedido-de-casamento-de-cantor-felipe-cavalliere-video.ghtml",
-              "o": "Maiara aceita pedido de casamento de cantor Felipe Cavalliere; vídeo"
+              "t": "Chef brasileira em lista da Forbes cria prato para restaurante três estrelas Michelin na Eslovênia; VÍDEO",
+              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/chef-brasileira-em-lista-da-forbes-cria-prato-para-restaurante-tres-estrelas-michelin-na-eslovenia-video.ghtml"
             },
             {
-              "t": "Pará vuelve a la cima del ranking nacional de incendios; El estado está en emergencia ambiental.",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/para-volta-ao-topo-do-ranking-nacional-de-queimadas-estado-esta-em-emergencia-ambiental.ghtml",
-              "o": "Pará volta ao topo do ranking nacional de queimadas; estado está em emergência ambiental"
+              "t": "Menina de 2 anos se engasga com salsicha e é salva por policiais no litoral de SP: 'Desespero'",
+              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/menina-de-2-anos-se-engasga-com-salsicha-e-e-salva-por-policiais-no-litoral-de-sp-desespero.ghtml"
             },
             {
-              "t": "En Minas Gerais, fuerte calor agrava los efectos de la falta de agua",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-minas-gerais-calor-forte-agrava-os-efeitos-da-falta-dagua.ghtml",
-              "o": "Em Minas Gerais, calor forte agrava os efeitos da falta d'água"
+              "t": "Turista espancado até a morte por grupo em Guarujá: veja a linha do tempo do crime",
+              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/turista-espancado-ate-a-morte-por-grupo-em-guaruja-veja-a-linha-do-tempo-do-crime.ghtml"
             },
             {
-              "t": "El número de clientes sin electricidad en Rio Grande do Sul supera los 60 mil",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/passa-de-60-mil-o-numero-de-clientes-sem-energia-eletrica-no-rio-grande-do-sul.ghtml",
-              "o": "Passa de 60 mil o número de clientes sem energia elétrica no Rio Grande do Sul"
+              "t": "Cleitinho, MC PH e mais: veja as atrações e onde passar o Réveillon em Divinópolis",
+              "l": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/27/cleitinho-mc-ph-e-mais-veja-as-atracoes-e-onde-passar-o-reveillon-em-divinopolis.ghtml"
             },
             {
-              "t": "En MS, 45 municipios se encuentran en situación de emergencia por inundaciones",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/em-ms-45-municipios-estao-em-situacao-de-emergencia-por-causa-das-enchentes.ghtml",
-              "o": "Em MS, 45 municípios estão em situação de emergência por causa das enchentes"
+              "t": "Seca exige cuidados extras com alimentação e água para gado, alerta veterinário em RR",
+              "l": "https://g1.globo.com/rr/roraima/noticia/2026/12/27/seca-exige-cuidados-extras-com-alimentacao-e-agua-para-gado-alerta-veterinario-em-rr.ghtml"
             },
             {
-              "t": "Rusia reanuda los bombardeos contra Ucrania tras la tregua navideña; Ataques dejan muertos",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/russia-retoma-bombardeios-contra-a-ucrania-apos-tregua-de-natal-ataques-deixam-mortos.ghtml",
-              "o": "Rússia retoma bombardeios contra a Ucrânia após trégua de Natal; ataques deixam mortos"
+              "t": "Cachoeira com queda de 100 metros que impressionou guia com cabeça d'água fica a 460 km de Palmas",
+              "l": "https://g1.globo.com/to/tocantins/noticia/2026/12/27/cachoeira-com-queda-de-100-metros-que-impressionou-guia-com-cabeca-dagua-fica-a-460-km-de-palmas.ghtml"
             },
             {
-              "t": "El calor extremo puede sobrecargar el corazón, afectar los riñones y poner en riesgo la vida; mira como protegerte",
-              "l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/calor-extremo-pode-sobrecarregar-o-coracao-afetar-os-rins-e-colocar-a-vida-em-risco-veja-como-se-proteger.ghtml",
-              "o": "Calor extremo pode sobrecarregar o coração, afetar os rins e colocar a vida em risco; veja como se proteger"
+              "t": "Professora de 56 anos descobre cisto de 15 centímetros no ovário após desmaiar no trabalho",
+              "l": "https://g1.globo.com/ac/acre/noticia/2026/12/27/professora-de-56-anos-descobre-cisto-de-15-centimetros-no-ovario-apos-desmaiar-no-trabalho.ghtml"
             },
             {
-              "t": "La familia viajaba para celebrar la Navidad cuando un auto volcó y mató a padre e hija en la BR-070, dice una madre",
-              "l": "https://g1.globo.com/go/goias/transito/noticia/2026/12/26/familia-viajava-para-celebrar-o-natal-quando-carro-capotou-e-matou-pai-e-filha-na-br-070-diz-mae.ghtml",
-              "o": "Família viajava para celebrar o Natal quando carro capotou e matou pai e filha na BR-070, diz mãe"
+              "t": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
+              "l": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml"
             }
           ]
         },
@@ -344,44 +304,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Apoyé a Flávio porque el nuevo Brasil se identifica más con él que con Lula, dice Mangabeira Unger",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/apoiei-flavio-porque-novo-brasil-se-identifica-mais-com-ele-do-que-com-lula-diz-mangabeira-unger.shtml",
-              "o": "Apoiei Flávio porque novo Brasil se identifica mais com ele do que com Lula, diz Mangabeira Unger"
+              "t": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/linguagem-criada-por-brasileiro-vira-peca-chave-da-revolucao-da-ia-na-matematica.shtml"
             },
             {
-              "t": "Instituciones que aprenden y enseñan",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/ana-paula-vescovi/2026/12/instituicoes-que-aprendem-e-ensinam.shtml",
-              "o": "Instituições que aprendem e ensinam"
+              "t": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml"
             },
             {
-              "t": "Ensayo fotográfico retrata momentos cruciales del giro histórico de Lula en las elecciones",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/ensaio-fotografico-retrata-momentos-cruciais-da-virada-historica-de-lula-nas-eleicoes.shtml",
-              "o": "Ensaio fotográfico retrata momentos cruciais da virada histórica de Lula nas eleições"
+              "t": "Domingo (27) tem previsão de calor e pancadas de chuva à tarde em São Paulo",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/domingo-27-tem-previsao-de-calor-e-pancadas-de-chuva-a-tarde-em-sao-paulo.shtml"
             },
             {
-              "t": "Elegido por Lula para Justicia comienza a montar ministerio y listado para Portos enfrenta escrutinio",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml",
-              "o": "Escolhido por Lula para Justiça começa a montar ministério, e cotado para Portos enfrenta escrutínio"
+              "t": "Projeto pode limitar uso de imagens de satélite para fiscalizar desmatamento, dizem ambientalistas",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/projeto-pode-limitar-uso-de-imagens-de-satelite-para-fiscalizar-desmatamento-dizem-ambientalistas.shtml"
             },
             {
-              "t": "Ante la caída de su popularidad, Paz intenta cambiar la economía de Bolivia",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/com-popularidade-em-queda-paz-tenta-mudar-economia-da-bolivia.shtml",
-              "o": "Com popularidade em queda, Paz tenta mudar economia da Bolívia"
+              "t": "Sandra Annenberg fala pela primeira vez na TV sobre descoberta de câncer ósseo: 'Com muita saúde'",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/sandra-annenberg-fala-pela-primeira-vez-na-tv-sobre-descoberta-de-cancer-osseo-com-muita-saude.shtml"
             },
             {
-              "t": "Los promotores quieren Minha Casa, Minha Vida para propiedades por valor de hasta R$ 1,4 millones; entender",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-querem-minha-casa-minha-vida-para-imovel-de-ate-r-14-milhao-entenda.shtml",
-              "o": "Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda"
+              "t": "Por que você deveria aprender a desistir, especialmente se for mulher, segundo uma ex-colunista do NYT",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/por-que-voce-deveria-aprender-a-desistir-especialmente-se-for-mulher-segundo-uma-ex-colunista-do-nyt.shtml"
             },
             {
-              "t": "Aviso",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/aviso.shtml",
-              "o": "Aviso"
+              "t": "Folha indica as melhores peças de 2026, segundo críticos e jornalistas; veja",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/folha-indica-as-melhores-pecas-de-2026-segundo-criticos-e-jornalistas-veja.shtml"
             },
             {
-              "t": "La competencia china presiona a la industria nacional y será un desafío para Lula 4",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
-              "o": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4"
+              "t": "Busca da Amazon mistura anúncios, imagens de IA e avaliações suspeitas",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/busca-da-amazon-mistura-anuncios-imagens-de-ia-e-avaliacoes-suspeitas.shtml"
             }
           ]
         },
@@ -390,51 +342,44 @@
           "tr": true,
           "items": [
             {
-              "t": "NOTICIAS UOL",
-              "l": "https://www.uol.com.br/flash/?c=6b303aa03d1a9708c0ae9195",
-              "o": "UOL NEWS"
+              "t": "MISSÃO SABER",
+              "l": "https://www.uol.com.br/vida/colunas/missao-saber/2026/12/27/amor-e-uma-especie-de-paixao-frustrada-diz-psicanalista-ana-suy.htm",
+              "img": "https://imguol.com/c/entretenimento/e8/2026/12/21/o-que-e-o-amor-ana-suy-fala-de-solidao-fim-da-paixao-no-missao-saber-1797868553873_v2_300x225.jpg"
             },
             {
-              "t": "Mauro Cézar",
+              "t": "Mauro Cezar",
               "l": "https://www.uol.com.br/esporte/futebol/colunas/mauro-cezar-pereira/2026/12/26/boxing-day-rende-alta-audiencia-aos-ingleses-enquanto-a-bola-no-mundo-para.htm",
-              "img": "https://conteudo.imguol.com.br/3e/2021/02/10/mauro-cezar-150-colorida-1612960631293_100x100.jpg",
-              "o": "Mauro Cezar"
+              "img": "https://conteudo.imguol.com.br/3e/2021/02/10/mauro-cezar-150-colorida-1612960631293_100x100.jpg"
             },
             {
-              "t": "miguel viriato",
+              "t": "Michael Viriato",
               "l": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/qual-rentabilidade-voce-realmente-precisa-obter-de-seus-investimentos.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/05/2023/02/01/michael-viriato-1675278301712_100x100.jpg",
-              "o": "Michael Viriato"
+              "img": "https://conteudo.imguol.com.br/c/home/05/2023/02/01/michael-viriato-1675278301712_100x100.jpg"
             },
             {
-              "t": "Carolina Muñiz",
+              "t": "Carolina Muniz",
               "l": "https://www1.folha.uol.com.br/blogs/tudo-mais-um-pouco/2026/12/como-guardar-a-decoracao-de-natal-para-nao-sofrer-no-ano-que-vem.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/c0/2024/11/09/a-jornalista-carolina-muniz-que-escreve-para-o-blog-tudo--um-pouco-1731174425181_v2_100x100.jpg",
-              "o": "Carolina Muniz"
+              "img": "https://conteudo.imguol.com.br/c/home/c0/2024/11/09/a-jornalista-carolina-muniz-que-escreve-para-o-blog-tudo--um-pouco-1731174425181_v2_100x100.jpg"
             },
             {
-              "t": "Federico Vasconcelos",
+              "t": "Frederico Vasconcelos",
               "l": "https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/os-piores-momentos-do-poder-judiciario-em-2026.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/3c/2019/05/10/reporter-da-folha-frederico-vasconcelos-1557512985670_100x100.jpg",
-              "o": "Frederico Vasconcelos"
+              "img": "https://conteudo.imguol.com.br/c/home/3c/2019/05/10/reporter-da-folha-frederico-vasconcelos-1557512985670_100x100.jpg"
             },
             {
               "t": "Milly Lacombe",
               "l": "https://www.uol.com.br/esporte/colunas/milly-lacombe/2026/12/26/o-que-aprendo-com-a-velhice-da-minha-mae.htm",
-              "img": "https://conteudo.imguol.com.br/03/2021/01/29/milly-lacombe-autor-2-1611928982961_100x100.png",
-              "o": "Milly Lacombe"
+              "img": "https://conteudo.imguol.com.br/03/2021/01/29/milly-lacombe-autor-2-1611928982961_100x100.png"
             },
             {
               "t": "Ricardo Araújo Pereira",
               "l": "https://www1.folha.uol.com.br/colunas/ricardo-araujo-pereira/2026/12/ou-minha-biblia-esta-avariada-ou-presepio-nao-replica-relato-biblico-algum.shtml",
-              "img": "https://conteudo.imguol.com.br/c/tab/60/2021/06/28/ricardo-araujo-pereira-humorista-e-cronista-portugues-1624888046836_v2_100x100.jpg",
-              "o": "Ricardo Araújo Pereira"
+              "img": "https://conteudo.imguol.com.br/c/tab/60/2021/06/28/ricardo-araujo-pereira-humorista-e-cronista-portugues-1624888046836_v2_100x100.jpg"
             },
             {
-              "t": "Helio Schwartsman",
+              "t": "Hélio Schwartsman",
               "l": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/cooperacao.shtml",
-              "img": "https://conteudo.imguol.com.br/b9/2021/03/16/helio-schwartsman-2-150-1615894602235_100x100.jpg",
-              "o": "Hélio Schwartsman"
+              "img": "https://conteudo.imguol.com.br/b9/2021/03/16/helio-schwartsman-2-150-1615894602235_100x100.jpg"
             }
           ]
         }
@@ -449,44 +394,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
-              "l": "https://elpais.com/us/2026-12-26/el-gobernante-de-cuba-afirma-que-no-habra-rendicion-si-ee-uu-ataca-la-isla.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/BWW73QUUM5FGLGCVTCACNHNPO4.jpg?auth=87aaaecb7777fc5eb9b67a91410009249af763160bebb19dcb9fd2f694598c9e"
+              "t": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+              "l": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
             },
             {
-              "t": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-              "l": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/Y2RNKTMUGFFFBJZNL2ZN5AIDGM.jpg?auth=9e333e0fe47e36acc7297d5d9479ed6230e02287e0dbc1ad6129b5a5229a5bd8"
+              "t": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
+              "l": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/Z6OWAQRF45GZ7KGNA7KZEM5IBE.jpg?auth=fc7bb27f7049c7b5a19e0236d533177ea66be630094814a89cc840f68ffdb06e"
             },
             {
-              "t": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
-              "l": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/SY3T6LTBJNIFHAW3RJ4NKJ4VTE.jpg?auth=b0f6bcebcb5652cb0ff15fb344a4cecd114b5a82da69299773688ce089a8df54"
+              "t": "Objetivo: abundancia para la España de los 50 millones de habitantes",
+              "l": "https://elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/SYRLZRFPF5GCNB2NW26755PC3U.jpg?auth=289f405f0c9205eb6d61de4077ad1ea2af66f77760353eef4928be2ca0d7d061"
             },
             {
-              "t": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
-              "l": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/75VEK7EOABNRLE2MKLJFT4WTNA.jpg?auth=cde2f1aaf6617ab263bf1a731dfbfe7b41fab9c3919951ea4e08ec09198b657c"
+              "t": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
+              "l": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/44CH3JTZZVMOZONSVLDMSXJQYQ.jpg?auth=fe17bcc30710c5984dec8be47305a9b1a3039304b46aaeb4e82ac449f1baa972"
             },
             {
-              "t": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
-              "l": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/CLJNZ5ATXJHCPLCXWR4DNTWRFA.jpg?auth=0faf77717c8539efdbe7a9483acd4766e69d79cb9ed73f295f11a150f9da1bae"
+              "t": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+              "l": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/FGKKTYEA4BGPFNZM5C2N6EN4KY.jpg?auth=a5c625052e186de2f70e58ca3228eac0cc93ac7e74f94f3e03e81ba530792f42"
             },
             {
-              "t": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-              "l": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
+              "t": "La batalla de Cayetana",
+              "l": "https://elpais.com/opinion/2026-12-27/la-batalla-de-cayetana.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/PVKRPRC7HRAS5L6A67RUWGZ4MU.jpg?auth=3b36410e730d546507928fd233021db94e49a5fad34a74fe46783547f8fe478b"
             },
             {
-              "t": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
-              "l": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/LUHOWOUX4RHPTLY3EZMLKORORM.jpg?auth=77b85ed739bc1fd232e3f74151b02819f41ab6599c1467ec6325b01dba6a64ad"
+              "t": "Preparándose para lo que viene",
+              "l": "https://elpais.com/opinion/2026-12-27/preparandose-para-lo-que-viene.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/HPQ4ZWHEH5CBFEEHEBT6IGZYLY.jpg?auth=ec7072bbf3a620c92721bff1dd5b1500ba4dbae67d794dc84f75e581647dd3ec"
             },
             {
-              "t": "Fin de fiesta: por qué los jóvenes ya no salen de madrugada",
-              "l": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-26/fin-de-fiesta-por-que-los-jovenes-ya-no-salen-de-madrugada.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/Z5J2IK44TFDL5HE6I35O23CN2I.jpg?auth=3d27d80393daf326c5eddd20056472e45ee5425958edb2ab65a18d739528d107"
+              "t": "Instrucciones para una nueva etapa",
+              "l": "https://elpais.com/opinion/2026-12-27/instrucciones-para-una-nueva-etapa.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/JMNZPG5NUJBVRJADQEUUTSRF54.jpg?auth=c58c547e05739925316663698769ec1a82e58ab2dde6e3cc05bc1fa5d8fbbe47"
             }
           ]
         },
@@ -494,6 +439,11 @@
           "n": "BBC Mundo",
           "tr": false,
           "items": [
+            {
+              "t": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+              "l": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg"
+            },
             {
               "t": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
               "l": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
@@ -528,11 +478,6 @@
               "t": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
               "l": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6425/live/1be27970-f7be-11f1-a11e-7d1d67700488.jpg"
-            },
-            {
-              "t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-              "l": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
             }
           ]
         }
@@ -547,44 +492,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Partido Republicano Llega a una encrucijada económica mientras Vance da un impulso populista",
-              "l": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-              "o": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push"
+              "t": "Will Serbia’s New Government Take On Russia?",
+              "l": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
             },
             {
-              "t": "Rubio encuentra en la historia un modelo para un nuevo imperialismo estadounidense",
-              "l": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-              "o": "Rubio Finds in History a Blueprint for a New U.S. Imperialism"
+              "t": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+              "l": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
             },
             {
-              "t": "En Rusia, el coste humano de la guerra de Putin se soporta lejos de Moscú",
-              "l": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-              "o": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow"
+              "t": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+              "l": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
             },
             {
-              "t": "Estallan enfrentamientos en importante manifestación pro-Netanyahu contra el nuevo gobierno de Israel",
-              "l": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-              "o": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government"
+              "t": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+              "l": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
             },
             {
-              "t": "Para la izquierda israelí, el derrocamiento de Netanyahu significa que puede comenzar un ajuste de cuentas",
-              "l": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
-              "o": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin"
+              "t": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+              "l": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html"
             },
             {
-              "t": "Los cristianos han vivido en Gaza durante unos 2.000 años. Se preguntan cuánto tiempo más.",
-              "l": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-              "o": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer."
+              "t": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+              "l": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
             },
             {
-              "t": "Israel apunta a un alto líder de Hezbolá en el Líbano",
-              "l": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-              "o": "Israel Targets Senior Hezbollah Leader in Lebanon"
+              "t": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
+              "l": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
             },
             {
-              "t": "La fraternidad Chi Phi demandada por Jane Doe de Cornell tenía un asesor. ¿Dónde estaba?",
-              "l": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-              "o": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?"
+              "t": "The Year 2026, in 10 Charts",
+              "l": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html"
             }
           ]
         },
@@ -593,44 +530,36 @@
           "tr": true,
           "items": [
             {
-              "t": "La Pascua del Noreste podría perturbar los viajes mientras millones regresan a casa después de Navidad",
-              "l": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-              "o": "Nor'easter could disrupt travel as millions head home after Christmas"
+              "t": "Serbia votes in presidential election in the wake of deadly factory blasts",
+              "l": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
             },
             {
-              "t": "El fuego israelí mata al menos a 4 personas en Gaza y otras noticias de Medio Oriente",
-              "l": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-              "o": "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
+              "t": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+              "l": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
             },
             {
-              "t": "De médicos voladores a pastores estudiosos: 12 de nuestras fotografías favoritas del Sur Global",
-              "l": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-              "o": "From flying docs to studious shepherds: 12 of our favorite Global South photos"
+              "t": "Nor'easter could disrupt travel as millions head home after Christmas",
+              "l": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
             },
             {
-              "t": "Perspectiva: Otro año, otra charla con el hombre del gran traje rojo",
-              "l": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-              "o": "Perspective: Another year, another chat with the man in the big red suit"
+              "t": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+              "l": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
             },
             {
-              "t": "Ataque de Boko Haram mata a decenas de soldados chadianos",
-              "l": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-              "o": "Boko Haram attack kills dozens of Chadian soldiers"
+              "t": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+              "l": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns"
             },
             {
-              "t": "De cara a 2028, Vance navega por la trampa de VP",
-              "l": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-              "o": "Ahead of 2028, Vance navigates the VP trap"
+              "t": "Perspective: Another year, another chat with the man in the big red suit",
+              "l": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit"
             },
             {
-              "t": "Cómo una familia pasó de ser propietaria de un taller de automóviles a ser activista ambiental",
-              "l": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-              "o": "How one family went from auto shop owners to environmental campaigners"
+              "t": "Boko Haram attack kills dozens of Chadian soldiers",
+              "l": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
             },
             {
-              "t": "Rusia ataca Kyiv con misiles tras finalizar la tregua navideña",
-              "l": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-              "o": "Russia hits Kyiv with missiles after Christmas truce ends"
+              "t": "Ahead of 2028, Vance navigates the VP trap",
+              "l": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
             }
           ]
         }
