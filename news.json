@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:47:24Z",
+  "updated": "2026-12-28T19:56:38Z",
   "paises": [
     {
       "id": "uy",
@@ -8,84 +8,51 @@
         {
           "n": "Montevideo Portal",
           "tr": false,
-          "items": [
-            {
-              "t": "“Tenemos la chance de liberar Cuba”, dijo Trump y alertó que la isla fabrica misiles",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986886"
-            },
-            {
-              "t": "León XIV en Juanicó: diez minutos, 10.000 personas y una huella que aún moviliza al pueblo",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986681"
-            },
-            {
-              "t": "De un dibujo a la realidad: la historia de dos uruguayos que dan vuelta al mundo en velero",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986500"
-            },
-            {
-              "t": "Flavio Perchman actualizó el mercado de fichajes de Nacional: “No hay intransferibles”",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986871"
-            },
-            {
-              "t": "Federico Valverde entre los tres jugadores que más valor de mercado perdieron en 2026",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986861"
-            },
-            {
-              "t": "Asesinaron a un hombre de 30 años en Peñarol: estaba junto a otro que huyó tras el disparo",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986890"
-            },
-            {
-              "t": "Kuida, una app española para que toda la familia coordine el cuidado de sus mayores",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986586"
-            },
-            {
-              "t": "Peñarol: Jesús Trindade no será tenido en cuenta por Marcelo Méndez, y buscan rescindir",
-              "l": "https://www.montevideo.com.uy/auc.aspx?986880"
-            }
-          ]
+          "items": [],
+          "error": "mismatched tag: line 6, column 2"
         },
         {
           "n": "El Observador",
           "tr": false,
           "items": [
             {
-              "t": "Frente Amplio rechaza las amenazas de Trump contra Cuba en medio de la escalada militar de Estados Unidos",
-              "l": "https://www.elobservador.com.uy/nacional/frente-amplio-rechaza-las-amenazas-trump-contra-cuba-medio-la-escalada-militar-estados-unidos-n6068410",
-              "img": "https://media.elobservador.com.uy/p/303caf7a085477390731684719cb7020/adjuntos/362/imagenes/100/726/0100726629/fernando-pereira-y-miguel-diaz-canel-un-encuentro-que-mantuvo-el-frente-amplio-cuba.jpeg"
+              "t": "EN VIVO | Trump amenaza con \"un ataque devastador\" si Cuba toma represalias y Díaz-Canel participa de una manifestación en rechazo al bombardeo",
+              "l": "https://www.elobservador.com.uy/mundo/donald-trump-amenaza-un-un-ataque-devastador-si-cuba-toma-represalias-n6068462",
+              "img": "https://media.elobservador.com.uy/p/c1d6f0cb88cea923a642345b531f6942/adjuntos/362/imagenes/100/797/0100797697/1200x675/smart/afp__20261228__e3ju9ed__v1__midres__cubausconflictattackprotest.jpg"
             },
             {
-              "t": "\"Todos los clientes de Antel van a poder acceder al fútbol uruguayo por streaming a través de un pago\" y \"beneficios diferenciados\" según su plan",
-              "l": "https://www.elobservador.com.uy/nacional/todos-los-clientes-antel-van-poder-acceder-al-futbol-uruguayo-streaming-traves-un-pago-y-beneficios-diferenciados-segun-su-plan-n6068250",
-              "img": "https://media.elobservador.com.uy/p/07dae8876bc3ba3fd0a88b427a0eee9a/adjuntos/362/imagenes/100/648/0100648518/1200x675/smart/pablo-alvarez-vice-presidente-antel.jpg"
+              "t": "Frente Amplio y Pit-Cnt convocan a manifestación frente a la Embajada de Estados Unidos en solidaridad con Cuba tras el ataque militar",
+              "l": "https://www.elobservador.com.uy/nacional/convocan-manifestacion-frente-la-embajada-estados-unidos-solidaridad-cuba-el-ataque-militar-n6068490",
+              "img": "https://media.elobservador.com.uy/p/3d5ef7b8911968dcf7602cba03ebc000/adjuntos/362/imagenes/100/797/0100797666/1200x675/smart/01052026-g_b_1551.jpg"
             },
             {
-              "t": "Autos eléctricos: impuesto a partir de enero, los que quedarían exentos y el crecimiento dentro del parque automotor",
-              "l": "https://www.elobservador.com.uy/economia-y-empresas/autos-electricos-impuesto-partir-enero-los-que-quedarian-exentos-y-el-crecimiento-dentro-del-parque-automotor-n6068261",
-              "img": "https://media.elobservador.com.uy/p/19cb76b9d6dffb883823022a5803d0b2/adjuntos/362/imagenes/100/752/0100752661/1200x675/smart/autos-electricos.jpg"
+              "t": "Cubanos en Uruguay se manifestaron luego del ataque de Estados Unidos a La Habana: \"Queremos salir de ese yugo\"",
+              "l": "https://www.elobservador.com.uy/nacional/cubanos-uruguay-se-manifestaron-luego-del-ataque-estados-unidos-la-habana-queremos-salir-ese-yugo-n6068477",
+              "img": "https://media.elobservador.com.uy/p/e3732bb968e66d65debfb51281cdd55c/adjuntos/362/imagenes/100/797/0100797646/1200x675/smart/whatsapp-image-2026-12-28-at-125207.jpeg"
             },
             {
-              "t": "Inundaciones dejan 644 desplazados: Artigas sigue entre los departamentos más afectados",
-              "l": "https://www.elobservador.com.uy/nacional/inundaciones-dejan-458-desplazados-artigas-concentra-mas-la-mitad-y-el-rio-cuareim-sigue-creciendo-n6068388",
-              "img": "https://media.elobservador.com.uy/p/1dd94033b979eab9634c050185cbad39/adjuntos/362/imagenes/100/797/0100797484/1200x675/smart/inundaciones-artigas.jpeg"
+              "t": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+              "l": "https://www.elobservador.com.uy/bbc-news-mundo/las-imagenes-la-destruccion-causada-el-bombardeo-eeuu-cuba-n6068476",
+              "img": "https://media.elobservador.com.uy/p/be2c5afde982e1d0b2b874254420553d/adjuntos/362/imagenes/100/797/0100797636/1200x675/smart/httpswwwbbccommundoarticlescwx22k9xy1nro.jpg"
             },
             {
-              "t": "Guardavidas de Montevideo se movilizaron frente a playa Pocitos en medio del conflicto con la IM",
-              "l": "https://www.elobservador.com.uy/nacional/guardavidas-montevideo-se-movilizaron-frente-playa-pocitos-medio-del-conflicto-la-im-n6068406",
-              "img": "https://media.elobservador.com.uy/p/b2b4d9dd7128e8163ebffe62a17eb996/adjuntos/362/imagenes/100/797/0100797505/1200x675/smart/guardavidas-im.jpeg"
+              "t": "Denuncia de Casás a Olmos: advierten \"farandulización\" de violencia de género, luego de que Justicia ratificó que no hubo acoso sexual",
+              "l": "https://www.elobservador.com.uy/nacional/denuncia-casas-olmos-advierten-farandulizacion-violencia-genero-luego-que-justicia-ratifico-que-no-hubo-acoso-sexual-n6068495"
             },
             {
-              "t": "Sacudón en Peñarol: buscan rescindirle a un referente de plantel, y siguen negociando para retener a dos piezas clave",
-              "l": "https://www.elobservador.com.uy/futbol/sacudon-penarol-buscan-rescindirle-un-historico-y-siguen-negociando-retener-dos-piezas-clave-n6068379",
-              "img": "https://media.elobservador.com.uy/p/6884ae39a186f2159c57f8d1bd8f0807/adjuntos/362/imagenes/100/795/0100795122/presentacion-marcelo-mendez-como-nuevo-entrenador-penarol-marcelo-solomita.jpeg"
+              "t": "\"Hoy solo sirve desescalar\": el mensaje de Yamandú Orsi tras el ataque de Estados Unidos contra Cuba",
+              "l": "https://www.elobservador.com.uy/nacional/hoy-solo-sirve-desescalar-el-mensaje-yamandu-orsi-el-ataque-estados-unidos-contra-cuba-n6068453",
+              "img": "https://media.elobservador.com.uy/p/7a4cacd0e878c985795c8d14f007ab87/adjuntos/362/imagenes/100/762/0100762609/1200x675/smart/yamandu-orsi-aniversario-del-ferrocarril-central-el-10-agosto-2026.jpeg"
             },
             {
-              "t": "EEUU traslada aviones militares a Florida mientras se estrecha el cerco energético y diplomático sobre Cuba",
-              "l": "https://www.elobservador.com.uy/estados-unidos/america-latina/eeuu-traslada-aviones-militares-florida-mientras-se-estrecha-el-cerco-energetico-y-diplomatico-cuba-n6068378",
-              "img": "https://media.elobservador.com.uy/p/a1fa1e323838a3651448dc377a3d6d98/adjuntos/367/imagenes/100/797/0100797471/1200x675/smart/avion-cisterna-eeuu.jpg"
+              "t": "Modelado de 30 años de la represa de Casupá identificó floraciones de cianobacterias el 10% del tiempo",
+              "l": "https://www.elobservador.com.uy/nacional/modelado-30-anos-la-represa-casupa-identifico-floraciones-cianobacterias-el-10-del-tiempo-n6068238",
+              "img": "https://media.elobservador.com.uy/p/0f2fabc358e0e8990661dc61f6320eac/adjuntos/362/imagenes/100/755/0100755870/1200x675/smart/ilustracion-3.jpg"
             },
             {
-              "t": "Casi la mitad de los uruguayos prefiere dividir su licencia en dos: ¿cómo se reparten las vacaciones en Uruguay, Argentina y Chile?",
-              "l": "https://www.elobservador.com.uy/cafe-y-negocios/casi-la-mitad-los-uruguayos-prefiere-dividir-su-licencia-dos-como-se-reparten-las-vacaciones-uruguay-argentina-y-chile-n6068136",
-              "img": "https://media.elobservador.com.uy/p/2c7ce71140e2e2761658fefb5a629d7a/adjuntos/362/imagenes/100/796/0100796791/1200x675/smart/pexels-kindelmedia-8212231-1.jpg"
+              "t": "De Bahía de Cochinos al bombardeo en La Habana: cómo se llegó al primer ataque de EEUU contra Cuba",
+              "l": "https://www.elobservador.com.uy/estados-unidos/politica/de-bahia-cochinos-al-bombardeo-la-habana-como-se-llego-al-primer-ataque-eeuu-contra-cuba-n6068435",
+              "img": "https://media.elobservador.com.uy/p/d586cf4f849a9291181c9747fbf4205c/adjuntos/367/imagenes/100/797/0100797477/1200x675/smart/buque-guerra-eeuu-cerca-cuba.jpg"
             }
           ]
         },
@@ -94,36 +61,36 @@
           "tr": false,
           "items": [
             {
-              "t": "La exploración de hidrocarburos frente a jueces sin miedo",
-              "l": "https://ladiaria.com.uy/opinion/articulo/2026/12/la-exploracion-de-hidrocarburos-frente-a-jueces-sin-miedo/"
+              "t": "Tambor Sem Fronteiras: el viaje del candombe que cruzó la frontera y llegó a Prime Video",
+              "l": "https://ladiaria.com.uy/rivera/articulo/2026/12/tambor-sem-fronteiras-el-viaje-del-candombe-que-cruzo-la-frontera-y-llego-a-prime-video/"
             },
             {
-              "t": "Antel aumentará hasta cinco veces la velocidad de subida de los planes de fibra óptica",
-              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/antel-aumentara-hasta-cinco-veces-la-velocidad-de-subida-de-los-planes-de-fibra-optica/"
+              "t": "Policias, familiares y vecinos, entregaron más de 100 viandas y juguetes el 24 de diciembre en Rivera",
+              "l": "https://ladiaria.com.uy/rivera/articulo/2026/12/policias-familiares-y-vecinos-entregaron-mas-de-100-viandas-y-juguetes-el-24-de-diciembre-en-rivera/"
             },
             {
-              "t": "Días de solidaridad",
-              "l": "https://ladiaria.com.uy/articulo/2026/12/dias-de-solidaridad/"
+              "t": "Juegos inclusivos elaborados en la cárcel del cerro Carancho unen reinserción laboral y accesibilidad",
+              "l": "https://ladiaria.com.uy/rivera/articulo/2026/12/juegos-inclusivos-elaborados-en-la-carcel-del-cerro-carancho-unen-reinsercion-laboral-y-accesibilidad/"
             },
             {
-              "t": "El mundo no puede esperar al G20",
-              "l": "https://ladiaria.com.uy/articulo/2026/12/el-mundo-no-puede-esperar-al-g20/"
+              "t": "El PIT-CNT expresó su “más enérgico repudio” al ataque de EEUU contra Cuba, que no tiene “justificación legal, ética ni militar”",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/el-pit-cnt-expreso-su-mas-energico-repudio-al-ataque-de-eeuu-contra-cuba-que-no-tiene-justificacion-legal-etica-ni-militar/"
             },
             {
-              "t": "Mejoran las expectativas sobre la economía del país, pero se deteriora la evaluación de la situación personal",
-              "l": "https://ladiaria.com.uy/articulo/2026/12/mejoran-las-expectativas-sobre-la-economia-del-pais-pero-se-deteriora-la-evaluacion-de-la-situacion-personal/"
+              "t": "Julián González Guyer sobre el ataque a Cuba: “El imperio intenta reafirmar su dominio sobre la región”",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/julian-gonzalez-guyer-sobre-el-ataque-a-cuba-el-imperio-intenta-reafirmar-su-dominio-sobre-la-region/"
             },
             {
-              "t": "Marindia: Intendencia de Canelones otorgó parte de la información de proyecto inmobiliario, pero vecinos alertan sobre ausencias",
-              "l": "https://ladiaria.com.uy/articulo/2026/12/marindia-intendencia-de-canelones-otorgo-parte-de-la-informacion-de-proyecto-inmobiliario-pero-vecinos-alertan-sobre-ausencias/"
+              "t": "Bancadas del Frente Amplio expresaron su “enérgica condena a la acción militar unilateral” de Estados Unidos contra Cuba",
+              "l": "https://ladiaria.com.uy/politica/articulo/2026/12/bancadas-del-frente-amplio-expresaron-su-energica-condena-a-la-accion-militar-unilateral-de-estados-unidos-contra-cuba/"
             },
             {
-              "t": "La diáspora celeste en la sub 20: el desafío de armar la selección más allá de fronteras",
-              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/la-diaspora-celeste-en-la-sub-20-el-desafio-de-armar-la-seleccion-mas-alla-de-fronteras/"
+              "t": "Intendencia firma convenios con organizaciones de protección animal para castrar perros y gatos y promover la tenencia responsable",
+              "l": "https://ladiaria.com.uy/paysandu/articulo/2026/12/intendencia-firma-convenios-con-organizaciones-de-proteccion-animal-para-castrar-perros-y-gatos-y-promover-la-tenencia-responsable/"
             },
             {
-              "t": "Goles que son memoria",
-              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/goles-que-son-memoria/"
+              "t": "Unos 100 niños de varios asentamientos de Salto están expuestos a inundaciones y riesgos sanitarios",
+              "l": "https://ladiaria.com.uy/salto/articulo/2026/12/unos-100-ninos-de-varios-asentamientos-de-salto-estan-expuestos-a-inundaciones-y-riesgos-sanitarios/"
             }
           ]
         },
@@ -132,36 +99,36 @@
           "tr": false,
           "items": [
             {
-              "t": "Mataron a un hombre de 30 años de un disparo en la cabeza en el barrio Peñarol",
-              "l": "https://www.teledoce.com/telemundo/policiales/mataron-a-un-hombre-de-30-anos-de-un-disparo-en-la-cabeza-en-el-barrio-penarol/"
+              "t": "Intendente de Maldonado no está \"muy de acuerdo\" con proyecto de Fasano para el exConrad",
+              "l": "https://www.teledoce.com/telemundo/nacionales/intendente-de-maldonado-no-esta-muy-de-acuerdo-con-proyecto-de-fasano-para-el-exconrad/"
             },
             {
-              "t": "Frente Amplio expresó \"condena a amenazas de intervención militar\" de EE.UU. a Cuba y convoca a movilización frente a la embajada estadounidense",
-              "l": "https://www.teledoce.com/telemundo/nacionales/frente-amplio-expreso-condena-a-amenazas-de-intervencion-militar-de-ee-uu-a-cuba-y-convoca-a-movilizacion-frente-a-la-embajada-estadounidense/"
+              "t": "Dos personas murieron en dos accidentes de tránsito ocurridos en el departamento de Canelones",
+              "l": "https://www.teledoce.com/telemundo/policiales/dos-personas-murieron-en-dos-accidentes-de-transito-ocurridos-en-el-departamento-de-canelones/"
             },
             {
-              "t": "\"Hay gente que ha perdido todo\": vecinos de varias localidades de Paysandú llevan casi una semana sin luz tras el reciente temporal",
-              "l": "https://www.teledoce.com/telemundo/nacionales/hay-gente-que-ha-perdido-todo-vecinos-de-varias-localidades-de-paysandu-llevan-casi-una-semana-sin-luz-tras-el-reciente-temporal/"
+              "t": "El tribunal revocó el fallo a favor de Martina Casás",
+              "l": "https://www.teledoce.com/programas/esta-boca-es-mia/el-tribunal-revoco-el-fallo-a-favor-de-martina-casas/"
             },
             {
-              "t": "El 26% de las playas oceánicas de Maldonado y Rocha se están erosionando; algunas pierden más de un metro de arena al año, según investigación",
-              "l": "https://www.teledoce.com/telemundo/nacionales/el-26-de-las-playas-oceanicas-de-maldonado-y-rocha-se-estan-erosionando-algunas-pierden-mas-de-un-metro-de-arena-al-ano-segun-investigacion/"
+              "t": "Detuvieron a un adolescente de 17 años con un rifle y una pistola en Salinas",
+              "l": "https://www.teledoce.com/telemundo/policiales/detuvieron-a-un-adolescente-de-17-anos-con-un-rifle-y-una-pistola-en-salinas/"
             },
             {
-              "t": "\"Venían bien organizados\": dueño de comercio asaltado en Salto dijo que delincuentes estaban vestidos de policías y armados; uno fue abatido",
-              "l": "https://www.teledoce.com/telemundo/policiales/venian-bien-organizados-dueno-de-comercio-asaltado-en-salto-dijo-que-delincuentes-estaban-vestidos-de-policias-y-armados-uno-fue-abatido/"
+              "t": "Estados Unidos atacó las instalaciones militares de Cuba",
+              "l": "https://www.teledoce.com/programas/esta-boca-es-mia/estados-unidos-ataco-las-instalaciones-militares-de-cuba/"
             },
             {
-              "t": "Advierten por \"bandas organizadas\" que llegan a balnearios de Maldonado para robar durante el verano",
-              "l": "https://www.teledoce.com/telemundo/policiales/advierten-por-bandas-organizadas-que-llegan-a-balnearios-de-maldonado-para-robar-durante-el-verano/"
+              "t": "Diputada cubana del Partido Nacional siente \"incertidumbre y preocupación\" pero \"muchísima esperanza\" tras ataque de EE.UU.",
+              "l": "https://www.teledoce.com/telemundo/nacionales/diputada-cubana-del-partido-nacional-siente-incertidumbre-y-preocupacion-pero-muchisima-esperanza-tras-ataque-de-ee-uu/"
             },
             {
-              "t": "Se aplicó alcohol en el cuerpo y se acostó a fumar: ella y su pareja resultaron con severas quemaduras en Cerro Largo",
-              "l": "https://www.teledoce.com/telemundo/policiales/se-aplico-alcohol-en-el-cuerpo-y-se-acosto-a-fumar-ella-y-su-pareja-resultaron-con-severas-quemaduras-en-cerro-largo/"
+              "t": "Asesinaron a un hombre a disparos frente a su casa en el barrio Conciliación",
+              "l": "https://www.teledoce.com/telemundo/policiales/asesinaron-a-un-hombre-a-disparos-frente-a-su-casa-en-el-barrio-conciliacion/"
             },
             {
-              "t": "Casi la mitad de los uruguayos prefiere dividir su licencia en dos períodos y solo el 20% se toma todo junto, según una encuesta",
-              "l": "https://www.teledoce.com/telemundo/nacionales/casi-la-mitad-de-los-uruguayos-prefiere-dividir-su-licencia-en-dos-periodos-y-solo-el-20-se-toma-todo-junto-segun-una-encuesta/"
+              "t": "Operación Face: nueve detenidos tras allanamientos en Treinta y Tres; incautaron drogas, dinero y objetos robados",
+              "l": "https://www.teledoce.com/telemundo/policiales/operacion-face-nueve-detenidos-tras-allanamientos-en-treinta-y-tres-incautaron-drogas-dinero-y-objetos-robados/"
             }
           ]
         }
@@ -176,44 +143,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Estados Unidos atacó Cuba, EN VIVO: qué se sabe y todas las reacciones, minuto a minuto",
-              "l": "https://www.clarin.com/mundo/estados-unidos-ataco-cuba-vivo-sabe-todas-reacciones-minuto-minuto_0_jnrUhnqVkC.html",
-              "img": "https://www.clarin.com/img/2026/12/25/HlvldQtlF_1200x630__1.jpg"
+              "t": "Javier Milei es el primer presidente argentino que respalda una intervención militar de Estados Unidos en Cuba",
+              "l": "https://www.clarin.com/politica/javier-milei-primer-presidente-argentino-respalda-intervencion-militar-estados-unidos-cuba_0_hoBvmkyJEQ.html",
+              "img": "https://www.clarin.com/img/2026/12/12/Iudbr4DcB_1200x630__1.jpg"
             },
             {
-              "t": "De artrosis a hernias y rectificación: cómo aliviar los problemas de columna más comunes, según un experto",
-              "l": "https://www.clarin.com/buena-vida/artrosis-hernias-rectificacion-aliviar-problemas-columna-comunes-experto_0_rviFxc8rZl.html",
-              "img": "https://www.clarin.com/img/2026/12/23/V-J44jCiN_1200x630__1.jpg"
+              "t": "Quiniela Nacional: resultado del sorteo de la Matutina de hoy, lunes 28 de diciembre",
+              "l": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-matutina-hoy-lunes-28-diciembre_0_lyDSsk5ybZ.html",
+              "img": "https://www.clarin.com/img/2022/06/08/y1ikLjVcp_1200x630__1.jpg"
             },
             {
-              "t": "El comunicado completo con el que Donald Trump anunció el ataque militar de Estados Unidos contra Cuba: \"Nuestra operación ha sido un éxito absoluto\"",
-              "l": "https://www.clarin.com/mundo/comunicado-completo-donald-trump-anuncio-ataque-militar-estados-unidos-cuba-operacion-exito-absoluto_0_ldcOMQW3Or.html",
-              "img": "https://www.clarin.com/img/2026/12/28/wufnGqi3z_1200x630__1.jpg"
+              "t": "Los ataques de Donald Trump a Cuba son una trampa de la Guerra Fría",
+              "l": "https://www.clarin.com/mundo/ataques-donald-trump-cuba-trampa-guerra-fria_0_q1SluSgkUO.html",
+              "img": "https://www.clarin.com/img/2026/12/28/Lp1rpizdL_1200x630__1.jpg"
             },
             {
-              "t": "Dejó Nueva York para mudarse a una minicasa y descubrió que podía vivir con menos dinero",
-              "l": "https://www.clarin.com/estados-unidos/dejo-nueva-york-mudarse-minicasa-descubrio-podia-vivir-dinero_0_8HNjnalocK.html",
-              "img": "https://www.clarin.com/img/2026/12/21/G1Xw3LPXr_1200x630__1.jpg"
+              "t": "Alerta en el norte de Córdoba por una invasión de mosquitos que afecta al ganado",
+              "l": "https://www.clarin.com/rural/alerta-norte-cordoba-invasion-mosquitos-afecta-ganado_0_aeIny5LMGn.html",
+              "img": "https://www.clarin.com/img/2023/12/30/XvhP1nGFh_1200x630__1.jpg"
             },
             {
-              "t": "Estados Unidos atacó Cuba: Donald Trump anunció la destrucción de instalaciones militares en La Habana",
-              "l": "https://www.clarin.com/mundo/estados-unidos-ataco-cuba-donald-trump-anuncio-destruccion-instalaciones-militares-habana_0_P5htadGHcN.html",
-              "img": "https://www.clarin.com/img/2026/12/28/lxaVlvgCL_1200x630__1.jpg"
+              "t": "Quiniela de la Provincia: resultado del sorteo de la Matutina de hoy, lunes 28 de diciembre",
+              "l": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-matutina-hoy-lunes-28-diciembre_0_0gfFRaOjAX.html",
+              "img": "https://www.clarin.com/img/2020/06/25/QWj8idQPo_1200x630__1.jpg"
             },
             {
-              "t": "USCIS amplía las opciones para presentar el formulario I-765: quiénes pueden solicitar el permiso de trabajo por internet",
-              "l": "https://www.clarin.com/estados-unidos/uscis-amplia-opciones-presentar-formulario-i-765-pueden-solicitar-permiso-trabajo-internet_0_tGKKhWd1Kz.html",
-              "img": "https://www.clarin.com/img/2025/08/05/8DaoUSQef_1200x630__1.jpg"
+              "t": "Juana Repetto explicó por qué Sebastián Graviotto no pasa las fiestas con sus hijos: \"Fue siempre igual\"",
+              "l": "https://www.clarin.com/fama/juana-repetto-explico-sebastian-graviotto-pasa-fiestas-hijos-siempre-igual_0_kHVGoq3ydz.html",
+              "img": "https://www.clarin.com/img/2026/12/28/A2Lk9CsTN_1200x630__1.jpg"
             },
             {
-              "t": "Susanna Griso, 57 años, periodista, y su rutina matutina: \"Me levanto a las 5 de la mañana y hago ejercicios, luego por las tardes tengo un día pilates y otro ejercicio de fuerza\"",
-              "l": "https://www.clarin.com/internacional/susanna-griso-57-anos-periodista-rutina-matutina-levanto-5-manana-hago-ejercicios-luego-tardes-dia-pilates-ejercicio-fuerza_0_YbNkNeBota.html",
-              "img": "https://www.clarin.com/img/2026/12/25/T--Q4nk1r_1200x630__1.jpg"
+              "t": "Por qué Felicitas Alvite no irá a la cárcel pese a la condena de 10 años por \"homicidio con dolo eventual\"",
+              "l": "https://www.clarin.com/policiales/felicitas-alvite-ira-carcel-pese-condena-10-anos-homicidio-dolo-eventual_0_1tP844epug.html",
+              "img": "https://www.clarin.com/img/2026/12/26/n38r_rGA7_1200x630__1.jpg"
             },
             {
-              "t": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
-              "l": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
-              "img": "https://www.clarin.com/img/2026/12/26/IygKmsK7U_1200x630__1.jpg"
+              "t": "Casi 200 millones de euros en talento argentino: las joyas de Boca, River y Rosario Central que asoman en el radar del fútbol mundial",
+              "l": "https://www.clarin.com/deportes/200-millones-euros-talento-argentino-joyas-boca-river-rosario-central-asoman-radar-futbol-mundial_0_fQyQm8092p.html",
+              "img": "https://www.clarin.com/img/2026/09/20/FmnZbPp3r_1200x630__1.jpg"
             }
           ]
         },
@@ -222,44 +189,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Estados Unidos lanzó una operación militar en La Habana contra objetivos militares del régimen cubano",
-              "l": "https://www.lanacion.com.ar/politica/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/3P5RJGNANRCY5DES4YB4FJ7QJU.JPG?auth=3e511d1580bc5716610f8e5cafe5f3abdf7212b1716efbb876b4aa80277e33dd&smart=true&width=6000&height=4000"
+              "t": "El contrato de Mauro Zárate con Lazio, a revisión por la agencia italiana de impuestos",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/el-contrato-de-mauro-zarate-con-lazio-a-revision-por-la-agencia-italiana-de-impuestos-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/YNYZ6X2HORCDLDMVQBHOGJKVVA.jpg?auth=c48a097d2e821a58473945d7724941fee920909381631de5fcae682a3bcc442c&smart=true&width=960&height=640"
             },
             {
-              "t": "Gabriel Rolón examina el peso del pasado en la búsqueda de la felicidad: “A veces uno desea más haber sido feliz que ser feliz”",
-              "l": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-examina-el-peso-del-pasado-en-la-busqueda-de-la-felicidad-a-veces-uno-desea-mas-haber-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/RWSKZQGI3VHWZH5ZJWI3XP4ZD4.jpg?auth=1171a73c101f7d38fd73e43f9428b2b6c7e949f84a862dddbbcd931d73661407&smart=true&width=2000&height=1333"
+              "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 28 de diciembre",
+              "l": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/LG4BIHEIJVDPBPOUIQCH54G5NU.jpg?auth=921cd60e3d7a49ccdd28449c9693494494e38e6e60d52cd9a87c7dc7eeb4ccde&smart=true&width=2000&height=1333"
             },
             {
-              "t": "Viento, lluvia y nieve: el fenómeno que atraviesa Nueva York después de la tormenta de Navidad en EE.UU.",
-              "l": "https://www.lanacion.com.ar/estados-unidos/nueva-york/viento-lluvia-y-nieve-el-fenomeno-que-pasara-frente-a-nueva-york-despues-de-la-tormenta-de-navidad-nid27122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/MVGCDGEWWRGJDHAFCYABUJ477A.JPG?auth=386e8a5437381e85bb45d21d4cef362eae3a5f80f99e16b44f84140ed38eff9c&smart=true&width=3000&height=2000"
+              "t": "Putin reconoció que el misil que sobrevoló Finlandia era ruso, pero lo atributó a un “fallo técnico”",
+              "l": "https://www.lanacion.com.ar/el-mundo/putin-reconocio-que-el-misil-que-sobrevolo-finlandia-era-ruso-pero-lo-atributo-a-un-fallo-tecnico-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/JJ4AY62SWRFXJJHYSTH6HSCBXQ.JPG?auth=4135872c4c14ed1caf65d1d663d2c264f8238354d5082988f4b04be141791ddf&smart=true&width=2599&height=1735"
             },
             {
-              "t": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
-              "l": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/C33TQDKTVZD4JHGTPBEA4L4LYE.JPG?auth=c58378b8742b1cc89eceb32ef0b87414a41a73a38a4908ab7da0bd665df5403e&smart=true&width=2000&height=1333"
+              "t": "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo",
+              "l": "https://www.lanacion.com.ar/economia/las-ventas-en-supermercados-subieron-por-primera-vez-desde-mayo-pero-cerrarian-el-ano-en-rojo-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/X2DNCZHSPJGNPMDXRZ5UGSZFYA.jpeg?auth=4419470f4fb8a24e6dd87814b1916a70368841a607fd3414df2f2f577e20693c&smart=true&width=2000&height=1333"
             },
             {
-              "t": "El formulario del Uscis que se renueva el 4 de enero y que podría causar retrasos en la green card en 2027",
-              "l": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/el-formulario-del-uscis-que-se-renueva-el-4-de-enero-y-que-podria-causar-retrasos-en-la-green-card-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/BJUBKP6KFVCFTHNKN4A6QLOEF4.jpg?auth=d153dab72c7e034693ff6c20c5ea369348c4569ebb392512c071d046b0a890c3&smart=true&width=2000&height=1333"
+              "t": "Nuevo revés judicial para Grabois en la causa por la toma del Instituto Juan Domingo Perón",
+              "l": "https://www.lanacion.com.ar/politica/nuevo-reves-judicial-para-grabois-en-la-causa-por-la-toma-del-instituto-juan-domingo-peron-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/ATC3UBVEPVC5HCDVT64T6RXIXE.jpg?auth=86e4ae62bbe82943799381f1ea0efa14913a86f0eb669f709569e3b3f57d6d72&smart=true&width=4096&height=2732"
             },
             {
-              "t": "Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta del Este",
-              "l": "https://www.lanacion.com.ar/propiedades/venden-80-departamentos-en-menos-de-tres-semanas-en-una-de-las-zonas-que-mas-crece-de-punta-del-este-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/RCVBSYAEOBCYHEQWRFXCVAZ2ME.jpeg?auth=3d15eadb39fa4e1ead5cc27c15b93190b110b141059dd309c4063f83aeb1dd59&smart=true&width=6500&height=3657"
+              "t": "Herencias y sucesiones: cómo planificar el patrimonio familiar sin conflictos",
+              "l": "https://www.lanacion.com.ar/economia/herencias-y-sucesiones-como-planificar-el-patrimonio-familiar-sin-conflictos-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/O6XHP5UEJVB2FBB3YY6Q4NE4KY.png?auth=9a81783002fbea83c23ebf76ddebbc1279e3f0e8827df804dd04003c56aa1c8f&smart=true&width=600&height=400"
             },
             {
-              "t": "Dormir más durante la siesta y arrastrar la falta de sueño: por qué el descanso diurno no alcanza para compensarla, según un neurólogo",
-              "l": "https://www.lanacion.com.ar/sociedad/dormir-mas-durante-la-siesta-y-arrastrar-la-falta-de-sueno-por-que-el-descanso-diurno-no-alcanza-nid28122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/POQZ3G77VZE4TNUVQIQDTKLLWM.jpg?auth=eb766d3337d9f026690ac9bd319feb9d51d67a30eb884d601628ff77addabc0b&smart=true&width=2000&height=1333"
+              "t": "Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington",
+              "l": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/GHGB6IVH2FAMVPY2YI7KEPWSVQ.JPG?auth=60f3de79f1a66293acb9618391a8bf8dcab136aaaf1d379e23a2afb6f99c9d40&smart=true&width=6000&height=4000"
             },
             {
-              "t": "Las leyes para frenar al ICE y favorecer a los inmigrantes que impulsa California para aplicar en 2027",
-              "l": "https://www.lanacion.com.ar/estados-unidos/california/las-leyes-para-frenar-al-ice-y-favorecer-a-los-inmigrantes-que-impulsa-california-para-aplicar-en-nid27122026/",
-              "img": "https://resizer.glanacion.com/resizer/v2/OVKXJEX6MZBMFNBLRXPKKJQYP4.jpg?auth=9141b29dc66dd803bde9ce51c642eb655408553a8c3485acb229415f843aab76&smart=true&width=4320&height=2880"
+              "t": "El futuro de Franco Mastantuono: sin continuidad en Fiorentina, aparece el posible regreso a Real Madrid",
+              "l": "https://www.lanacion.com.ar/deportes/futbol/el-futuro-de-franco-mastantuono-sin-continuidad-en-fiorentina-aparece-el-posible-regreso-a-real-nid28122026/",
+              "img": "https://resizer.glanacion.com/resizer/v2/NI6GM42EWNA2TD4LPW6E5IVN6M.jpg?auth=881dd037d20f22d2fb68ab71b1c2aa1df23e4cb919bc3537174b1feb2d08f366&smart=true&width=616&height=411"
             }
           ]
         },
@@ -300,36 +267,44 @@
           "tr": true,
           "items": [
             {
-              "t": "De ameaças a cerco energético: como Trump aumentou a pressão sobre Cuba antes de operação militar",
-              "l": "https://g1.globo.com/mundo/noticia/2026/12/28/de-ameacas-a-cerco-energetico-como-trump-aumentou-a-pressao-sobre-cuba-antes-de-operacao-militar.ghtml"
+              "t": "Inmet emite nueva advertencia de gran peligro de ola de calor en todo RJ",
+              "l": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/28/inmet-emite-novo-alerta-de-grande-perigo-para-onda-de-calor-em-todo-o-rj.ghtml",
+              "o": "Inmet emite novo alerta de grande perigo para onda de calor em todo o RJ"
             },
             {
-              "t": "Idosa de 72 anos é encontrada morta após desaparecer na véspera de Natal em Santos",
-              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/idosa-de-72-anos-e-encontrada-morta-apos-desaparecer-na-vespera-de-natal-em-santos.ghtml"
+              "t": "Filipinas amplía la prohibición de importar carne de cerdo, pero permite exenciones limitadas",
+              "l": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
+              "o": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas"
             },
             {
-              "t": "Invasão da Baía dos Porcos, charutos envenenados e máfia: EUA têm histórico de tentativas de derrubar regime de Cuba",
-              "l": "https://g1.globo.com/mundo/noticia/2026/12/28/invasao-da-baia-dos-porcos-charutos-envenenados-e-mafia-eua-tem-historico-de-tentativas-de-derrubar-regime-de-cuba.ghtml"
+              "t": "Un hombre de 83 años sobrevive a un atropello al cruzar una carretera en MG",
+              "l": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/28/idoso-de-83-anos-sobrevive-a-atropelamento-ao-atravessar-rodovia-em-mg.ghtml",
+              "o": "Idoso de 83 anos sobrevive a atropelamento ao atravessar rodovia em MG"
             },
             {
-              "t": "Vídeo mostra tumulto e correria por ar-condicionado em loja durante onda de calor no litoral de SP",
-              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/video-mostra-tumulto-e-correria-por-ar-condicionado-em-loja-durante-onda-de-calor-no-litoral-de-sp.ghtml"
+              "t": "La policía investiga a un hombre que apuñaló a su pareja con un cuchillo en una fiesta de Navidad en MG",
+              "l": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/28/policia-investiga-homem-que-deu-golpes-de-canivete-na-companheira-em-festa-de-natal-em-presidente-olegario.ghtml",
+              "o": "Polícia investiga homem que deu golpes de canivete na companheira em festa de Natal em MG"
             },
             {
-              "t": "Adolescente morre ao tentar salvar menino de 8 anos em barragem de Cubatão: 'Eram amigos', diz mãe",
-              "l": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/adolescente-morre-ao-tentar-salvar-menino-de-8-anos-em-barragem-de-cubatao-eram-amigos-diz-mae.ghtml"
+              "t": "¿Sin planes para Nochevieja? Vea qué fiestas aún están a la venta en Salvador y la costa de Bahía",
+              "l": "https://g1.globo.com/ba/bahia/noticia/2026/12/28/confira-quais-festas-ainda-estao-a-venda-em-salvador-e-litoral-norte.ghtml",
+              "o": "Sem planos para o Réveillon? Confira quais festas ainda estão à venda em Salvador e litoral baiano"
             },
             {
-              "t": "'Uma nova vida': médica relata emoção ao ver órgão transplantado voltar a receber sangue",
-              "l": "https://g1.globo.com/sp/campinas-regiao/foca-e-pronto/noticia/2026/12/28/uma-nova-vida-medica-relata-emocao-ao-ver-orgao-transplantado-voltar-a-receber-sangue.ghtml"
+              "t": "Ayuntamiento de Porto Velho anuncia primera escuela cívico-militar municipal",
+              "l": "https://g1.globo.com/ro/rondonia/noticia/2026/12/28/prefeitura-de-porto-velho-anuncia-escola-municipal-civico-militar.ghtml",
+              "o": "Prefeitura de Porto Velho anuncia primeira escola municipal cívico-militar"
             },
             {
-              "t": "Terras públicas viram negócio por meio de fraudes em cartórios e alimentam desmatamento na Amazônia",
-              "l": "https://g1.globo.com/am/amazonas/noticia/2026/12/28/terras-publicas-viram-negocio-por-meio-de-fraudes-em-cartorios-e-alimentam-desmatamento-na-amazonia.ghtml"
+              "t": "Robo de cableado eléctrico suspende servicios en la UBS de Avaré",
+              "l": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/28/furto-de-fiacao-eletrica-suspende-atendimentos-em-ubs-de-avare.ghtml",
+              "o": "Furto de fiação elétrica suspende atendimentos em UBS de Avaré"
             },
             {
-              "t": "PAT de São José dos Campos tem mais de 500 vagas de emprego abertas na última segunda-feira do ano",
-              "l": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/28/pat-de-sao-jose-dos-campos-tem-mais-de-500-vagas-de-emprego-abertas-na-ultima-segunda-feira-do-ano.ghtml"
+              "t": "La ciudad de SP cuenta con más de 200 piscinas públicas gratuitas para aliviar el calor; ver direcciones y como acceder",
+              "l": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/cidade-de-sp-tem-mais-de-200-piscinas-publicas-gratuitas-para-aliviar-o-calor-veja-enderecos-e-como-ter-acesso.ghtml",
+              "o": "Cidade de SP tem mais de 200 piscinas públicas gratuitas para aliviar o calor; veja endereços e como ter acesso"
             }
           ]
         },
@@ -338,36 +313,44 @@
           "tr": true,
           "items": [
             {
-              "t": "Trump diz que EUA lançaram ataque de precisão contra Cuba",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-eua-lancaram-ataque-de-precisao-contra-cuba.shtml"
+              "t": "Las críticas a Trump representan el 57,5% de las menciones en las redes sobre el ataque a Cuba, según encuesta",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/criticas-a-trump-concentram-575-das-mencoes-nas-redes-sobre-ataque-a-cuba-diz-levantamento.shtml",
+              "o": "Críticas a Trump concentram 57,5% das menções nas redes sobre ataque a Cuba, diz levantamento"
             },
             {
-              "t": "Podcast discute se sabemos descansar e trata dos benefícios do descanso pleno",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-se-sabemos-descansar-e-trata-dos-beneficios-do-descanso-pleno.shtml"
+              "t": "La contaminación en Santarém (PA) alcanza niveles extremos y la ciudad amanece bajo un denso humo",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/poluicao-em-santarem-pa-atinge-niveis-extremos-e-cidade-amanhece-sob-densa-fumaca.shtml",
+              "o": "Poluição em Santarém (PA) atinge níveis extremos e cidade amanhece sob densa fumaça"
             },
             {
-              "t": "Galos resgatados em rinhas no Brasil têm destino incerto",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/galos-resgatados-em-rinhas-no-brasil-tem-destino-incerto.shtml"
+              "t": "El gobierno de Lula debería apoyar la petición de Cuba para que el Consejo de la ONU discuta los ataques de EE.UU.",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-deve-apoiar-pedido-de-cuba-para-que-conselho-da-onu-discuta-ataques-dos-eua.shtml",
+              "o": "Governo Lula deve apoiar pedido de Cuba para que Conselho da ONU discuta ataques dos EUA"
             },
             {
-              "t": "Onda de calor deve continuar na última semana do ano",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/onda-de-calor-deve-continuar-na-ultima-semana-do-ano.shtml"
+              "t": "Moraes rechaza la visita de Malafaia a Bolsonaro luego de que pastor criticara a los hijos del expresidente",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml",
+              "o": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente"
             },
             {
-              "t": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml"
+              "t": "No está claro si el programa de drones de Cuba podría amenazar a EE.UU., dicen expertos",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/nao-esta-claro-se-programa-de-drones-de-cuba-poderia-ameacar-eua-dizem-especialistas.shtml",
+              "o": "Não está claro se programa de drones de Cuba poderia ameaçar EUA, dizem especialistas"
             },
             {
-              "t": "Número de acidentes aumenta nas rodovias federais em 2026; mortes caem 5,2%",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/numero-de-acidentes-aumenta-nas-rodovias-federais-em-2026-mortes-caem-52.shtml"
+              "t": "Todo se puede ver en la crisis climática",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/vera-iaconelli/2026/12/tudo-pode-ser-visto-na-crise-climatica.shtml",
+              "o": "Tudo pode ser visto na crise climática"
             },
             {
-              "t": "Seis pessoas são hospitalizadas após tiroteio em templo sikh na Califórnia",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/seis-pessoas-sao-hospitalizadas-apos-tiroteio-em-templo-sikh-na-california.shtml"
+              "t": "Carlos Bolsonaro pierde el cargo de Flávio en el Senado y hereda el de Marinho",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml",
+              "o": "Carlos Bolsonaro perde gabinete de Flávio no Senado e herda o de Marinho"
             },
             {
-              "t": "Claudia Abreu estreia na Netflix em comédia sobre amor maduro: 'Pessoa livre'",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/claudia-abreu-estreia-na-netflix-em-comedia-sobre-amor-maduro-pessoa-livre.shtml"
+              "t": "Cuba debe responder al ataque con apertura democrática, afirma periodista perseguido por el régimen",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cuba-deveria-responder-a-ataque-com-abertura-democratica-diz-jornalista-perseguida-pelo-regime.shtml",
+              "o": "Cuba deveria responder a ataque com abertura democrática, diz jornalista perseguida pelo regime"
             }
           ]
         },
@@ -376,44 +359,52 @@
           "tr": true,
           "items": [
             {
-              "t": "PVC",
-              "l": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/27/arsenal-perde-chance-de-abrir-seis-pontos-na-lideranca-mesmo-com-gol-ilegal.htm",
-              "img": "https://conteudo.imguol.com.br/c/home/40/2019/01/14/pvc-1547459239301_100x100.jpg"
+              "t": "SEGUIMIENTO DE OFERTAS",
+              "l": "https://www.uol.com.br/guia-de-compras/ao-vivo/2025/06/18/monitor-de-ofertas-uol.htm",
+              "img": "https://imguol.com/c/guia-de-compras/3f/2026/12/28/leave-in-pro-longer-loreal-professionnel-1798482805162_v2_150x112.png",
+              "o": "MONITOR DE OFERTAS"
             },
             {
-              "t": "Ana Cristina Rosa",
-              "l": "https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/o-novo-exige-compromisso.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/a8/2021/02/15/ana-cristina-rosa-1613396987717_100x100.jpg"
+              "t": "RADAR DE GRAN TECNOLOGÍA",
+              "l": "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/12/28/inviavel-apos-empolgacao-usp-desidrata-projeto-de-minifabrica-de-chip.htm",
+              "img": "https://imguol.com/c/noticias/04/2026/02/11/maquete-da-pocketfab-fabrica-modular-de-semicondutores-da-usp-1770823395323_v2_300x225.jpg",
+              "o": "RADAR BIG TECH"
             },
             {
-              "t": "Marcus André Melo",
-              "l": "https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/relatos-selvagens-polarizacao-eleitoral-e-cinismo-civico.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/8e/2020/01/27/marcus-andre-melo-cientista-politico-e-colunista-do-jornal-folha-de-spaulo-1580128942928_100x100.jpg"
+              "t": "Sakamoto",
+              "l": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/28/incendio-mostra-que-sao-paulo-trata-asilo-como-deposito-literalmente.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/1e/2026/01/07/leonardo-sakamoto---colunista-1767818290321_v2_100x100.png",
+              "o": "Sakamoto"
             },
             {
-              "t": "Carlos Affonso",
-              "l": "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/12/27/constituicao-do-claude-uma-ia-pode-descobrir-o-sentido-da-vida.htm",
-              "img": "https://conteudo.imguol.com.br/c/home/a8/2024/11/02/carlos-affonso-de-souza-1730548036300_100x100.png"
+              "t": "Vera Iaconelli",
+              "l": "https://www1.folha.uol.com.br/colunas/vera-iaconelli/2026/12/tudo-pode-ser-visto-na-crise-climatica.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/72/2019/03/26/colunista-da-folha-vera-iaconelli-1553637164544_100x100.jpg",
+              "o": "Vera Iaconelli"
             },
             {
-              "t": "Milly Lacombe",
-              "l": "https://www.uol.com.br/esporte/colunas/milly-lacombe/2026/12/27/tricotando-com-janones-lula-desfila-machismo-e-parece-se-orgulhar.htm",
-              "img": "https://conteudo.imguol.com.br/03/2021/01/29/milly-lacombe-autor-2-1611928982961_100x100.png"
+              "t": "Janaína Figueiredo",
+              "l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/governos-de-direita-boicotam-declaracao-de-apoio-a-cuba-na-celac.htm",
+              "img": "https://conteudo.imguol.com.br/5d/2026/04/30/janaina-figueiredo-header-1777580898041_100x100.png",
+              "o": "Janaína Figueiredo"
             },
             {
-              "t": "Luís Curro",
-              "l": "https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
-              "img": "https://conteudo.imguol.com.br/c/home/54/2022/12/15/luis-curro-1671112549126_100x100.jpg"
+              "t": "Helio Schwartsman",
+              "l": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/uma-guerra-para-superar-outras-guerras.shtml",
+              "img": "https://conteudo.imguol.com.br/b9/2021/03/16/helio-schwartsman-2-150-1615894602235_100x100.jpg",
+              "o": "Hélio Schwartsman"
             },
             {
-              "t": "Mauro Cezar",
-              "l": "https://www.uol.com.br/esporte/futebol/colunas/mauro-cezar-pereira/2026/12/27/criticas-de-landim-esbarram-no-que-revelam-os-proprios-documentos-oficiais.htm",
-              "img": "https://conteudo.imguol.com.br/3e/2021/02/10/mauro-cezar-150-colorida-1612960631293_100x100.jpg"
+              "t": "Alejandro Schneider",
+              "l": "https://educacao.uol.com.br/colunas/alexandre-schneider/2026/12/28/um-legado-que-falta-a-lula-na-educacao.htm",
+              "img": "https://conteudo.imguol.com.br/5a/2026/12/07/alexandre-schneider-autor-1796660631053_100x100.png",
+              "o": "Alexandre Schneider"
             },
             {
-              "t": "Milton Neves",
-              "l": "https://www.uol.com.br/esporte/colunas/milton-neves/2026/12/27/eneas-assim-como-ademir-da-guia-foi-melhor-que-cruyff-mas-nao-avisou.htm",
-              "img": "https://conteudo.imguol.com.br/3c/2021/05/13/milton-neves-nova-150-1620927754530_100x100.jpg"
+              "t": "Danilo Lavieri",
+              "l": "https://www.uol.com.br/esporte/colunas/danilo-lavieri/2026/12/28/ha-um-mes-abel-fazia-sua-quarta-bruxaria-pelo-tetra-da-libertadores.htm",
+              "img": "https://conteudo.imguol.com.br/aa/2020/09/22/danilo-lavieri-share-1600783945672_100x100.jpg",
+              "o": "Danilo Lavieri"
             }
           ]
         }
@@ -428,44 +419,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Trump asegura que EE UU ha atacado Cuba",
-              "l": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab"
-            },
-            {
-              "t": "El ataque de Cuba, en vivo | Rubio asegura que el pueblo cubano “merece libertad”",
+              "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
               "l": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/R7QR4VXXOJPDHGRBQIYI4IBIYY.jpg?auth=79e331bd09339a7d48229e9f89d0cfd0f4fdd11f2a6a9311243bdb9b8426c49c"
+              "img": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
             },
             {
-              "t": "Rupturas, misiles y amenazas: casi siete décadas de hostilidades entre Cuba y Estados Unidos",
-              "l": "https://elpais.com/us/2026-12-28/rupturas-misiles-y-amenazas-casi-siete-decadas-de-hostilidades-entre-cuba-y-estados-unidos.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/7S5PP4CERSHMOKBNP6JOTOSU7A.jpg?auth=5468f1bf05628e03bee231109a5e2823697bce0c4ea3293b5b245cbfb39390a1"
+              "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+              "l": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/MYHEPS2HZ5EDRHDP4WTD2BH3MA.jpg?auth=6badb4e471dc6ae4dcaddb94c49f89929f22a63970fa5cc01c0c48475fb54786"
             },
             {
-              "t": "El Rey comienza la ronda de consultas sin acuerdo cerrado entre PP y Vox",
-              "l": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/GTTG5ZX3GFMP5H4JYUDWSZBBFM.jpg?auth=16ef402dd1fce71d2d561fa8f2f8a58dd7f722790e34db40fa4de33b80b71cbe"
+              "t": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
+              "l": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/36P6SL4PPZEDPPLK4F67TXNQLI.jpg?auth=42e057f2b9a6eed7563abcf37b9e3677f824a1dd99db0bfdc9a500f40a693e8b"
             },
             {
-              "t": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
-              "l": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/PIJG5UDNCVFW3DLKTVY4N6WROM.jpg?auth=07c7c37fd6e68aaf422309201a2937e70eb9a2e5207de7d01eb29fc15581a346"
+              "t": "Falta la voz de los cubanos",
+              "l": "https://elpais.com/opinion/2026-12-28/falta-la-voz-de-los-cubanos.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/DVMITLTWRJAWPDZUDZ5W35JLLA.jpg?auth=68c9fd1bfd8f66d3e69c63f14ad2880a39238fcad492547f078ba2f5d76488d3"
             },
             {
-              "t": "La política española entra en territorio desconocido en 2027",
-              "l": "https://elpais.com/eps/2026-12-28/tendencias-para-2027-la-politica-espanola-entra-en-territorio-desconocido.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/RYVXXDHWAFBVJF34S7JPYVVL5Q.jpg?auth=985ee3f100bcf22decbba5be2c92f7a7943ef2a13582b0a483e7ba1a305f31de"
+              "t": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+              "l": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/GYMRBL3XU5BP7NL3SEAWP7UG6Q.jpg?auth=0cf88e313cdf7fcee145340ccce9d939c949c25a0259c304cba0f513bc1d0d00"
             },
             {
-              "t": "Dos altos cargos, sus esposas y un cuñado: así maniobró la red de Forestalia para aprobar el mayor parque eólico de España",
-              "l": "https://elpais.com/clima-y-medio-ambiente/2026-12-28/dos-altos-cargos-sus-esposas-y-un-cunado-asi-maniobro-la-red-de-forestalia-para-aprobar-el-mayor-parque-eolico-de-espana.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/SXBZYPSUGBP6NH2N7DVHMQRFVE.jpg?auth=77d1a41b225811b0b27410eef07067fc4e9477d2a6e4c91a20611ebfc7bcba06"
+              "t": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+              "l": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/YMVMMV2FRZE77HQM4W6GWEBPEY.jpg?auth=a18fac2ad735ef6592efaad825bc1badf8bde94d61395b9494cc989fd405c086"
             },
             {
-              "t": "Desde hoy, si llama a atención al cliente debe atenderle una persona al teléfono antes de tres minutos",
-              "l": "https://elpais.com/sociedad/2026-12-28/desde-hoy-si-llama-a-atencion-al-cliente-debe-atenderle-una-persona-al-telefono-antes-de-tres-minutos.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/3YFFJDU7YJH3FGYMU4N5XBT22M.jpg?auth=f295d2ac3c5ce91e378002bb41677bdaea9381e4b8362e76160c67c0def46540"
+              "t": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+              "l": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/ZSMPZUQ6QFFBXGZWZW4F3OREQU.jpeg?auth=79be66916f5287d6b9eaf5d28cd58062764783260b489a655a3de442d0841aca"
+            },
+            {
+              "t": "Cuba rompe relaciones con Estados Unidos tras el ataque militar en La Habana",
+              "l": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/LQWIW3QXEZAIHAPQ7AQEZFWBDY.jpg?auth=4959a3d94a13aa9bed802fec8f9a0dc792c40b1368678042a174092d609e3db3"
             }
           ]
         },
@@ -474,9 +465,9 @@
           "tr": false,
           "items": [
             {
-              "t": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar",
+              "t": "Trump acusa a Cuba de tener un programa encubierto de armas y Díaz-Canel lo califica como un \"pretexto calumnioso y falso\"",
               "l": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75c/live/d15dc7f0-029a-11f2-83aa-1be806eb3ef7.jpg"
+              "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6415/live/80e0f1c0-02d2-11f2-abcf-c1c05d62fe1b.jpg"
             },
             {
               "t": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
@@ -484,34 +475,34 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7254/live/72f9a950-028f-11f2-8618-17d6bf156cc2.jpg"
             },
             {
-              "t": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-              "l": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/153e/live/4290b4e0-0247-11f2-bbe6-b9c16e1f1995.jpg"
+              "t": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+              "l": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ad58/live/9c2bed40-02b4-11f2-8f7a-674c63c71558.jpg"
             },
             {
-              "t": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
-              "l": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg"
+              "t": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+              "l": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5941/live/6e2e7d50-02ea-11f2-a4a7-53525c6acf58.jpg"
             },
             {
-              "t": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
-              "l": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99bc/live/bd87dd60-024a-11f2-ab26-0ba0c675c346.jpg"
+              "t": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+              "l": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2b0c/live/c85b93b0-02ce-11f2-abcf-c1c05d62fe1b.jpg"
             },
             {
-              "t": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
-              "l": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg"
+              "t": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra  Cuba",
+              "l": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/503d/live/bbe3eef0-02da-11f2-93fb-ad5532332e86.jpg"
             },
             {
-              "t": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
-              "l": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f7d/live/aafc0280-e831-11f1-917e-35f1674fb52c.jpg"
+              "t": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
+              "l": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
             },
             {
-              "t": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-              "l": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f14b/live/24320f70-e8f8-11f1-99a1-253766e7ad8b.jpg"
+              "t": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
+              "l": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcef/live/a4316f00-02a1-11f2-842d-97e6dbca8917.jpg"
             }
           ]
         }
@@ -526,36 +517,44 @@
           "tr": true,
           "items": [
             {
-              "t": "Key Moments in Trump’s Pressure Campaign Against Cuba",
-              "l": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html"
+              "t": "El análisis visual socava la afirmación de Trump de que los drones cubanos eran una amenaza",
+              "l": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+              "o": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat"
             },
             {
-              "t": "Secret Report Found Air Force Was Unprepared for Iran War",
-              "l": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+              "t": "La decisión de Trump de atacar a Cuba genera rápidas reprimendas del Congreso",
+              "l": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+              "o": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress"
             },
             {
-              "t": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-              "l": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+              "t": "El salario mínimo de 25 dólares surge como objetivo para los posibles candidatos demócratas en 2028",
+              "l": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+              "o": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates"
             },
             {
-              "t": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-              "l": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+              "t": "Los republicanos en el Senado de Texas debaten el futuro: ¿bipartidismo o bloqueo?",
+              "l": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
+              "o": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?"
             },
             {
-              "t": "Trump Says He Will Not Sign A.I. Chip Bill",
-              "l": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+              "t": "La Pascua del Noreste azota la costa este con lluvia, nieve y fuertes vientos",
+              "l": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+              "o": "Nor’easter Batters the East Coast With Rain, Snow and High Winds"
             },
             {
-              "t": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-              "l": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html"
+              "t": "Días de lluvia y nieve pronosticados para California",
+              "l": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+              "o": "Days of Rain and Snow Predicted for California"
             },
             {
-              "t": "The Best Styles Photos of 2026",
-              "l": "https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html"
+              "t": "Los ataques contra ciudadanos árabes por parte de manifestantes israelíes crean un clima de miedo",
+              "l": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+              "o": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear"
             },
             {
-              "t": "In Yemen, an Ancient Port City Girds for War",
-              "l": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
+              "t": "La era Taylor Swift de Kansas City ha sido buena para los negocios",
+              "l": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+              "o": "Kansas City’s Taylor Swift Era Has Been Good for Business"
             }
           ]
         },
@@ -564,36 +563,44 @@
           "tr": true,
           "items": [
             {
-              "t": "Trump says U.S. launched 'precision strike' against Cuba",
-              "l": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+              "t": "Trump invoca la Doctrina Monroe para justificar el ataque a Cuba. Aquí está su historia",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+              "o": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history"
             },
             {
-              "t": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-              "l": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+              "t": "¿Los ataques a Cuba presionarán al nuevo Congreso para reafirmar su poder sobre la guerra?",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+              "o": "Will strikes on Cuba pressure the new Congress to reassert its power over war?"
             },
             {
-              "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-              "l": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+              "t": "Fotos: Vea las secuelas y la reacción a los ataques de Estados Unidos a Cuba",
+              "l": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+              "o": "Photos: See the aftermath and reaction to U.S. strikes on Cuba"
             },
             {
-              "t": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-              "l": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+              "t": "Los líderes mundiales reaccionan al ataque de Estados Unidos a Cuba, predominantemente con una condena",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+              "o": "World leaders react to U.S. attack on Cuba, predominantly with condemnation"
             },
             {
-              "t": "Israel kills Hezbollah military chief in major attack in Lebanon",
-              "l": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+              "t": "Estados Unidos lanzó un ataque contra Cuba. Y Megaspeed acusado por supuestas transferencias ilegales de chips",
+              "l": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+              "o": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers"
             },
             {
-              "t": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-              "l": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
+              "t": "Singapur acusa a Megaspeed por supuestas transferencias de chips Nvidia AI",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+              "o": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips"
             },
             {
-              "t": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-              "l": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength"
+              "t": "Recordando a los actores, escritores y artistas que perdimos en 2026",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+              "o": "Remembering the actors, writers and artists we lost in 2026"
             },
             {
-              "t": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-              "l": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
+              "t": "Los médicos describen su propia angustia al tratar de tratar a pacientes inmigrantes temerosos de ICE",
+              "l": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+              "o": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE"
             }
           ]
         }
