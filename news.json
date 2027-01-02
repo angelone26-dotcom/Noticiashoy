@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:21:18Z",
+  "updated": "2027-01-02T01:30:15Z",
   "paises": [
     {
       "id": "uy",
@@ -10,36 +10,36 @@
           "tr": false,
           "items": [
             {
+              "t": "“¡Eso es un bombón, es un bombardeo!”: los videos del ataque de EE. UU. en contra de Irán",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987428"
+            },
+            {
+              "t": "El ejército de Israel anunció lanzamiento de misiles desde Irán y activaron alertas",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987426"
+            },
+            {
+              "t": "Donald Trump afirmó que EE.UU. atacó a Irán con misiles y drones",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987425"
+            },
+            {
+              "t": "Fue a visitar a su hermana y la encontró muerta con varios balazos en el Borro",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987421"
+            },
+            {
               "t": "Mate en el súper y Navidad con carne: el choque cultural de una lituana en Uruguay",
               "l": "https://www.montevideo.com.uy/auc.aspx?987093"
             },
             {
-              "t": "Cambio de año: cuatro muertos en agresiones ocurridas en menos de 24 horas",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987404"
+              "t": "Meteorólogo anunció “altas temperaturas” el sábado y dijo dónde puede llover el domingo",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987424"
+            },
+            {
+              "t": "Incidentes en zona del puerto de Punta del Este durante festejos de Año Nuevo",
+              "l": "https://www.montevideo.com.uy/auc.aspx?987417"
             },
             {
               "t": "Los reyes de Países Bajos pasaron Año Nuevo en Uruguay: lo que se sabe de su visita",
               "l": "https://www.montevideo.com.uy/auc.aspx?987402"
-            },
-            {
-              "t": "Sub-20: Forlán convocó a 30 futbolistas para el último microciclo previo al Sudamericano",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987397"
-            },
-            {
-              "t": "Peñarol llegó a un acuerdo para incorporar a Balboa, que presiona a Banfield: su posteo",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987378"
-            },
-            {
-              "t": "“Vivo con humor, lo necesito para salir adelante”: una charla seria con Milton Fornaro",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987282"
-            },
-            {
-              "t": "Primera bomba de 2027: Icardi le propuso matrimonio a la China Suárez",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987412"
-            },
-            {
-              "t": "Colón: llegaron en camionetas, arrancaron un cajero y se lo llevaron entero",
-              "l": "https://www.montevideo.com.uy/auc.aspx?987399"
             }
           ]
         },
@@ -48,14 +48,18 @@
           "tr": false,
           "items": [
             {
+              "t": "EE. UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+              "l": "https://www.elobservador.com.uy/bbc-news-mundo/ee-uu-e-israel-lanzan-nuevos-ataques-contra-iran-explosiones-teheran-y-otras-ciudades-n6068888",
+              "img": "https://media.elobservador.com.uy/p/0fb74b4d8463a8b945177bd399c1b557/adjuntos/362/imagenes/100/798/0100798538/1200x675/smart/httpswwwbbccommundoarticlescwrkk2zzvnyzo.jpg"
+            },
+            {
+              "t": "Hubo al menos cinco homicidios en Uruguay entre el cierre de 2026 y el primer día de 2027",
+              "l": "https://www.elobservador.com.uy/nacional/hubo-al-menos-cinco-homicidios-uruguay-el-cierre-2026-y-el-primer-dia-2027-n6068886"
+            },
+            {
               "t": "Problemático inicio de verano en la costa de Montevideo: cinco playas contaminadas y seis días sin guardavidas",
               "l": "https://www.elobservador.com.uy/nacional/problematico-inicio-verano-la-costa-montevideo-cinco-playas-contaminadas-y-seis-dias-guardavidas-n6068874",
               "img": "https://media.elobservador.com.uy/p/02aa152e153be4ab7429f5719444c6ab/adjuntos/362/imagenes/100/798/0100798513/1200x675/smart/13012026-_lcm5211.jpg"
-            },
-            {
-              "t": "Un adolescente murió tras ser herido con un arma blanca en San Jacinto: el presunto autor se entregó en la comisaría",
-              "l": "https://www.elobservador.com.uy/nacional/un-adolescente-murio-ser-herido-un-arma-blanca-san-jacinto-el-presunto-autor-se-entrego-la-comisaria-n6068884",
-              "img": "https://media.elobservador.com.uy/p/1d387f478372caabbab7bde524676200/adjuntos/362/imagenes/100/779/0100779969/1200x675/smart/policia.jpg"
             },
             {
               "t": "Pacientes que toman hasta 25 medicamentos por día: el cambio que Uruguay ensaya en su sistema de salud ante el envejecimiento",
@@ -66,11 +70,6 @@
               "t": "Guillermo Alejandro y Máxima, reyes de los Países Bajos, pasaron fin de año en José Ignacio con sus hijas",
               "l": "https://www.elobservador.com.uy/guillermo-alejandro-y-maxima-reyes-los-paises-bajos-pasaron-fin-ano-jose-ignacio-sus-hijas-n6068881",
               "img": "https://media.elobservador.com.uy/p/c6dc8277fde09656dbb1e423e6800547/adjuntos/362/imagenes/100/798/0100798518/1200x675/smart/familia-real-los-paises-bajos-jose-ignacio.jpg"
-            },
-            {
-              "t": "Una mujer y un adolescente asesinados y una niña baleada en la primera madrugada del año",
-              "l": "https://www.elobservador.com.uy/nacional/una-mujer-y-un-adolescente-asesinados-y-una-nina-baleada-la-primera-madrugada-del-ano-n6068870",
-              "img": "https://media.elobservador.com.uy/p/1ccc9c9fc034d801fde808cae0b27143/adjuntos/362/imagenes/100/503/0100503884/1200x675/smart/policias-policia-patrullero-ministerio-del-interior-policia-cientifica.jpg"
             },
             {
               "t": "Robo en año nuevo: arrancaron una buzonera de una estación de servicio con una linga; había sido vaciada la mañana anterior",
@@ -94,36 +93,36 @@
           "tr": false,
           "items": [
             {
+              "t": "Los primeros refuerzos de 2027 en el fútbol uruguayo",
+              "l": "https://ladiaria.com.uy/deporte/articulo/2027/1/los-primeros-refuerzos-de-2027-en-el-futbol-uruguayo/"
+            },
+            {
+              "t": "Una mujer fue encontrada sin vida este viernes en su casa con varios impactos de bala",
+              "l": "https://ladiaria.com.uy/justicia/articulo/2027/1/una-mujer-fue-encontrada-sin-vida-este-viernes-en-su-casa-con-varios-impactos-de-bala/"
+            },
+            {
+              "t": "Estados Unidos e Israel bombardearon Teherán y otras ciudades iraníes, escalando la guerra contra la nación persa",
+              "l": "https://ladiaria.com.uy/mundo/articulo/2027/1/estados-unidos-e-israel-bombardearon-teheran-y-otras-ciudades-iranies-escalando-la-guerra-contra-la-nacion-persa/"
+            },
+            {
+              "t": "Ganadores de las “Buenas prácticas 2025” de la Junta Nacional de Drogas fueron premiados con un total 2.123.600 pesos",
+              "l": "https://ladiaria.com.uy/politica/articulo/2027/1/ganadores-de-las-buenas-practicas-2025-de-la-junta-nacional-de-drogas-fueron-premiados-con-un-total-2123600-pesos/"
+            },
+            {
+              "t": "Una serie de ataques israelíes dejó 20 muertos este viernes en la Franja de Gaza",
+              "l": "https://ladiaria.com.uy/mundo/articulo/2027/1/una-serie-de-ataques-israelies-dejo-20-muertos-este-viernes-en-la-franja-de-gaza/"
+            },
+            {
+              "t": "La producción de electricidad estuvo 13% por encima de la registrada en 2025, informó la Dirección Nacional de Energía",
+              "l": "https://ladiaria.com.uy/politica/articulo/2027/1/la-produccion-de-electricidad-estuvo-13-por-encima-de-la-registrada-en-2025-informo-la-direccion-nacional-de-energia/"
+            },
+            {
+              "t": "Expectativas del sector turístico para el verano: “Esperamos que sea una temporada mejor, más que diferente”",
+              "l": "https://ladiaria.com.uy/trabajo/articulo/2027/1/expectativas-del-sector-turistico-para-el-verano-esperamos-que-sea-una-temporada-mejor-mas-que-diferente/"
+            },
+            {
               "t": "El Banco de Previsión Social definió un ajuste preliminar de 5,51% para las jubilaciones en enero",
               "l": "https://ladiaria.com.uy/politica/articulo/2027/1/el-banco-de-prevision-social-definio-un-ajuste-preliminar-de-551-para-las-jubilaciones-en-enero/"
-            },
-            {
-              "t": "Pese a advertencia del MA, concesionaria del parador Montoya continuó armado sobre dunas y corre riesgo permiso para otra fiesta",
-              "l": "https://ladiaria.com.uy/maldonado/articulo/2027/1/pese-a-advertencia-del-ma-concesionaria-del-parador-montoya-continuo-armado-sobre-dunas-y-corre-riesgo-permiso-para-otra-fiesta/"
-            },
-            {
-              "t": "Aumentó el boleto de ómnibus en Maldonado",
-              "l": "https://ladiaria.com.uy/maldonado/articulo/2027/1/aumento-el-boleto-de-omnibus-en-maldonado/"
-            },
-            {
-              "t": "Un adolescente fue asesinado de una puñalada en Canelones",
-              "l": "https://ladiaria.com.uy/justicia/articulo/2027/1/un-adolescente-fue-asesinado-de-una-punalada-en-canelones/"
-            },
-            {
-              "t": "Una mujer de 44 años fue asesinada y una niña de 4 años herida tras un ataque a tiros",
-              "l": "https://ladiaria.com.uy/justicia/articulo/2027/1/una-mujer-de-44-anos-fue-asesinada-y-una-nina-de-4-anos-herida-tras-un-ataque-a-tiros/"
-            },
-            {
-              "t": "Nacional acelera por Renato Sanches y se enfoca en rearmar la defensa",
-              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/nacional-acelera-por-renato-sanches-y-se-enfoca-en-rearmar-la-defensa/"
-            },
-            {
-              "t": "Eduardo Agüero es el primer refuerzo de Peñarol para 2027",
-              "l": "https://ladiaria.com.uy/deporte/articulo/2026/12/eduardo-aguero-es-el-primer-refuerzo-de-penarol-para-2027/"
-            },
-            {
-              "t": "Drones sobrevolarán playa La Olla de Punta del Este en enero como parte de un plan piloto para reforzar rescates en el agua",
-              "l": "https://ladiaria.com.uy/maldonado/articulo/2026/12/drones-sobrevolaran-playa-la-olla-de-punta-del-este-en-enero-como-parte-de-un-plan-piloto-para-reforzar-rescates-en-el-agua/"
             }
           ]
         },
@@ -131,6 +130,18 @@
           "n": "Teledoce",
           "tr": false,
           "items": [
+            {
+              "t": "Murió el hombre de 44 años que fue baleado por la espalda en Punta de Rieles",
+              "l": "https://www.teledoce.com/telemundo/policiales/balearon-por-la-espalda-a-un-hombre-en-punta-de-rieles-y-se-encuentra-grave/"
+            },
+            {
+              "t": "Trump anunció un ataque con misiles, aviones y drones contra Irán y amenazó con destruir su infraestructura energética",
+              "l": "https://www.teledoce.com/telemundo/internacionales/trump-anuncio-un-ataque-con-misiles-aviones-y-drones-contra-iran-y-amenazo-con-destruir-su-infraestructura-energetica/"
+            },
+            {
+              "t": "Una mujer de 32 años fue asesinada de varios disparos en su casa del barrio Borro",
+              "l": "https://www.teledoce.com/telemundo/policiales/una-mujer-de-32-anos-fue-asesinada-de-varios-disparos-en-su-casa-del-barrio-borro/"
+            },
             {
               "t": "Video: golpes de puño y sillazos frente a los boliches del puerto de Punta del Este en la madrugada de Año Nuevo",
               "l": "https://www.teledoce.com/telemundo/policiales/a-golpes-de-puno-y-sillazos-frente-a-los-boliches-del-puerto-de-punta-del-este-en-la-madrugada-de-ano-nuevo/"
@@ -150,18 +161,6 @@
             {
               "t": "Un hombre le fracturó la mandíbula a un policía de un golpe de puño durante la Fiesta de la Sidra",
               "l": "https://www.teledoce.com/telemundo/nacionales/un-hombre-le-fracturo-la-mandibula-a-un-policia-de-un-golpe-de-puno-durante-la-fiesta-de-la-sidra/"
-            },
-            {
-              "t": "Cuba reconoció que fabricaba drones \"defensivos\" en instalación atacada por Estados Unidos",
-              "l": "https://www.teledoce.com/telemundo/internacionales/cuba-reconocio-que-fabricaba-drones-defensivos-en-instalacion-atacada-por-estados-unidos/"
-            },
-            {
-              "t": "Murió el adolescente de 17 años que recibió cinco disparos en el barrio Lavalleja Sur",
-              "l": "https://www.teledoce.com/telemundo/policiales/murio-el-adolescente-de-17-anos-que-recibio-cinco-disparos-en-el-barrio-lavalleja/"
-            },
-            {
-              "t": "Se realizó el velorio y el entierro de Diógenes, el arquero de Santos de Brasil que murió en un trágico accidente de lancha",
-              "l": "https://www.teledoce.com/telemundo/internacionales/velaron-a-diogenes-el-arquero-de-santos-de-brasil-que-murio-en-un-tragico-accidente-de-lancha/"
             }
           ]
         }
@@ -176,44 +175,44 @@
           "tr": false,
           "items": [
             {
-              "t": "Tragedia en Bolivia: al menos 10 muertos y cinco heridos al caer el vehículo que trasladaba a una banda de cumbia durante los festejos Año Nuevo",
-              "l": "https://www.clarin.com/mundo/tragedia-bolivia-10-muertos-heridos-caer-vehiculo-trasladaba-banda-cumbia-festejos-ano-nuevo_0_44fSCePtA9.html",
-              "img": "https://www.clarin.com/img/2027/01/01/e0io27blL_1200x630__1.jpg"
+              "t": "Daphna Shohamy, neurocientífica de Columbia, explica por qué estudiar la memoria es uno de los grandes desafíos: \"Eso es lo que sucede cuando tenemos que usar el cerebro para estudiar el cerebro\"",
+              "l": "https://www.clarin.com/estados-unidos/daphna-shohamy-neurocientifica-columbia-explica-estudiar-memoria-grandes-desafios-sucede-usar-cerebro-estudiar-cerebro_0_SWJJlYW6o2.html",
+              "img": "https://www.clarin.com/img/2026/11/16/X_3YpCGI-_1200x630__1.jpg"
             },
             {
-              "t": "El Pata Medina y su hijo van otra vez a un juicio oral por lavado de dinero y extorsiones a empresarios de la construcción",
-              "l": "https://www.clarin.com/politica/pata-medina-hijo-van-vez-juicio-oral-lavado-dinero-extorsiones-empresarios-construccion_0_QT9g7QdLlA.html",
-              "img": "https://www.clarin.com/img/2017/09/27/rJDHuIFs-_1200x630.jpg"
+              "t": "Jennifer Aniston, actriz estadounidense, sobre lo que aprendió al protagonizar The Morning Show: \"Tengo el máximo respeto por los periodistas\"",
+              "l": "https://www.clarin.com/estados-unidos/jennifer-aniston-actriz-estadounidense-aprendio-protagonizar-the-morning-show-maximo-respeto-periodistas_0_GX6QX8JtE1.html",
+              "img": "https://www.clarin.com/img/2023/12/12/g9-x5vxms_1200x630__1.jpg"
             },
             {
-              "t": "Celebración trágica en Brasil: detonaron pirotecnia improvisada y murieron tres integrantes de una misma familia",
-              "l": "https://www.clarin.com/internacional/celebracion-tragica-brasil-detonaron-pirotecnia-improvisada-murieron-integrantes-misma-familia_0_HWjXndTALw.html",
-              "img": "https://www.clarin.com/img/2027/01/01/B1_ZnjXjp_1200x630__1.jpg"
+              "t": "Donald Trump justificó el ataque contra Irán y advirtió: \"Nunca tendrán un arma nuclear\"",
+              "l": "https://www.clarin.com/mundo/donald-trump-justifico-ataque-iran-advirtio-arma-nuclear_0_MlqKyE8Mft.html",
+              "img": "https://www.clarin.com/img/2027/01/01/llI0ryyJC_1200x630__1.jpg"
             },
             {
-              "t": "Nicole Neumann compartió nuevas imágenes junto a Manu Urcera y su hijo en medio de los rumores de separación",
-              "l": "https://www.clarin.com/fama/nicole-neumann-compartio-nuevas-imagenes-junto-manu-urcera-hijo-medio-rumores-separacion_0_fRGqF4Efzq.html",
-              "img": "https://www.clarin.com/img/2027/01/01/DE7ZLcCmX_1200x630__1.jpg"
+              "t": "Iliana y Marina Calabró celebraron los 88 años de Coca: las fotos del festejo familiar tras un año complicado de salud",
+              "l": "https://www.clarin.com/fama/iliana-marina-calabro-celebraron-88-anos-coca-fotos-festejo-familiar-ano-complicado-salud_0_CNtFwjszhp.html",
+              "img": "https://www.clarin.com/img/2027/01/01/NWuKiVNB-_1200x630__1.jpg"
             },
             {
-              "t": "Un inmigrante sirio construyó una casa que giraba para seguir al sol y décadas después la trasladaron entera a un museo",
-              "l": "https://www.clarin.com/informacion-general/inmigrante-sirio-construyo-casa-giraba-seguir-sol-decadas-despues-trasladaron-entera-museo_0_rE77nAGkVh.html",
-              "img": "https://www.clarin.com/img/2026/12/28/6V6B1Qai7_1200x630__1.jpg"
+              "t": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año",
+              "l": "https://www.clarin.com/economia/fraude-digital-inteligencia-artificial-ejecutara-95-ataques-ano_0_OSm5NmlXOX.html",
+              "img": "https://www.clarin.com/img/2021/09/02/ncCHIb4BU_1200x630__1.jpg"
             },
             {
-              "t": "De la cocaína y la marihuana al Ozempic: las nuevas reglas antidoping que cambian el deporte mundial en 2027",
-              "l": "https://www.clarin.com/deportes/cocaina-marihuana-ozempic-nuevas-reglas-antidoping-cambian-deporte-mundial-2027_0_OBfAE2CE1t.html",
-              "img": "https://www.clarin.com/img/2026/05/05/ZtQGTlUeJ_1200x630__1.jpg"
+              "t": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión",
+              "l": "https://www.clarin.com/deportes/boca-river-recargados-preparan-2027-copa-libertadores-principal-obsesion_0_OcjOhr03ZM.html",
+              "img": "https://www.clarin.com/img/2027/01/01/mOI9mVC5l_1200x630__1.jpg"
             },
             {
-              "t": "Cuba admite que construía drones, pero la CIA  descarta que fuera un peligro para EE.UU.",
-              "l": "https://www.clarin.com/mundo/cuba-admite-construia-drones-cia-descarta-peligro-eeuu_0_9cN2oF4XAI.html",
-              "img": "https://www.clarin.com/img/2027/01/01/pStAkTB2__1200x630__1.jpg"
+              "t": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\"",
+              "l": "https://www.clarin.com/estados-unidos/gregory-walton-psicologo-universidad-stanford-superar-inseguridades-dudas-abordan-pueden-hacerse-realidad_0_9cfcBRKhdh.html",
+              "img": "https://www.clarin.com/img/2026/12/26/JMNBpm869_1200x630__1.jpg"
             },
             {
-              "t": "Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla de Punta del Este en Año Nuevo",
-              "l": "https://www.clarin.com/sociedad/video-joven-puso-tirar-pirotecnia-auto-toda-velocidad-rambla-punta-ano-nuevo_0_FCiWZ6ZxnM.html",
-              "img": "https://www.clarin.com/img/2027/01/01/evflPYnlB_1200x630__1.jpg"
+              "t": "Guerra en Irán, EN VIVO: EE.UU. e Israel lanzaron un fuerte ataque contra Teherán y varias ciudades, tras la amenaza de Trump",
+              "l": "https://www.clarin.com/mundo/varias-explosiones-sacuden-iran-medio-advertencia-respuesta-precedentes_0_D7PHI1U5Wq.html",
+              "img": "https://www.clarin.com/img/2027/01/02/i6f7DFmww_1200x630__1.jpg"
             }
           ]
         },
@@ -222,9 +221,34 @@
           "tr": false,
           "items": [
             {
-              "t": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
-              "l": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/SC2NVLLZDNEXHFJTQPSKAWHJII.jpg?auth=e4b75245f6a68980074e14ece5444e783e1a768b3e4cbdaadc8476fc01844046&smart=true&width=1998&height=1333"
+              "t": "Trump reaviva la guerra con Irán a dos días de perder el control del Congreso y los demócratas prometen frenarlo",
+              "l": "https://www.lanacion.com.ar/el-mundo/trump-reaviva-la-guerra-con-iran-a-dos-dias-de-perder-el-control-del-congreso-y-los-democratas-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/KBSZSZ4WFBGFXF5W6WUDXTXNVA.jpg?auth=8237fcfd2b04acf8a7082f195bf9613a675675681ff1cfdc00c6b16d6af5d127&smart=true&width=2000&height=1333"
+            },
+            {
+              "t": "Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán",
+              "l": "https://www.lanacion.com.ar/el-mundo/quien-es-gadi-eisenkot-el-sucesor-de-netanyahu-que-enfrenta-su-primera-gran-prueba-con-iran-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/G6QBPXVRR5BFLNLZW3QMBPTUJA.JPG?auth=9250b15a4edbbb0366466eeb95a4893825d962efa6109d20acdd21c247ec6ff4&smart=true&width=3800&height=2533"
+            },
+            {
+              "t": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán",
+              "l": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/UUEYTOQZMBGPZPKJY6KLIPFMXE.jpg?auth=33b99a7bb59023522a06fccbc935f79c4ffe27f88e6725d12c86735cf7b639c7&smart=true&width=1024&height=768"
+            },
+            {
+              "t": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
+              "l": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/JTKITLWOXRFO3CKBRP465K5HRU.jpg?auth=800a0421eeb41db5d65011703890d8fafabc0aa94720b87d8d00e529bdf46740&smart=true&width=2000&height=1333"
+            },
+            {
+              "t": "Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ataques",
+              "l": "https://www.lanacion.com.ar/el-mundo/quien-es-mojtaba-khamenei-el-lider-supremo-irani-que-aseguran-que-fue-blanco-de-uno-de-los-ataques-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/4VZHVY73MRCNLD7G2YK7TJCPWY.JPG?auth=7b60c0f07c2acf04581d91c7330faa8023038b50021a32ce028057b02b735eac&smart=true&width=3600&height=2400"
+            },
+            {
+              "t": "El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán",
+              "l": "https://www.lanacion.com.ar/el-mundo/el-mensaje-del-primer-ministro-de-israel-gadi-eisenkot-tras-la-nueva-ofensiva-contra-iran-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/PDFDD4FXNNECROHOOQVPJOW5A4.jpg?auth=40db54ffc4fe178541f5013c093f2193d5b458d99f2ac74fc269812fefc91ccb&smart=true&width=2048&height=1366"
             },
             {
               "t": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
@@ -232,34 +256,9 @@
               "img": "https://resizer.glanacion.com/resizer/v2/74T4DY7B2NAA3L2QZIFSNOVFVI.jpg?auth=ac2a8bcb77f3809009b44e3fca2b36c6addc28ffbbdb613d9daee2e40156159f&smart=true&width=2000&height=1334"
             },
             {
-              "t": "Entra en vigor en Gran Bretaña una ley que crea una “generación libre de humo”",
-              "l": "https://www.lanacion.com.ar/el-mundo/entra-en-vigor-en-gran-bretana-una-ley-que-crea-una-generacion-libre-de-humo-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/P7QDXAZQZJHGFB63IAIWIM5V4Q.JPG?auth=195a48b0221692c17df05aacf2cee87089e57cd338409a8a1ff1e67aef4f879e&smart=true&width=3121&height=2081"
-            },
-            {
-              "t": "El acuerdo del siglo: 100 años de refill de Cognac",
-              "l": "https://www.lanacion.com.ar/sabado/el-acuerdo-del-siglo-100-anos-de-refill-de-cognac-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/KMJ4BBQNTVBEBNQF52NCNAD6RU.jpg?auth=8a5c217542f805c99a546ac69ebaed20d74fd9b44cfb5370ebb25075816d6bc0&smart=true&width=740&height=602"
-            },
-            {
-              "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
-              "l": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/NUUSSCZGEJA6JLJ7SMFACPUJDY.jpg?auth=14f03b9784d70b948b8e69b405038b94f1841daeaf748417b276aaa93f367797&smart=true&width=2000&height=1333"
-            },
-            {
-              "t": "Garante a la carta: Nación avaló US$2150 millones de deuda de diez provincias, con Neuquén a la cabeza y Buenos Aires afuera",
-              "l": "https://www.lanacion.com.ar/economia/garante-a-la-carta-nacion-avalo-us2150-millones-de-deuda-de-diez-provincias-con-neuquen-a-la-cabeza-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/DGMOGKRNNZFVJAURGL6UY2XGOY.jpg?auth=3af1b4200009bdab2e6bdc2d8addf9f24de98875e91c385c7b6569fe04aa068f&smart=true&width=4160&height=2773"
-            },
-            {
-              "t": "Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en la instalación bombardeada",
-              "l": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/UQ33HZZX2RGNLERW75TE3UQQIQ.jpg?auth=922a39266e6ff4efb67c499a99fb7ab1902067b1bd25ac24089d33e15336480e&smart=true&width=2922&height=1948"
-            },
-            {
-              "t": "Qué ver en Netflix: las mejores películas y series para disfrutar durante el primer fin de semana del 2027",
-              "l": "https://www.lanacion.com.ar/espectaculos/que-ver-en-netflix-las-mejores-peliculas-y-series-para-disfrutar-durante-el-primer-fin-de-semana-del-nid01012027/",
-              "img": "https://resizer.glanacion.com/resizer/v2/WAVV3BHQ55FD3MABNRIAUTCDOM.jpg?auth=ee3415969b431164c39b8215670e5ff1ba2201273abb129eff0c42ec926ff594&smart=true&width=1200&height=675"
+              "t": "El comunicado completo de Donald Trump tras el ataque a Irán",
+              "l": "https://www.lanacion.com.ar/el-mundo/el-comunicado-completo-de-donald-trump-tras-el-ataque-a-iran-nid01012027/",
+              "img": "https://resizer.glanacion.com/resizer/v2/HIP5IKAXQBAYFML4VM2MXJOYDU.jpg?auth=7647255b1fe7c7af2e73e6cdacdb4b9ee3b13e4321a17302ee3570ad81d4c9cb&smart=true&width=5000&height=3334"
             }
           ]
         },
@@ -300,44 +299,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Dos hombres mueren en crímenes registrados en Nochevieja en Guaxupé y Lavras, MG",
-              "l": "https://g1.globo.com/mg/sul-de-minas/noticia/2027/01/01/dois-homens-sao-mortos-em-crimes-registrados-na-vespera-de-ano-novo-em-guaxupe-e-lavras-mg.ghtml",
-              "o": "Dois homens são mortos em crimes registrados na véspera de Ano-Novo em Guaxupé e Lavras, MG"
+              "t": "Milhões de brasileiros celebram a chegada de 2027 com shows e queima de fogos",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/milhoes-de-brasileiros-celebram-a-chegada-de-2027-com-shows-e-queima-de-fogos.ghtml"
             },
             {
-              "t": "EPTV 2 Campinas en vivo",
-              "l": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-              "o": "EPTV 2 Campinas ao vivo"
+              "t": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-em-copacabana-reune-26-milhoes-de-pessoas-com-shows-fogos-e-espetaculo-de-drones.ghtml"
             },
             {
-              "t": "La anidación de tortugas marinas ocurre en el SE durante todo el año; ver cómo proteger a los animales en verano",
-              "l": "https://g1.globo.com/se/sergipe/noticia/2027/01/01/tartarugas-marinhas-sergipe-veja-como-proteger-os-animais-no-verao.ghtml",
-              "o": "Desovas de tartarugas marinhas acontecem em SE o ano inteiro; veja como proteger os animais no verão"
+              "t": "Réveillon na Avenida Paulista tem 14 horas de shows e 16 minutos de queima de fogos",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-na-avenida-paulista-tem-14-horas-de-shows-e-16-minutos-de-queima-de-fogos.ghtml"
             },
             {
-              "t": "EPTV 2 Piracicaba en vivo",
-              "l": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-              "o": "EPTV 2 Piracicaba ao vivo"
+              "t": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/papa-leao-xiv-apelo-paz-condena-culto-ao-poder.ghtml"
             },
             {
-              "t": "'Nochevieja amazónica 2027': vea la transmisión especial de Nochevieja en la Rede Amazônica",
-              "l": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/reveillon-da-amazonia-2027-assista-a-transmissao-especial-da-virada-de-ano-na-rede-amazonica.ghtml",
-              "o": "'Réveillon da Amazônia 2027': assista à transmissão especial da virada de ano na Rede Amazônica"
+              "t": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sexta-feira, 1º de janeiro de 2027",
+              "l": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sexta-feira-1-de-janeiro-de-2027.ghtml"
             },
             {
-              "t": "Camión explota en Nueva York y deja 8 heridos, 2 en estado grave",
-              "l": "https://g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml",
-              "o": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave"
+              "t": "VÍDEOS: Jornal do Acre 2ª edição desta sexta-feira, 1º de janeiro de 2027",
+              "l": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-1-de-janeiro-de-2027.ghtml"
             },
             {
-              "t": "Asciende a 13 el número de heridos en el derrumbe que mató a un médico durante una fiesta de Nochevieja en Bahía",
-              "l": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/balanco-de-feridos-durante-festa-de-reveillon-que-terminou-com-morte-de-medica-em-salvador.ghtml",
-              "o": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia"
+              "t": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+              "l": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/licenca-paternidade-passa-de-cinco-para-dez-dias-a-partir-desta-sexta.ghtml"
             },
             {
-              "t": "Asesinado por un hilo de cometa, un repartidor había comprado champán para Nochevieja y soñaba con darle a su madre una vida mejor",
-              "l": "https://g1.globo.com/sp/campinas-regiao/noticia/2027/01/01/morto-por-linha-de-pipa-entregador-havia-comprado-champanhe-para-a-virada-do-ano-e-sonhava-em-dar-vida-melhor-a-mae.ghtml",
-              "o": "Morto por linha de pipa, entregador havia comprado champanhe para a virada do ano e sonhava em dar vida melhor à mãe"
+              "t": "Pai e filho de 15 anos morrem afogados em barragem, em Quixeramobim",
+              "l": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/pai-e-filho-de-15-anos-morrem-afogados-quixeramobim.ghtml"
             }
           ]
         },
@@ -346,52 +337,84 @@
           "tr": true,
           "items": [
             {
-              "t": "Shakira registra el clip más visto del 2026 en YouTube",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2027/01/shakira-emplaca-clipe-mais-visto-de-2026-no-youtube.shtml",
-              "o": "Shakira emplaca clipe mais visto de 2026 no YouTube"
+              "t": "Alta da inadimplência prenuncia um 2027 mais difícil",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/alta-da-inadimplencia-prenuncia-um-2027-mais-dificil.shtml"
             },
             {
-              "t": "Tomb Raider, Final Fantasy: Los juegos y las tendencias en la industria del juego a seguir en 2027",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2027/01/tomb-raider-final-fantasy-os-games-e-trends-da-industria-de-jogos-para-ficar-de-olho-em-2027.shtml",
-              "o": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027"
+              "t": "Amazônia entre a seca e o fogo",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/amazonia-entre-a-seca-e-o-fogo.shtml"
             },
             {
-              "t": "1927: São Paulo y Río de Janeiro quedan libres del estado de sitio",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/banco-de-dados/2027/01/1927-sao-paulo-e-rio-de-janeiro-estao-agora-livres-do-estado-de-sitio.shtml",
-              "o": "1927: São Paulo e Rio de Janeiro estão agora livres do estado de sítio"
+              "t": "Projeto irá investigar trajetórias da população negra na educação e no trabalho",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/projeto-ira-investigar-trajetorias-da-populacao-negra-na-educacao-e-no-trabalho.shtml"
             },
             {
-              "t": "El Tribunal Supremo Federal ganó el premio colectivo a la maleta sin asas del año",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mariosergioconti/2027/01/supremo-tribunal-federal-levou-o-galardao-coletivo-de-mala-sem-alca-do-ano.shtml",
-              "o": "Supremo Tribunal Federal levou o galardão coletivo de mala sem alça do ano"
+              "t": "A economia deve melhorar em 2027? SIM",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/a-economia-deve-melhorar-em-2027-sim.shtml"
             },
             {
-              "t": "Lo que aprendí al analizar 26.000 arrepentimientos de personas de todo el mundo y las lecciones para un mejor 2027",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/o-que-aprendi-ao-analisar-26-mil-arrependimentos-das-pessoas-ao-redor-do-mundo-e-as-licoes-para-ter-um-2027-melhor.shtml",
-              "o": "O que aprendi ao analisar 26 mil arrependimentos das pessoas ao redor do mundo, e as lições para ter um 2027 melhor"
+              "t": "A economia deve melhorar em 2027? NÃO",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2027/01/a-economia-deve-melhorar-em-2027-nao.shtml"
             },
             {
-              "t": "El 'efecto nuevo comienzo' en Nochevieja",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2027/01/o-efeito-recomeco-na-virada-de-ano.shtml",
-              "o": "O 'efeito recomeço' na virada de ano"
+              "t": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/israel-fecha-espaco-aereo-apos-ataques-ao-ira-e-suspende-voos-no-pais.shtml"
             },
             {
-              "t": "Cuba reconoce programa de drones de defensa, pero niega amenaza a EE.UU.",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
-              "o": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA"
+              "t": "'Lula é um grosso incorrigível', diz leitora ao comentar caso Marina Silva",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2027/01/lula-e-um-grosso-incorrigivel-diz-leitora-ao-comentar-caso-marina-silva.shtml"
             },
             {
-              "t": "Cacau Show quiere adelantar las ventas de Semana Santa a la primera semana de enero",
-              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2027/01/cacau-show-quer-antecipar-vendas-de-pascoa-para-primeira-semana-de-janeiro.shtml",
-              "o": "Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro"
+              "t": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
+              "l": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml"
             }
           ]
         },
         {
           "n": "UOL",
           "tr": true,
-          "items": [],
-          "error": "not well-formed (invalid token): line 23, column 95898"
+          "items": [
+            {
+              "t": "Daniela Lima",
+              "l": "https://noticias.uol.com.br/colunas/daniela-lima/2027/01/01/com-defesa-em-paz-mucio-diz-que-aos-78-vai-para-casa-ser-irresponsavel.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/4a/2025/09/10/daniela-lima-1757545302507_100x100.jpg?1757545310353"
+            },
+            {
+              "t": "Mario Sergio Conti",
+              "l": "https://www1.folha.uol.com.br/colunas/mariosergioconti/2027/01/supremo-tribunal-federal-levou-o-galardao-coletivo-de-mala-sem-alca-do-ano.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/7d/2019/01/19/mario-sergio-conti-1547896698028_100x100.jpg"
+            },
+            {
+              "t": "PVC",
+              "l": "https://www.uol.com.br/esporte/colunas/pvc/2027/01/01/o-pais-do-futebol-espera-a-copa-do-mundo-em-feliz-2027.htm",
+              "img": "https://conteudo.imguol.com.br/c/home/40/2019/01/14/pvc-1547459239301_100x100.jpg"
+            },
+            {
+              "t": "João Pereira Coutinho",
+              "l": "https://www1.folha.uol.com.br/colunas/joaopereiracoutinho/2027/01/filme-labandon-mostra-uma-franca-com-medo-e-sem-ninguem-no-comando.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/a0/2020/10/26/jp-coutinho-1603740879986_100x100.jpg"
+            },
+            {
+              "t": "Demétrio Magnoli",
+              "l": "https://www1.folha.uol.com.br/colunas/demetriomagnoli/2027/01/cuba-ilha-de-simbolos.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/ed/2019/03/09/demetrio-magnoli---26112018-seminario-70-anos-da-declaracao-universal-dos-direitos-humanos-realizado-no-auditorio-folha-1552186314721_100x100.jpg"
+            },
+            {
+              "t": "Bráulio Borges",
+              "l": "https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/seis-meses-para-arrumar-a-casa.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/bc/2024/09/19/braulio-borges-1726768002516_v2_100x100.jpg"
+            },
+            {
+              "t": "Michael Viriato",
+              "l": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-voce-pode-gastar-por-mes-sem-comprometer-seu-futuro.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/05/2023/02/01/michael-viriato-1675278301712_100x100.jpg"
+            },
+            {
+              "t": "Martha Gabriel",
+              "l": "https://www1.folha.uol.com.br/colunas/martha-gabriel/2026/12/2027-singularidade-incerta-reconfiguracao-inevitavel.shtml",
+              "img": "https://conteudo.imguol.com.br/c/home/86/2026/10/02/martha-gabriel-colunista-da-folha-de-spaulo-1790950691884_v2_100x100.jpg"
+            }
+          ]
         }
       ]
     },
@@ -404,29 +427,29 @@
           "tr": false,
           "items": [
             {
-              "t": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-              "l": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/J3QZUNN2RRDGDGAE4UJKA4GQKE.JPG?auth=b04e2a22c5c06d76e6c2bc5a9121bced3fd2199affb1a4b4ab9ec263e5826ff7"
+              "t": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+              "l": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/PODV6MM6L5KLVK4E4MNWNEN2PI.jpg?auth=dec3f07b6b16f40e745920f284cdbf39a44e624626b89ed54452824cadecac42"
             },
             {
-              "t": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
-              "l": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd"
+              "t": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+              "l": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/5VTGQUGH6BJB7AK67OCVW5JGT4.jpg?auth=40a1ae7a1e7f25419be2544c8ec1b30dbf1975fbb804520301403c28107631db"
             },
             {
-              "t": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-              "l": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/3GVT3FBVQZFUJOUJYA53MUCHSQ.jpg?auth=d78bc9de73b444cd6baca7f4a619b6f6329216cf5a503558f19e47dccd7c032d"
-            },
-            {
-              "t": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
-              "l": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/TD6ROQQ5ZND6ZIG2AKRYG64J5I.png?auth=145a53d73837bdc731b45f8dba498750b8b2eaf4207317ac62fc1c8514882fcd"
+              "t": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+              "l": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/GCEX5IJMMBDXDBX572GTQFQVKI.JPG?auth=9434a9641edfd615e5d34440d64f6d4c91f3d32457dbd60c670d812c8137878f"
             },
             {
               "t": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
               "l": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
               "img": "https://imagenes.elpais.com/resizer/v2/WRDJUFXBFBGRNCRHSAPMB56BJA.jpg?auth=ca9fda35d4d708e4d3b9c2c0ce8585a0ef284265679a61e159c89f504da2c376"
+            },
+            {
+              "t": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
+              "l": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/TD6ROQQ5ZND6ZIG2AKRYG64J5I.png?auth=145a53d73837bdc731b45f8dba498750b8b2eaf4207317ac62fc1c8514882fcd"
             },
             {
               "t": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
@@ -439,9 +462,9 @@
               "img": "https://imagenes.elpais.com/resizer/v2/45BEAMMCNJD3DHXX52YMOF3LHY.jpg?auth=ffbb6e3c481ed6fc48e255e58423e704c4eb2a7a7cbf9879288d48c21e8496ae"
             },
             {
-              "t": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
-              "l": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html",
-              "img": "https://imagenes.elpais.com/resizer/v2/NX2CGDPPY5A5BCBIZYKT3LLJGU.jpg?auth=9c5407c477cc0a484dc542f2cc567c216136728e661287673071b81bc1233e3c"
+              "t": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+              "l": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+              "img": "https://imagenes.elpais.com/resizer/v2/3GVT3FBVQZFUJOUJYA53MUCHSQ.jpg?auth=d78bc9de73b444cd6baca7f4a619b6f6329216cf5a503558f19e47dccd7c032d"
             }
           ]
         },
@@ -450,19 +473,19 @@
           "tr": false,
           "items": [
             {
+              "t": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+              "l": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg"
+            },
+            {
               "t": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
               "l": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e399/live/62105a40-0617-11f2-83aa-1be806eb3ef7.jpg"
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b17/live/4bf99b40-0626-11f2-b462-6bbda1ac84cb.jpg"
             },
             {
               "t": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
               "l": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09f2/live/29bd6e10-05b0-11f2-b03f-5522e3439497.jpg"
-            },
-            {
-              "t": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
-              "l": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e6f/live/aa1fb540-051a-11f2-8c99-63d4bb1b0bbe.jpg"
             },
             {
               "t": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
@@ -475,9 +498,9 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe96/live/74d0a900-e8c1-11f1-ac76-db9e97f93d67.jpg"
             },
             {
-              "t": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
-              "l": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60ac/live/8df15bf0-fa32-11f1-b7e9-fba478f7680d.jpg"
+              "t": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+              "l": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5158/live/8c8bdd80-0630-11f2-8aea-8981566a1aef.jpg"
             },
             {
               "t": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
@@ -485,9 +508,9 @@
               "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/38a6/live/33fc46f0-05fe-11f2-857b-116d6e26972c.jpg"
             },
             {
-              "t": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
-              "l": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
-              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg"
+              "t": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+              "l": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+              "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e6f/live/aa1fb540-051a-11f2-8c99-63d4bb1b0bbe.jpg"
             }
           ]
         }
@@ -502,44 +525,36 @@
           "tr": true,
           "items": [
             {
-              "t": "Durante la tormenta de California, el tornado de Altadena voltea un remolque con su dueño todavía dentro",
-              "l": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-              "o": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside"
+              "t": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+              "l": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html"
             },
             {
-              "t": "El papel de los fideicomisarios de Trump en el caos del Centro Kennedy",
-              "l": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-              "o": "The Role of Trump’s Trustees in the Kennedy Center Chaos"
+              "t": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+              "l": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
             },
             {
-              "t": "Carney sopesa retroceder, mientras Trump intensifica la guerra comercial con Canadá",
-              "l": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-              "o": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada"
+              "t": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+              "l": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html"
             },
             {
-              "t": "Un nuevo dilema para los republicanos en el Congreso: cooperar o capitular",
-              "l": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-              "o": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate"
+              "t": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
+              "l": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html"
             },
             {
-              "t": "La próxima colisión entre la lista de deseos del Congreso y la seguridad social",
-              "l": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-              "o": "The Coming Collision Between Congress’s Wish List and Social Security"
+              "t": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+              "l": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
             },
             {
-              "t": "Cómo un demócrata superó los ataques a las cuestiones transgénero",
-              "l": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-              "o": "How One Democrat Overcame Attacks on Transgender Issues"
+              "t": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+              "l": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
             },
             {
-              "t": "El fiscal general de Texas, Nathan Johnson, apunta a las políticas del Partido Republicano",
-              "l": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-              "o": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies"
+              "t": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+              "l": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
             },
             {
-              "t": "Mamdani cumplió grandes promesas. ¿Cómo le ha ido hasta ahora?",
-              "l": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
-              "o": "Mamdani Ran on Big Promises. How Has He Done So Far?"
+              "t": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+              "l": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html"
             }
           ]
         },
@@ -548,44 +563,36 @@
           "tr": true,
           "items": [
             {
-              "t": "La tormenta de Año Nuevo azota California con más lluvias torrenciales y una tormenta de nieve en las montañas",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-              "o": "New Year's storm batters California with more drenching rains and a blizzard in the mountains"
+              "t": "Rose Bowl Game postponed as severe weather pummels Southern California",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
             },
             {
-              "t": "Cuaderno del periodista: una mirada retrospectiva al año que trastornó el Centro Kennedy",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-              "o": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center"
+              "t": "The U.S. and Israel have launched new strikes against Iran",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
             },
             {
-              "t": "Trump sopesa nuevos ataques contra Irán. Y qué puede esperar el mundo para el próximo año",
-              "l": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-              "o": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
+              "t": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
             },
             {
-              "t": "El Papa insta a la paz y la salvación para un mundo dominado por el 'culto al poder'",
-              "l": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-              "o": "Pope urges peace and salvation for world dominated by 'worship of power'"
+              "t": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
             },
             {
-              "t": "La comisión de planificación avanza los proyectos de Trump en una reunión maratónica de Nochevieja",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-              "o": "Planning commission advances Trump projects in a marathon New Year's Eve meeting"
+              "t": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+              "l": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
             },
             {
-              "t": "Año nuevo, capítulo nuevo.",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-              "o": "New year, new chapter"
+              "t": "Pope urges peace and salvation for world dominated by 'worship of power'",
+              "l": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
             },
             {
-              "t": "Resumen de noticias de la mañana",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-              "o": "Morning news brief"
+              "t": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
             },
             {
-              "t": "El Tribunal Superior de California rechaza la solicitud del gobernador de conmutar cientos de condenas a muerte",
-              "l": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-              "o": "California high court rejects governor's request to commute hundreds of death row sentences"
+              "t": "New year, new chapter",
+              "l": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter"
             }
           ]
         }
